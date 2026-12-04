@@ -2,7 +2,7 @@
   "schema_version": 2,
   "domain_id": "water-sanitation",
   "title": "Water & Off-Grid Sanitation — Fast-Forward Check",
-  "description": "Verify your Level 2.0 water storage math, EPA disinfection rules, and twin-bucket sanitation fundamentals before hands-on setup.",
+  "description": "Verify your Level 2.0 water storage math, EPA disinfection rules, filtration limits, and twin-bucket sanitation fundamentals before hands-on setup.",
   "max_level": 2.0,
   "skill_checks": [
     {
@@ -26,7 +26,7 @@
             },
             {
               "id": "c",
-              "label": "9 gallons total",
+              "label": "21 gallons total",
               "correct": false
             },
             {
@@ -46,18 +46,18 @@
           "options": [
             {
               "id": "a",
-              "label": "Milk jugs react chemically with municipal tap water within 24 hours",
+              "label": "Milk jugs cannot seal tightly enough to prevent rapid evaporation",
               "correct": false
             },
             {
               "id": "b",
-              "label": "Milk jugs have thin seams that break easily and protein residue breeds bacteria",
-              "correct": true
+              "label": "Milk jug plastic reacts with municipal chlorine within 48 hours",
+              "correct": false
             },
             {
               "id": "c",
-              "label": "Milk jugs hold less than half a gallon when filled with cold tap water",
-              "correct": false
+              "label": "Thin seams break easily and trace milk residue breeds bacteria",
+              "correct": true
             },
             {
               "id": "u",
@@ -71,23 +71,23 @@
         {
           "id": "ws-wsm-q3",
           "criterion_index": 2,
-          "critical_safety": false,
+          "critical_safety": true,
           "prompt": "Where is the safest place to store food-grade emergency water containers inside a house or apartment?",
           "options": [
             {
               "id": "a",
-              "label": "Next to gasoline cans or lawn pesticides in a hot sunlit garage",
+              "label": "Beside fuel cans and lawn chemicals on a sunlit garage floor",
               "correct": false
             },
             {
               "id": "b",
-              "label": "On top of high drywall kitchen cabinets to keep floor space clear",
-              "correct": false
+              "label": "Low, cool, dark, and far from gasoline or household pesticides",
+              "correct": true
             },
             {
               "id": "c",
-              "label": "In a cool, dark, weight-safe spot away from fuel and toxic chemicals",
-              "correct": true
+              "label": "On top of high wall-mounted kitchen cabinets to save floor space",
+              "correct": false
             },
             {
               "id": "u",
@@ -107,22 +107,22 @@
           "id": "ws-hwt-q1",
           "criterion_index": 0,
           "critical_safety": true,
-          "prompt": "How long should you keep clear water at a full rolling boil to make it biologically safe at elevations under 6,500 feet?",
+          "prompt": "How long should you keep pre-filtered clear water at a full rolling boil to make it biologically safe below 6,500 feet?",
           "options": [
             {
               "id": "a",
-              "label": "1 full minute (or 3 minutes above 6,500 feet)",
-              "correct": true
+              "label": "20 continuous minutes regardless of local elevation",
+              "correct": false
             },
             {
               "id": "b",
-              "label": "15 seconds as soon as tiny bubbles form on the pot rim",
+              "label": "15 seconds as soon as small bubbles form on the rim",
               "correct": false
             },
             {
               "id": "c",
-              "label": "20 full minutes at every elevation",
-              "correct": false
+              "label": "1 full minute (or 3 minutes above 6,500 feet)",
+              "correct": true
             },
             {
               "id": "u",
@@ -137,21 +137,21 @@
           "id": "ws-hwt-q2",
           "criterion_index": 1,
           "critical_safety": true,
-          "prompt": "Which type of household bleach is safe for emergency water disinfection, and what is the clear-water dose per gallon for 6%–8.25% bleach?",
+          "prompt": "Per EPA guidance, what is the safe clear-water disinfection dose for fresh unscented liquid bleach, and what check follows the 30-minute wait?",
           "options": [
             {
               "id": "a",
-              "label": "Splashless or lemon-scented bleach: 2 tablespoons per gallon, drink right away",
+              "label": "Use splashless or scented bleach at 2 tbsp/gal; drink after 10 minutes",
               "correct": false
             },
             {
               "id": "b",
-              "label": "Fresh unscented liquid chlorine bleach: 8 drops (~1/8 tsp) per gallon, wait 30 min",
+              "label": "6% = 8 drops/gal (8.25% = 6 drops/gal); wait 30 min, check faint chlorine odor",
               "correct": true
             },
             {
               "id": "c",
-              "label": "Color-safe oxygen bleach: 1/4 cup per gallon, wait 5 minutes",
+              "label": "Use color-safe oxygen bleach at 1/4 cup/gal; stir well and boil briefly",
               "correct": false
             },
             {
@@ -161,28 +161,28 @@
               "is_unsure": true
             }
           ],
-          "explanation": "Only plain unscented liquid sodium hypochlorite bleach is safe for drinking-water disinfection—never splashless, scented, or color-safe products."
+          "explanation": "Match the bleach label concentration (6% = 8 drops/gal; 8.25% = 6 drops/gal), never use splashless/scented/color-safe bleach, wait 30 min, and verify faint chlorine odor."
         },
         {
           "id": "ws-hwt-q3",
           "criterion_index": 2,
           "critical_safety": true,
-          "prompt": "Local floodwaters smell faintly of heating oil and fuel runoff. Can you make that water safe to drink by boiling and adding bleach?",
+          "prompt": "Which contamination limit applies to household chlorine bleach disinfection?",
           "options": [
             {
               "id": "a",
-              "label": "Yes, boiling evaporates all fuel and industrial chemicals safely",
-              "correct": false
+              "label": "Bleach does NOT reliably kill Cryptosporidium or remove fuel/chemicals",
+              "correct": true
             },
             {
               "id": "b",
-              "label": "Yes, as long as you double the bleach dose and wait one full hour",
+              "label": "Bleach kills all parasites identically to boiling, including Cryptosporidium",
               "correct": false
             },
             {
               "id": "c",
-              "label": "No—boiling and bleach cannot remove fuel, toxic chemicals, or heavy metals",
-              "correct": true
+              "label": "Bleach neutralizes fuel runoff and heavy metals if you double the dose",
+              "correct": false
             },
             {
               "id": "u",
@@ -191,7 +191,37 @@
               "is_unsure": true
             }
           ],
-          "explanation": "Boiling and bleach only neutralize biological germs; chemically or fuel-contaminated water must never be drunk."
+          "explanation": "Boiling kills bacteria, viruses, and parasites like Cryptosporidium; bleach does not reliably kill Cryptosporidium, and neither removes fuel or toxic chemicals."
+        },
+        {
+          "id": "ws-hwt-q4",
+          "criterion_index": 3,
+          "critical_safety": true,
+          "prompt": "A boil-water advisory is active. Can a standard carbon countertop pitcher filter (made for taste and chlorine odor) make unsafe tap water safe to drink?",
+          "options": [
+            {
+              "id": "a",
+              "label": "No—taste pitchers do not remove pathogens; use boiling or certified filtration",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "label": "Yes—activated carbon pitchers remove viruses, bacteria, and Cryptosporidium",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "label": "Yes—if you pour the questionable tap water through the pitcher three times",
+              "correct": false
+            },
+            {
+              "id": "u",
+              "label": "I'm not sure yet",
+              "correct": false,
+              "is_unsure": true
+            }
+          ],
+          "explanation": "Standard carbon taste pitchers do not remove disease-causing germs; use boiling, bleach (for bacteria/viruses), or an NSF 53/58 <=1-micron cyst filter plus disinfection."
         }
       ]
     },
@@ -206,17 +236,17 @@
           "options": [
             {
               "id": "a",
-              "label": "Preventing diarrheal illness avoids severe dehydration when clinics are stretched",
-              "correct": true
-            },
-            {
-              "id": "b",
-              "label": "Washing hands cools indoor rooms faster than opening shaded windows",
+              "label": "Frequent handwashing lowers body temperature faster than shaded cross-breezes",
               "correct": false
             },
             {
+              "id": "b",
+              "label": "Preventing stomach illness avoids dangerous dehydration when clinics are stretched",
+              "correct": true
+            },
+            {
               "id": "c",
-              "label": "Soap removes chemical chlorine odors from commercially bottled water",
+              "label": "Soap and water remove residual chlorine odor from factory-sealed water jugs",
               "correct": false
             },
             {
@@ -236,17 +266,17 @@
           "options": [
             {
               "id": "a",
-              "label": "Only when hands feel completely dry and look visibly clean",
-              "correct": false
-            },
-            {
-              "id": "b",
-              "label": "When hands are visibly dirty/greasy, after toilet/diaper care, and before food prep",
+              "label": "When hands are visibly dirty/greasy, after toilet/diaper care, and before cooking",
               "correct": true
             },
             {
+              "id": "b",
+              "label": "Never—60% alcohol sanitizer kills norovirus and cuts grease identically to soap",
+              "correct": false
+            },
+            {
               "id": "c",
-              "label": "Never—hand sanitizer removes grease and stool pathogens equally well",
+              "label": "Only after touching dry cardboard packaging or handling sealed water bottles",
               "correct": false
             },
             {
@@ -261,22 +291,22 @@
         {
           "id": "ws-mwh-q3",
           "criterion_index": 2,
-          "critical_safety": true,
-          "prompt": "Which chemical safety rule MUST you follow when sanitizing kitchen or bathroom surfaces during an outage?",
+          "critical_safety": false,
+          "prompt": "When planning a 14-day household hygiene kit during a water outage, what should you include beyond basic hand soap?",
           "options": [
             {
               "id": "a",
-              "label": "Mix bleach and vinegar together to double disinfecting strength quickly",
+              "label": "Only alcohol hand sanitizer since personal care needs pause during short outages",
               "correct": false
             },
             {
               "id": "b",
-              "label": "Apply full-strength undiluted bleach in a closed windowless bathroom",
+              "label": "Full daily hot-shower water allowances of twenty gallons per household member",
               "correct": false
             },
             {
               "id": "c",
-              "label": "Never mix chlorine bleach with ammonia, vinegar, or acidic cleaners",
+              "label": "Menstrual supplies, infant diapers/wipes, elder skin care, and safe-water oral care",
               "correct": true
             },
             {
@@ -286,7 +316,37 @@
               "is_unsure": true
             }
           ],
-          "explanation": "Mixing bleach with ammonia or vinegar releases toxic chloramine or chlorine gas—always dilute bleach with plain water only."
+          "explanation": "Planning ahead for menstrual, infant, elder, dental, and no-rinse wipe needs prevents discomfort and secondary infections over two weeks."
+        },
+        {
+          "id": "ws-mwh-q4",
+          "criterion_index": 3,
+          "critical_safety": true,
+          "prompt": "Which chemical safety rule MUST you follow when mixing a surface-sanitizing solution during an outage?",
+          "options": [
+            {
+              "id": "a",
+              "label": "Use full-strength undiluted bleach inside a closed windowless bathroom",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "label": "Never mix chlorine bleach with ammonia, vinegar, or acidic cleaners",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "label": "Combine bleach and vinegar in warm water to double disinfecting power",
+              "correct": false
+            },
+            {
+              "id": "u",
+              "label": "I'm not sure yet",
+              "correct": false,
+              "is_unsure": true
+            }
+          ],
+          "explanation": "Mixing bleach with ammonia or vinegar releases toxic chloramine or chlorine gas—always dilute unscented bleach with plain water only."
         }
       ]
     },
@@ -301,17 +361,17 @@
           "options": [
             {
               "id": "a",
-              "label": "Water from the upper toilet tank (not the bowl) or home water heater",
+              "label": "Upper toilet tank (not the bowl) or home hot-water heater tank",
               "correct": true
             },
             {
               "id": "b",
-              "label": "Water from a home hot-water radiator or closed-loop heating boiler",
+              "label": "Backyard swimming pool water treated with pool algaecide chemicals",
               "correct": false
             },
             {
               "id": "c",
-              "label": "Water dipped from a backyard swimming pool treated with pool chemicals",
+              "label": "Closed-loop home hot-water radiators or hydronic heating boilers",
               "correct": false
             },
             {
@@ -321,27 +381,27 @@
               "is_unsure": true
             }
           ],
-          "explanation": "Untreated upper toilet tanks, home water heaters, melted ice, and canned-food liquids are safe emergency reserves; radiators and pools are not."
+          "explanation": "Untreated upper toilet tanks, home water heaters, melted ice, and canned liquids are safe emergency reserves; radiators and pools are not."
         },
         {
           "id": "ws-hwh-q2",
           "criterion_index": 1,
           "critical_safety": true,
-          "prompt": "Before draining water from a home water heater during an emergency, what MUST you shut off first?",
+          "prompt": "Before draining a home water heater during an outage—and before turning it back on later—what safety steps are mandatory?",
           "options": [
             {
               "id": "a",
-              "label": "Leave power on high so hot water pushes faster through the bottom drain",
+              "label": "Leave power on so heat pushes water faster; turn power back on as soon as the valve shuts",
               "correct": false
             },
             {
               "id": "b",
-              "label": "Turn off the heater's electricity/gas and close the cold-water inlet valve",
+              "label": "Shut power/gas and cold inlet first; watch for scalds; refill fully before restoring",
               "correct": true
             },
             {
               "id": "c",
-              "label": "Open the drain valve first and shut off the breaker only after the tank empties",
+              "label": "Open the bottom drain immediately and flip the breaker only once the tank empties",
               "correct": false
             },
             {
@@ -351,27 +411,27 @@
               "is_unsure": true
             }
           ],
-          "explanation": "Leaving power or gas on destroys heating elements or causes fire, and leaving the inlet open can pull contaminated municipal water into the tank."
+          "explanation": "Shutting off power/gas and cold inlet prevents fire and contaminated backflow, hot tanks can scald (120°F–140°F), and dry-firing destroys elements on restart."
         },
         {
           "id": "ws-hwh-q3",
           "criterion_index": 2,
           "critical_safety": false,
-          "prompt": "An apartment resident fills a sanitized bathtub ahead of an incoming ice storm. What hygiene step matters before drinking that water?",
+          "prompt": "An apartment resident fills a bathtub ahead of an incoming ice storm. What hygiene step keeps that water safe?",
           "options": [
             {
               "id": "a",
-              "label": "Add dish soap to the tub water so it stays fresh for two full weeks",
+              "label": "Drink directly from an unlined, uncovered bathtub without filtering or disinfection",
               "correct": false
             },
             {
               "id": "b",
-              "label": "Drink directly from an unwashed tub without a liner or disinfection",
+              "label": "Mix a capful of dish soap into the tub water to inhibit bacterial growth for two weeks",
               "correct": false
             },
             {
               "id": "c",
-              "label": "Keep the tub covered if possible and treat/filter before drinking, or use a food-grade tub liner",
+              "label": "Use a food-grade tub liner, or reserve bare-tub water for hygiene/treat before drinking",
               "correct": true
             },
             {
@@ -392,21 +452,21 @@
           "id": "ws-tbs-q1",
           "criterion_index": 0,
           "critical_safety": false,
-          "prompt": "Why does the 2-Weeks-Ready twin-bucket sanitation method use two separate buckets instead of one?",
+          "prompt": "Why does the 2-Weeks-Ready twin-bucket sanitation method separate urine and solid waste into two buckets?",
           "options": [
             {
               "id": "a",
-              "label": "Separating urine from solid waste drastically reduces odor, weight, and pathogen spread",
-              "correct": true
-            },
-            {
-              "id": "b",
-              "label": "One bucket is for adults and the second bucket is strictly for storing water",
+              "label": "Mixing both wastes in one bucket dissolves heavy-duty contractor plastic",
               "correct": false
             },
             {
+              "id": "b",
+              "label": "Keeping them separate sharply cuts odor, weight, splash, and pathogens",
+              "correct": true
+            },
+            {
               "id": "c",
-              "label": "Municipal trash collectors only accept buckets sold in matching color pairs",
+              "label": "Local sanitation crews only collect solid-waste liners from paired buckets",
               "correct": false
             },
             {
@@ -421,23 +481,23 @@
         {
           "id": "ws-tbs-q2",
           "criterion_index": 1,
-          "critical_safety": false,
+          "critical_safety": true,
           "prompt": "What material should you sprinkle over solid waste inside a lined emergency bucket to control moisture and odor?",
           "options": [
             {
               "id": "a",
-              "label": "Extra buckets of soapy dishwater poured directly on top of the liner",
+              "label": "Household ammonia mixed with liquid chlorine bleach to neutralize smell fast",
               "correct": false
             },
             {
               "id": "b",
-              "label": "Dry carbon cover like sawdust, peat moss, unscented cat litter, or shredded paper",
-              "correct": true
+              "label": "Soapy dishwater poured over the liner to rinse solids down to the bottom",
+              "correct": false
             },
             {
               "id": "c",
-              "label": "Concentrated ammonia cleaner mixed with household chlorine bleach",
-              "correct": false
+              "label": "Dry carbon cover like sawdust, peat moss, unscented litter, or shredded paper",
+              "correct": true
             },
             {
               "id": "u",
@@ -446,28 +506,28 @@
               "is_unsure": true
             }
           ],
-          "explanation": "Dry carbon cover absorbs moisture, blocks flies, and cuts odor cleanly without creating heavy sloshing liquid."
+          "explanation": "Dry carbon cover absorbs moisture, blocks flies, and cuts odor cleanly—never mix bleach and ammonia, which creates toxic gas."
         },
         {
           "id": "ws-tbs-q3",
           "criterion_index": 2,
           "critical_safety": true,
-          "prompt": "How should sealed solid-waste bags from a twin-bucket toilet be handled until municipal services announce disposal instructions?",
+          "prompt": "How should sealed solid-waste bags and liquid urine be handled until municipal services announce disposal instructions?",
           "options": [
             {
               "id": "a",
-              "label": "Dump contents straight into the street storm drain during the next rainstorm",
-              "correct": false
+              "label": "Double-bag solids in a lidded bin/tote; use safe yard dilution or capped jugs for urine",
+              "correct": true
             },
             {
               "id": "b",
-              "label": "Bury shallowly right next to a vegetable garden or private drinking-water well",
+              "label": "Empty emergency toilet buckets into street storm drains during heavy rainstorms",
               "correct": false
             },
             {
               "id": "c",
-              "label": "Double-bag tightly and hold in a labeled, lidded, animal-proof container awaiting official guidance",
-              "correct": true
+              "label": "Bury solid-waste bags shallowly right beside backyard vegetable beds or wells",
+              "correct": false
             },
             {
               "id": "u",
@@ -476,7 +536,7 @@
               "is_unsure": true
             }
           ],
-          "explanation": "Never dump waste into storm drains or near food/water sources; keep bags sealed and labeled until local sanitation guidance resumes."
+          "explanation": "Never dump waste into storm drains or near food/water sources; keep solids double-bagged and sealed, and manage apartment urine in capped jugs or confirmed drains."
         }
       ]
     },
@@ -486,23 +546,23 @@
         {
           "id": "ws-wsc-q1",
           "criterion_index": 0,
-          "critical_safety": false,
-          "prompt": "Municipal water pressure is out after a major disruption and sewer status is unknown. Why should you avoid force-flushing toilets with bucketed water?",
+          "critical_safety": true,
+          "prompt": "Municipal water pressure is out after a major disruption and sewer status is unknown. Why avoid force-flushing toilets with bucketed water?",
           "options": [
             {
               "id": "a",
-              "label": "Damaged sewer mains or powerless lift stations can back raw sewage into homes",
-              "correct": true
+              "label": "Flushing wastes less water than twin buckets but dries out bathroom P-traps",
+              "correct": false
             },
             {
               "id": "b",
-              "label": "Porcelain toilet bowls crack immediately if poured water is room temperature",
+              "label": "Pouring room-temperature bucket water cracks standard ceramic toilet traps",
               "correct": false
             },
             {
               "id": "c",
-              "label": "Flushing uses less water than a twin-bucket setup and wastes dry sawdust",
-              "correct": false
+              "label": "Damaged sewer lines or powerless lift stations can back raw sewage into homes",
+              "correct": true
             },
             {
               "id": "u",
@@ -511,27 +571,27 @@
               "is_unsure": true
             }
           ],
-          "explanation": "Never flush into an unconfirmed sewer line after major infrastructure disruptions—switch to twin-bucket containment until officials confirm sewer service."
+          "explanation": "Never flush into an unconfirmed sewer line after major infrastructure disruptions—keep P-traps wetted and use twin-bucket containment until cleared."
         },
         {
           "id": "ws-wsc-q2",
           "criterion_index": 1,
-          "critical_safety": false,
+          "critical_safety": true,
           "prompt": "Which of the following counts as graywater rather than hazardous blackwater?",
           "options": [
             {
               "id": "a",
-              "label": "Water used to rinse soiled infant diapers or wash raw-chicken cutting boards",
-              "correct": false
-            },
-            {
-              "id": "b",
-              "label": "Lightly soapy handwashing or vegetable-rinse water with no fecal or meat waste",
+              "label": "Lightly soapy handwashing or veggie-rinse water with no fecal/meat waste",
               "correct": true
             },
             {
+              "id": "b",
+              "label": "Water used to rinse soiled infant diapers or raw-poultry cutting boards",
+              "correct": false
+            },
+            {
               "id": "c",
-              "label": "Liquid collected from an emergency toilet bucket during a sewer outage",
+              "label": "Liquid drained from a mixed emergency toilet bucket during a sewer outage",
               "correct": false
             },
             {
@@ -551,18 +611,18 @@
           "options": [
             {
               "id": "a",
-              "label": "Pile loose food wrappers outside the back door so air dries them out",
+              "label": "Combine wet scraps and dry cardboard in open grocery bags inside the pantry",
               "correct": false
             },
             {
               "id": "b",
-              "label": "Mix all wet scraps and dry cardboard together in thin unsealed grocery bags",
-              "correct": false
+              "label": "Separate wet food scraps into sealed bags, rinse/flatten cans, use lidded bins",
+              "correct": true
             },
             {
               "id": "c",
-              "label": "Separate wet food scraps into sealed bags, rinse/flatten cans, and use lidded bins",
-              "correct": true
+              "label": "Spread loose food wrappers outdoors in the sun so scraps dry out quickly",
+              "correct": false
             },
             {
               "id": "u",

@@ -12,21 +12,21 @@
           "id": "tsp-ecm-q1",
           "criterion_index": 0,
           "critical_safety": false,
-          "prompt": "Why does closing off one small interior room—and optionally pitching an indoor tent inside it—keep a family dramatically warmer during a winter blackout?",
+          "prompt": "Why does closing off one small interior room—and optionally pitching an indoor tent inside it—keep a family warmer during a winter blackout?",
           "options": [
             {
               "id": "a",
-              "label": "Shrinking air volume and blocking drafts lets body heat warm a smaller space",
-              "correct": true
-            },
-            {
-              "id": "b",
-              "label": "Opening every interior door spreads heat more evenly across empty rooms",
+              "label": "Leaving every interior door open circulates warmer attic air downward",
               "correct": false
             },
             {
+              "id": "b",
+              "label": "Shrinking air volume and blocking drafts traps body heat efficiently",
+              "correct": true
+            },
+            {
               "id": "c",
-              "label": "Interior rooms generate passive electrical heat when breakers are shut off",
+              "label": "Interior walls generate steady radiant warmth once breakers are off",
               "correct": false
             },
             {
@@ -46,17 +46,17 @@
           "options": [
             {
               "id": "a",
-              "label": "So outdoor freezing air circulates directly across bare sleeping floors",
-              "correct": false
-            },
-            {
-              "id": "b",
-              "label": "To let moist breath escape so condensation does not soak blankets and chill sleepers",
+              "label": "Moist breath escapes so condensation does not soak blankets and chill sleepers",
               "correct": true
             },
             {
+              "id": "b",
+              "label": "Sealed tent walls create positive air pressure that damages fiberglass poles",
+              "correct": false
+            },
+            {
               "id": "c",
-              "label": "Because nylon tents melt if zipped completely closed at room temperature",
+              "label": "Outdoor sub-freezing drafts need to sweep directly across the tent floor",
               "correct": false
             },
             {
@@ -72,21 +72,21 @@
           "id": "tsp-ecm-q3",
           "criterion_index": 2,
           "critical_safety": true,
-          "prompt": "During a prolonged cold blackout, a household member starts slurring words, seems confused, and stops shivering. What should you recognize and do?",
+          "prompt": "During a prolonged cold blackout, a household member starts slurring words, seems confused, and stops shivering. What should you do?",
           "options": [
             {
               "id": "a",
-              "label": "Assume they are warming up naturally because shivering stopped and let them rest alone",
+              "label": "Assume they warmed up because shivering stopped and let them nap alone",
               "correct": false
             },
             {
               "id": "b",
-              "label": "Place them in a hot shower right away and rub their arms and legs vigorously",
+              "label": "Put them into a hot bath immediately and rub their arms and legs hard",
               "correct": false
             },
             {
               "id": "c",
-              "label": "Recognize severe hypothermia—call 911 immediately, move gently to dry insulation, and rewarm the core",
+              "label": "Recognize severe hypothermia—call 911, insulate gently, rewarm the core",
               "correct": true
             },
             {
@@ -111,17 +111,17 @@
           "options": [
             {
               "id": "a",
-              "label": "Keep windows closed and shaded until outdoor air cools below indoor air at night",
+              "label": "Keep windows closed and shaded until night air cools below indoor air",
               "correct": true
             },
             {
               "id": "b",
-              "label": "Open every sun-facing window wide at 2:00 PM to let hot breeze pass through",
+              "label": "Raise window blinds fully so indoor moisture evaporates faster in direct sun",
               "correct": false
             },
             {
               "id": "c",
-              "label": "Leave dark blinds raised so sunlight evaporates indoor moisture faster",
+              "label": "Open sun-facing windows wide at 2:00 PM so hot afternoon breezes pass through",
               "correct": false
             },
             {
@@ -137,21 +137,21 @@
           "id": "tsp-ehp-q2",
           "criterion_index": 1,
           "critical_safety": true,
-          "prompt": "During extreme heat combined with very high humidity (or indoor temperatures rising above ~95°F), why can relying solely on an electric fan become unsafe?",
+          "prompt": "When indoor temperatures climb above 90°F–95°F (especially in high humidity or extreme dry heat), why can relying solely on an electric fan become unsafe?",
           "options": [
             {
               "id": "a",
-              "label": "Battery fans release carbon monoxide whenever indoor humidity exceeds 70%",
+              "label": "Portable battery fans stop spinning once indoor humidity exceeds 75%",
               "correct": false
             },
             {
               "id": "b",
-              "label": "When air is hotter than skin and sweat cannot evaporate, fans can increase heat gain",
+              "label": "Blowing super-heated air when sweat cannot cool increases heat strain",
               "correct": true
             },
             {
               "id": "c",
-              "label": "Fans stop moving air completely once indoor temperatures cross 90°F",
+              "label": "High indoor temperatures cause electric fans to emit carbon monoxide",
               "correct": false
             },
             {
@@ -161,27 +161,27 @@
               "is_unsure": true
             }
           ],
-          "explanation": "In very high heat/humidity, sweating loses cooling power and blowing hot air can accelerate heat stress—triggering a move to an air-conditioned cooling center."
+          "explanation": "Per CDC, do not rely on fans as a primary cooling device above 90°F–95°F—relocating to an air-conditioned cooling center becomes essential."
         },
         {
           "id": "tsp-ehp-q3",
           "criterion_index": 2,
           "critical_safety": true,
-          "prompt": "An older family member during a summer outage becomes confused, stops making sense, and has hot flushed skin. What is the immediate priority?",
+          "prompt": "An older family member during a summer outage becomes confused and has hot flushed skin. What is the immediate priority?",
           "options": [
             {
               "id": "a",
-              "label": "Offer a cup of hot tea and let them nap for an hour in a closed bedroom",
+              "label": "Wait thirty minutes in a shaded chair to see if their confusion clears up",
               "correct": false
             },
             {
               "id": "b",
-              "label": "Wait until evening temperatures drop before checking how they feel",
+              "label": "Give them large glasses of icy sports drink right away and let them rest",
               "correct": false
             },
             {
               "id": "c",
-              "label": "Recognize life-threatening heatstroke—call 911 immediately and begin rapid cooling",
+              "label": "Call 911 for heatstroke, cool aggressively, and do NOT force oral fluids",
               "correct": true
             },
             {
@@ -191,7 +191,7 @@
               "is_unsure": true
             }
           ],
-          "explanation": "Confusion or altered mental status in heat signals medical-emergency heatstroke; call 911 immediately and cool aggressively with wet cloths and shade."
+          "explanation": "Confusion in heat signals life-threatening heatstroke; call 911, cool immediately with wet cloths/shade, and never force fluids on a confused person."
         }
       ]
     },
@@ -202,21 +202,21 @@
           "id": "tsp-bpr-q1",
           "criterion_index": 0,
           "critical_safety": false,
-          "prompt": "You have a 500 Wh portable battery station. Roughly how long can it run a 25-Watt battery fan/radio load (accounting for ~20% conversion overhead)?",
+          "prompt": "You have a 500 Wh portable battery station. Roughly how long can it run a 25-Watt fan/radio load (accounting for ~20% conversion overhead)?",
           "options": [
             {
               "id": "a",
-              "label": "Roughly 16 hours (~400 usable Wh divided by 25 Watts)",
-              "correct": true
-            },
-            {
-              "id": "b",
-              "label": "Roughly 2 hours (~50 usable Wh divided by 25 Watts)",
+              "label": "Roughly 2 hours (~50 usable Wh / 25 W)",
               "correct": false
             },
             {
+              "id": "b",
+              "label": "Roughly 16 hours (~400 usable Wh / 25 W)",
+              "correct": true
+            },
+            {
               "id": "c",
-              "label": "Roughly 100 hours regardless of Watt draw",
+              "label": "Roughly 60 hours (~1,500 usable Wh / 25 W)",
               "correct": false
             },
             {
@@ -236,18 +236,18 @@
           "options": [
             {
               "id": "a",
-              "label": "Battery stations burn propane cleanly at low indoor temperatures",
+              "label": "Battery stations draw standby current from dead wall outlets automatically",
               "correct": false
             },
             {
               "id": "b",
-              "label": "Battery stations produce zero combustion exhaust or carbon monoxide",
-              "correct": true
+              "label": "Battery stations burn indoor propane cleanly at lower temperatures",
+              "correct": false
             },
             {
               "id": "c",
-              "label": "Battery stations automatically recharge from wall outlets during a blackout",
-              "correct": false
+              "label": "Battery stations emit zero combustion exhaust or carbon monoxide",
+              "correct": true
             },
             {
               "id": "u",
@@ -266,18 +266,18 @@
           "options": [
             {
               "id": "a",
-              "label": "It simply drains the generator gas tank twice as fast without powering lights",
-              "correct": false
+              "label": "It energizes utility lines, electrocuting linemen, and risks house fire",
+              "correct": true
             },
             {
               "id": "b",
-              "label": "It only works safely if you unplug your refrigerator first",
+              "label": "It wastes extra gasoline without powering lights in upstairs bedrooms",
               "correct": false
             },
             {
               "id": "c",
-              "label": "It sends lethal high voltage back onto utility lines, electrocuting linemen, and risks fire",
-              "correct": true
+              "label": "It trips your neighborhood transformer only if the refrigerator is plugged in",
+              "correct": false
             },
             {
               "id": "u",
@@ -297,22 +297,22 @@
           "id": "tsp-chp-q1",
           "criterion_index": 0,
           "critical_safety": true,
-          "prompt": "The furnace is out and indoor temperatures have dropped to 45°F. Is it safe to open the kitchen gas oven door to warm the room?",
+          "prompt": "Which indoor heating practices during a winter blackout are strictly unsafe and potentially lethal?",
           "options": [
             {
               "id": "a",
-              "label": "No—using a gas oven or stovetop for space heating causes deadly carbon monoxide buildup",
-              "correct": true
+              "label": "Using an electric space heater when grid power is working with 3-ft clearance",
+              "correct": false
             },
             {
               "id": "b",
-              "label": "Yes, as long as the oven is set below 350°F and someone stays awake",
+              "label": "Layering wool blankets inside one interior room with working battery CO alarms",
               "correct": false
             },
             {
               "id": "c",
-              "label": "Yes, if you place a pan of boiling water on the oven rack",
-              "correct": false
+              "label": "Using gas ovens/grills, sleeping with fuel heaters on, or bringing 20-lb tanks inside",
+              "correct": true
             },
             {
               "id": "u",
@@ -321,7 +321,7 @@
               "is_unsure": true
             }
           ],
-          "explanation": "Gas ranges and ovens are never safe space heaters—they rapidly accumulate invisible carbon monoxide and create severe burn/fire hazards."
+          "explanation": "Gas ovens, grills, unattended/sleeping fuel-heater use, and indoor 20-lb propane tanks cause lethal CO poisoning, oxygen depletion, and explosions."
         },
         {
           "id": "tsp-chp-q2",
@@ -331,17 +331,17 @@
           "options": [
             {
               "id": "a",
-              "label": "Interior copper pipes running strictly through the center of a warm living room",
-              "correct": false
-            },
-            {
-              "id": "b",
-              "label": "Pipes along uninsulated exterior walls, crawlspaces, garages, and outdoor hose bibbs",
+              "label": "Lines along uninsulated exterior walls, crawlspaces, garages, and outdoor bibbs",
               "correct": true
             },
             {
+              "id": "b",
+              "label": "Interior copper supply lines running strictly through a warm central hallway",
+              "correct": false
+            },
+            {
               "id": "c",
-              "label": "Only drainpipes inside second-floor interior closets",
+              "label": "Second-floor interior closet vents that carry dry air rather than standing water",
               "correct": false
             },
             {
@@ -357,22 +357,22 @@
           "id": "tsp-chp-q3",
           "criterion_index": 2,
           "critical_safety": false,
-          "prompt": "If you must evacuate an unheated house during a prolonged sub-freezing blackout, what protects household plumbing best?",
+          "prompt": "If you must leave an unheated house during a prolonged sub-freezing blackout, what protects household plumbing best?",
           "options": [
             {
               "id": "a",
-              "label": "Leave the main valve open and plug every sink drain tightly with rubber stoppers",
+              "label": "Flush hot water down the kitchen sink once right before locking the front door",
               "correct": false
             },
             {
               "id": "b",
-              "label": "Pour hot water down the kitchen sink once right before locking the front door",
-              "correct": false
+              "label": "Shut the main water valve and open faucets from top floor to lowest to drain",
+              "correct": true
             },
             {
               "id": "c",
-              "label": "Shut off the main water valve and open faucets from highest to lowest floor to drain lines",
-              "correct": true
+              "label": "Leave the main valve wide open and plug every sink drain tightly with stoppers",
+              "correct": false
             },
             {
               "id": "u",
@@ -391,22 +391,22 @@
         {
           "id": "tsp-ias-q1",
           "criterion_index": 0,
-          "critical_safety": false,
-          "prompt": "Wildfire smoke pushes local AQI above 200 (Very Unhealthy). Which mask protects lungs from fine PM2.5 smoke particles?",
+          "critical_safety": true,
+          "prompt": "Wildfire smoke pushes local AQI above 200. Which respiratory protection rule is safe for adults and young children?",
           "options": [
             {
               "id": "a",
-              "label": "A snug, properly fitted N95 or KN95 respirator",
+              "label": "Snug N95/KN95 for adults (kid KN95/KF94 for ages 2+); NEVER mask under age 2",
               "correct": true
             },
             {
               "id": "b",
-              "label": "A loose single-layer cloth bandana tied over the nose",
+              "label": "Single-layer cloth bandanas for adults and adult N95s strapped onto infants",
               "correct": false
             },
             {
               "id": "c",
-              "label": "A wet paper towel held briefly over the mouth outdoors",
+              "label": "Wet paper towels held over the face outdoors for everyone over 6 months old",
               "correct": false
             },
             {
@@ -416,28 +416,28 @@
               "is_unsure": true
             }
           ],
-          "explanation": "Cloth and surgical masks let fine PM2.5 smoke particles leak around edges; properly fitted N95/KN95 respirators filter fine particulates."
+          "explanation": "Cloth masks miss fine PM2.5 particles, NIOSH does not certify pediatric N95s, and children under age 2 must never wear masks due to suffocation risk."
         },
         {
           "id": "tsp-ias-q2",
           "criterion_index": 1,
-          "critical_safety": false,
-          "prompt": "How should you configure a home or apartment HVAC system during heavy outdoor wildfire smoke?",
+          "critical_safety": true,
+          "prompt": "How should you configure home HVAC during heavy wildfire smoke—and what rule governs DIY MERV-13 box-fan cleaners?",
           "options": [
             {
               "id": "a",
-              "label": "Open the fresh-air intake wide so indoor air changes rapidly every ten minutes",
+              "label": "Remove the HVAC filter completely so air moves faster through living rooms",
               "correct": false
             },
             {
               "id": "b",
-              "label": "Close fresh-air intakes and run on recirculate with a clean high-efficiency filter (or shut off if it draws outside air)",
-              "correct": true
+              "label": "Open fresh-air intakes wide and run any vintage metal box fan overnight unattended",
+              "correct": false
             },
             {
               "id": "c",
-              "label": "Remove the furnace filter completely so the blower cools the house faster",
-              "correct": false
+              "label": "Recirculate/close intakes; use ONLY a 2012+ UL-507 safety-fused box fan attended",
+              "correct": true
             },
             {
               "id": "u",
@@ -446,28 +446,28 @@
               "is_unsure": true
             }
           ],
-          "explanation": "Closing outside air intakes and recirculating through clean MERV-13/HEPA filtration keeps outdoor smoke particles out of your clean room."
+          "explanation": "Recirculating air keeps smoke out, and per EPA only 2012-or-newer UL-507 fused box fans are fire-safe for DIY MERV-13 filters (never run unattended)."
         },
         {
           "id": "tsp-ias-q3",
           "criterion_index": 2,
           "critical_safety": true,
-          "prompt": "Authorities order a brief shelter-in-place and you seal an interior room with plastic and tape. Why must you unseal the room promptly once officials give the all-clear?",
+          "prompt": "Authorities order a brief hazmat shelter-in-place and you seal an interior room with plastic and tape. Why unseal promptly at the all-clear?",
           "options": [
             {
               "id": "a",
-              "label": "Painter's tape permanently bonds to drywall after exactly 45 minutes",
+              "label": "Masking tape permanently damages interior paint if left up longer than one hour",
               "correct": false
             },
             {
               "id": "b",
-              "label": "Sealed rooms block NOAA radio broadcasts from reaching battery radios",
-              "correct": false
+              "label": "Tightly sealed rooms build stale CO2 and dangerous indoor heat after several hours",
+              "correct": true
             },
             {
               "id": "c",
-              "label": "A tightly sealed room builds stale CO2 and dangerous indoor heat after several hours",
-              "correct": true
+              "label": "Plastic sheeting blocks battery NOAA radio signals from entering the interior room",
+              "correct": false
             },
             {
               "id": "u",

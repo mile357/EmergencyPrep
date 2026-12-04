@@ -11,23 +11,23 @@
         {
           "id": "hob-usm-q1",
           "criterion_index": 0,
-          "critical_safety": false,
+          "critical_safety": true,
           "prompt": "When should you shut off a home's main natural gas valve?",
           "options": [
             {
               "id": "a",
-              "label": "Only if you smell rotten eggs, hear hissing, or see a damaged leak",
-              "correct": true
+              "label": "Before every forecasted windstorm or brief power outage as a precaution",
+              "correct": false
             },
             {
               "id": "b",
-              "label": "Before every rainstorm or routine power outage as a precaution",
+              "label": "Once a quarter to practice turning the main valve off and back on again",
               "correct": false
             },
             {
               "id": "c",
-              "label": "Once a month to practice turning the valve off and back on",
-              "correct": false
+              "label": "Only if you smell rotten eggs, hear hissing, or see a damaged leak",
+              "correct": true
             },
             {
               "id": "u",
@@ -46,17 +46,17 @@
           "options": [
             {
               "id": "a",
-              "label": "Flip on the kitchen light and open the stove burner to check pressure",
-              "correct": false
-            },
-            {
-              "id": "b",
-              "label": "Leave the building immediately without touching switches and call 911 outside",
+              "label": "Leave immediately without flipping switches and call 911 from outside",
               "correct": true
             },
             {
+              "id": "b",
+              "label": "Shut the gas main off, wait ten minutes, then relight all pilot lights",
+              "correct": false
+            },
+            {
               "id": "c",
-              "label": "Shut the gas valve off, wait ten minutes, and relight all pilot lights",
+              "label": "Turn on the kitchen exhaust fan and open stove burners to vent pressure",
               "correct": false
             },
             {
@@ -76,18 +76,18 @@
           "options": [
             {
               "id": "a",
-              "label": "The handle is aligned straight and parallel along the pipe",
+              "label": "The handle aligns straight and parallel along the length of the pipe",
               "correct": false
             },
             {
               "id": "b",
-              "label": "The handle spins freely three full turns in either direction",
-              "correct": false
+              "label": "The handle sits perpendicular (at a 90-degree angle) to the pipe",
+              "correct": true
             },
             {
               "id": "c",
-              "label": "The handle is perpendicular (at a 90-degree angle) to the pipe",
-              "correct": true
+              "label": "The handle rotates three full clockwise turns until it locks downward",
+              "correct": false
             },
             {
               "id": "u",
@@ -107,21 +107,21 @@
           "id": "hob-bcf-q1",
           "criterion_index": 0,
           "critical_safety": true,
-          "prompt": "Several family members develop sudden headaches, dizziness, and nausea during a winter outage. What should you suspect and do first?",
+          "prompt": "Several family members develop sudden headaches, dizziness, and nausea during a winter outage. What should you do first?",
           "options": [
             {
               "id": "a",
-              "label": "Suspect carbon monoxide—get everyone to fresh air outside and call 911",
+              "label": "Suspect carbon monoxide—move everyone to fresh air outside and call 911",
               "correct": true
             },
             {
               "id": "b",
-              "label": "Assume mild winter fatigue and have everyone lie down in the warm room",
+              "label": "Crack one bathroom window slightly and recheck symptoms in half an hour",
               "correct": false
             },
             {
               "id": "c",
-              "label": "Crack one bathroom window slightly and wait an hour to see if it clears",
+              "label": "Assume winter exhaustion and have everyone rest together in the warm room",
               "correct": false
             },
             {
@@ -141,18 +141,18 @@
           "options": [
             {
               "id": "a",
-              "label": "Inside an attached garage as long as the main garage door is wide open",
+              "label": "Inside an attached garage as long as the main garage door stays wide open",
               "correct": false
             },
             {
               "id": "b",
-              "label": "Outdoors at least 20 feet away from windows, doors, and air vents",
-              "correct": true
+              "label": "On a covered apartment balcony directly outside a closed sliding glass door",
+              "correct": false
             },
             {
               "id": "c",
-              "label": "On a covered apartment balcony directly outside a sliding glass door",
-              "correct": false
+              "label": "Outdoors at least 20 feet away from windows, doors, and air vents",
+              "correct": true
             },
             {
               "id": "u",
@@ -166,23 +166,23 @@
         {
           "id": "hob-bcf-q3",
           "criterion_index": 2,
-          "critical_safety": false,
-          "prompt": "Why do fire agencies strongly recommend battery LED lanterns and headlamps over candles during blackouts?",
+          "critical_safety": true,
+          "prompt": "Why do fire agencies strongly recommend battery LED lights over candles during blackouts, plus unplugging major electronics?",
           "options": [
             {
               "id": "a",
-              "label": "Wax candles produce lethal levels of carbon monoxide within five minutes",
+              "label": "Battery LED lanterns heat cold rooms while keeping home Wi-Fi routers online",
               "correct": false
             },
             {
               "id": "b",
-              "label": "LED lanterns double as backup space heaters in cold bedrooms",
-              "correct": false
+              "label": "LEDs prevent blackout house fires and unplugging prevents restoration surges",
+              "correct": true
             },
             {
               "id": "c",
-              "label": "Unattended or bumped candles cause severe outage house fires when EMS is stretched",
-              "correct": true
+              "label": "Wax candles deplete indoor oxygen in minutes and surges only hit unplugged gear",
+              "correct": false
             },
             {
               "id": "u",
@@ -191,7 +191,7 @@
               "is_unsure": true
             }
           ],
-          "explanation": "Open flames easily tip over in dark rooms or near blankets, making battery LED lighting dramatically safer during blackouts."
+          "explanation": "Bumped or unattended candles cause severe outage house fires when response is delayed, and unplugging sensitive electronics avoids power-return surges."
         }
       ]
     },
@@ -206,18 +206,18 @@
           "options": [
             {
               "id": "a",
-              "label": "Refrigerator ~4 hours; full freezer ~48 hours (24 hours half-full)",
-              "correct": true
+              "label": "Fridge ~24 hours; full freezer ~7 days regardless of how full it is",
+              "correct": false
             },
             {
               "id": "b",
-              "label": "Refrigerator ~24 hours; full freezer ~7 days regardless of load",
+              "label": "Fridge ~12 hours; full freezer ~12 hours even when packed tightly",
               "correct": false
             },
             {
               "id": "c",
-              "label": "Refrigerator ~12 hours; full freezer ~12 hours when packed tight",
-              "correct": false
+              "label": "Fridge ~4 hours; full freezer ~48 hours (24 hours if half-full)",
+              "correct": true
             },
             {
               "id": "u",
@@ -232,21 +232,21 @@
           "id": "hob-bft-q2",
           "criterion_index": 1,
           "critical_safety": true,
-          "prompt": "Power has been out for 9 hours and your fridge thermometer reads 52°F. The cooked chicken still smells fine. What should you do?",
+          "prompt": "Power has been out for 9 hours and your fridge thermometer reads 52°F (ambient 92°F). Cooked chicken still smells fine. What should you do?",
           "options": [
             {
               "id": "a",
-              "label": "Take a small taste to verify whether it has started turning sour",
+              "label": "Boil the chicken thoroughly for five minutes so any bacterial toxins vanish",
               "correct": false
             },
             {
               "id": "b",
-              "label": "Discard it—perishables above 40°F for 2+ hours can harbor invisible bacteria",
+              "label": "Discard it—perishables above 40°F for 2+ hrs (1 hr >90°F) are unsafe",
               "correct": true
             },
             {
               "id": "c",
-              "label": "Reheat it thoroughly to boiling so any bacterial toxins disappear",
+              "label": "Take a small taste first to confirm whether spoilage has actually started",
               "correct": false
             },
             {
@@ -266,18 +266,18 @@
           "options": [
             {
               "id": "a",
-              "label": "Shelf-stable canned food first, then freezer items, then fridge items",
-              "correct": false
+              "label": "Fridge perishables first, then thawing freezer food, then pantry",
+              "correct": true
             },
             {
               "id": "b",
-              "label": "Keep opening the freezer every two hours to eat the softest items first",
+              "label": "Shelf-stable canned meals first, then freezer items, then fridge food",
               "correct": false
             },
             {
               "id": "c",
-              "label": "Fridge perishables first, then thawing freezer food, then shelf-stable pantry",
-              "correct": true
+              "label": "Open the freezer every two hours to eat the softest frozen items first",
+              "correct": false
             },
             {
               "id": "u",
@@ -301,17 +301,17 @@
           "options": [
             {
               "id": "a",
-              "label": "It protects bare feet from dark-room trips or broken glass during night outages",
-              "correct": true
-            },
-            {
-              "id": "b",
-              "label": "It keeps shoes insulated from floor drafts during winter blackouts",
+              "label": "It allows leaving the building rapidly without checking exit routes first",
               "correct": false
             },
             {
+              "id": "b",
+              "label": "It prevents dark-room falls and broken-glass cuts during night outages",
+              "correct": true
+            },
+            {
               "id": "c",
-              "label": "It lets you leave home immediately without checking exit safety first",
+              "label": "It keeps bedroom floors insulated from cold winter hallway drafts",
               "correct": false
             },
             {
@@ -326,22 +326,22 @@
         {
           "id": "hob-hhs-q2",
           "criterion_index": 1,
-          "critical_safety": false,
+          "critical_safety": true,
           "prompt": "What does the PASS acronym stand for when operating a portable fire extinguisher on a small, contained fire?",
           "options": [
             {
               "id": "a",
-              "label": "Point at flames, Activate valve, Spray high, Step closer",
-              "correct": false
-            },
-            {
-              "id": "b",
               "label": "Pull pin, Aim low at base of fire, Squeeze handle, Sweep side to side",
               "correct": true
             },
             {
+              "id": "b",
+              "label": "Point high at flame tops, Activate valve, Spray steadily, Step closer",
+              "correct": false
+            },
+            {
               "id": "c",
-              "label": "Pause to assess, Alert neighbors, Shut windows, Smother top",
+              "label": "Pause to assess smoke, Alert hallway neighbors, Shut doors, Smother top",
               "correct": false
             },
             {
@@ -351,22 +351,22 @@
               "is_unsure": true
             }
           ],
-          "explanation": "Aiming low at the fuel base and sweeping side-to-side extinguishes small contained fires; if it spreads or fills the room with smoke, evacuate immediately."
+          "explanation": "Aiming low at the fuel base and sweeping side-to-side extinguishes small contained fires; evacuate immediately if smoke builds or flames spread."
         },
         {
           "id": "hob-hhs-q3",
           "criterion_index": 2,
           "critical_safety": true,
-          "prompt": "Which storage practice is unsafe for emergency fuel or household bleach?",
+          "prompt": "Which storage practice is unsafe for emergency fuel or household chemicals?",
           "options": [
             {
               "id": "a",
-              "label": "Keeping unscented bleach upright on a cool shelf out of children's reach",
+              "label": "Storing spare alkaline batteries in a dry, labeled tub at room temperature",
               "correct": false
             },
             {
               "id": "b",
-              "label": "Keeping spare alkaline batteries in a dry, labeled container at room temperature",
+              "label": "Keeping unscented bleach upright on a cool shelf out of children's reach",
               "correct": false
             },
             {
@@ -392,21 +392,21 @@
           "id": "hob-vsr-q1",
           "criterion_index": 0,
           "critical_safety": false,
-          "prompt": "Why is keeping your gas tank at least half-full (or EV charged) important ahead of severe weather?",
+          "prompt": "Why is keeping your gas tank at least half-full (or EV buffered) important ahead of severe weather?",
           "options": [
             {
               "id": "a",
-              "label": "Gas pumps and chargers lose power in blackouts, and fuel supports safe evacuation",
+              "label": "Electric fuel pumps and chargers fail in blackouts, limiting evacuation",
               "correct": true
             },
             {
               "id": "b",
-              "label": "Half-full tanks prevent tires from losing air pressure in cold fronts",
+              "label": "Half-full tanks keep vehicle tires from losing air pressure in cold snaps",
               "correct": false
             },
             {
               "id": "c",
-              "label": "Car engines cannot idle safely unless the fuel tank is above 75%",
+              "label": "Car cabin heaters cannot circulate warm air below half a tank of fuel",
               "correct": false
             },
             {
@@ -426,17 +426,17 @@
           "options": [
             {
               "id": "a",
-              "label": "Seal all windows tightly and run the engine nonstop overnight",
+              "label": "Leave the vehicle right away and walk cross-country in whiteout conditions",
               "correct": false
             },
             {
               "id": "b",
-              "label": "Verify the exhaust tailpipe is completely clear of snow and crack a downwind window",
+              "label": "Clear snow completely from the exhaust tailpipe and crack a downwind window",
               "correct": true
             },
             {
               "id": "c",
-              "label": "Leave the car immediately and walk cross-country in whiteout visibility",
+              "label": "Seal every window tightly and leave the engine idling continuously overnight",
               "correct": false
             },
             {
@@ -452,21 +452,21 @@
           "id": "hob-vsr-q3",
           "criterion_index": 2,
           "critical_safety": false,
-          "prompt": "Why should a seasonal vehicle kit be swapped twice a year (spring and autumn)?",
+          "prompt": "Why should a seasonal car bin or commuter pouch be refreshed twice a year (spring and autumn)?",
           "options": [
             {
               "id": "a",
-              "label": "Flashlight bulbs expire automatically every six months inside trunks",
+              "label": "Standard LED flashlight bulbs burn out automatically every six months in storage",
               "correct": false
             },
             {
               "id": "b",
-              "label": "Local traffic laws require carrying snow chains year-round in all states",
+              "label": "Regional highway rules mandate carrying winter tire traction aids year-round",
               "correct": false
             },
             {
               "id": "c",
-              "label": "Extreme summer heat degrades water/meds while winter needs extra layers and traction",
+              "label": "Summer heat degrades water/meds while winter needs warm layers and traction",
               "correct": true
             },
             {
@@ -491,17 +491,17 @@
           "options": [
             {
               "id": "a",
-              "label": "It protects household budgets, reduces overwhelm, and builds lasting familiarity",
-              "correct": true
-            },
-            {
-              "id": "b",
-              "label": "Stores forbid buying more than three gallons of water per household visit",
+              "label": "Preparedness supplies only stay usable if purchased over twelve separate trips",
               "correct": false
             },
             {
+              "id": "b",
+              "label": "It fits real budgets, avoids overwhelm, and builds lasting familiarity",
+              "correct": true
+            },
+            {
               "id": "c",
-              "label": "Preparedness kits only work properly if assembled over exactly twelve months",
+              "label": "Grocery stores cap household bottled-water purchases to three gallons monthly",
               "correct": false
             },
             {
@@ -521,18 +521,18 @@
           "options": [
             {
               "id": "a",
-              "label": "Every 5 years",
+              "label": "Every 3 to 5 years",
               "correct": false
             },
             {
               "id": "b",
-              "label": "Every 6 months",
-              "correct": true
+              "label": "Only if the water turns cloudy",
+              "correct": false
             },
             {
               "id": "c",
-              "label": "Never, as long as the lid stays closed",
-              "correct": false
+              "label": "Every 6 months",
+              "correct": true
             },
             {
               "id": "u",
@@ -547,22 +547,22 @@
           "id": "hob-rac-q3",
           "criterion_index": 2,
           "critical_safety": false,
-          "prompt": "What is the most reliable way to remember twice-yearly supply and battery refreshes without nagging or stress?",
+          "prompt": "What is the most reliable way to keep twice-yearly supply and battery refreshes happening without stress?",
           "options": [
             {
               "id": "a",
-              "label": "Rely on memory whenever a severe storm warning hits the news",
-              "correct": false
+              "label": "Tie a 15-minute checklist to recurring cues like spring/fall clock changes",
+              "correct": true
             },
             {
               "id": "b",
-              "label": "Empty and repack every bin in the home on the first day of every month",
+              "label": "Unpack and inventory every emergency container on the first of each month",
               "correct": false
             },
             {
               "id": "c",
-              "label": "Tie a 15-minute checklist to recurring calendar cues like spring/fall clock changes",
-              "correct": true
+              "label": "Wait until a severe storm watch is issued before checking batteries and water",
+              "correct": false
             },
             {
               "id": "u",

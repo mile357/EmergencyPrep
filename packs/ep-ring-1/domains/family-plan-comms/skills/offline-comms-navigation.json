@@ -28,7 +28,7 @@
       "criteria": [
         "Downloads offline regional map tiles covering home, work, school, hospitals, and evacuation corridors onto a phone AND stages a marked paper road/transit map in the household kit.",
         "Runs a 10-minute airplane-mode dry run verifying offline map routing and smartphone ultra-low-power settings.",
-        "Demonstrates reception on at least one non-internet broadcast receiver (portable/crank NOAA or AM/FM radio, OR vehicle AM/FM radio for households without a portable unit; optional FRS/GMRS short-range channel check if radios are owned)."
+        "Demonstrates reception on at least one non-internet broadcast receiver (portable/crank NOAA or AM/FM radio, OR vehicle AM/FM radio; OR for car-free households without a portable radio yet, verifies local NOAA/AM-FM station frequencies on the offline card and logs an affordable battery/crank radio on the priority list)."
       ]
     },
     "4.0": {

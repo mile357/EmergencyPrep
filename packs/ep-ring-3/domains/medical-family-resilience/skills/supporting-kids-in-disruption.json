@@ -10,7 +10,7 @@
     "2.0": {
       "label": "Foundational Knowledge",
       "criteria": [
-        "Explains how to talk to children of different ages during an outage: give brief, truthful facts matched to their questions, emphasize concrete safety plans and helpers, limit repetitive alarming news broadcasts, and never make false promises you cannot guarantee.",
+        "Explains how to support children of different ages during an outage: start with Active Listening (reflecting a child's feelings, fears, or frustration before reassuring), then give brief truthful facts matched to their questions, emphasize concrete safety plans and helpers, limit alarming news loops, and never make promises you cannot guarantee.",
         "Explains why preserving predictable daily anchors (mealtimes, outdoor/indoor movement, quiet reading, familiar bedtime rituals) reduces child anxiety and behavioral regression during multi-day disruptions.",
         "Identifies practical ways to give kids safe, age-appropriate agency (small helpful roles like flashlight checker or story picker) paired with zero-power comfort and play supplies."
       ]
@@ -18,9 +18,9 @@
     "3.0": {
       "label": "Independent Mastery (Target — Scripts, Rhythm Card & Zero-Cost Kit)",
       "criteria": [
-        "Writes two brief, reassuring outage explanation scripts (one for a young child ~4–8 and one for an older child/tween ~9–13) combining calm honesty, concrete safety actions, and open invitation for questions—with zero fear-mongering.",
-        "Designs a 1-page Daily Outage Rhythm Card anchoring morning, midday movement/play, quiet rest, helpful mini-roles, and familiar bedtime transitions without screens.",
-        "Stages a compact, zero-to-low-cost screen-free comfort and activity kit from items already at home (card/board games, sketchbook/pencils, favorite books, small lantern, comfort item, or audiobooks pre-downloaded offline)."
+        "Writes two brief, reassuring outage conversation guides (one for a young child ~4–8 and one for an older child/tween ~9–13) modeling Active Listening first, followed by calm honesty, concrete safety actions, and open questions—with zero fear-mongering.",
+        "Designs (co-creating with children whenever present) a 1-page Daily Outage Rhythm Card anchoring morning, midday movement/play, quiet rest, kid-chosen helpful mini-roles, and familiar screen-free bedtime transitions.",
+        "Stages (inviting children to pick favorites when present) a compact, zero-to-low-cost screen-free comfort and activity kit from items already at home (games, sketchbooks, favorite books, small lantern, comfort item, or pre-downloaded offline audiobooks)."
       ]
     },
     "4.0": {
@@ -59,6 +59,21 @@
       "duration_or_scope": "10 min guide",
       "co_review_recommended": false,
       "notes": "Practical ways to involve children in calm readiness and comfort-kit packing without sparking anxiety."
+    },
+    {
+      "title": "Parent Effectiveness Training (P.E.T.) — Active Listening & Method III",
+      "type": "guide",
+      "author_or_source": "Gordon Training International",
+      "url": "https://www.gordontraining.com/parent-programs/parent-effectiveness-training-p-e-t/",
+      "age_band": "12-18",
+      "covers_levels": [
+        "2.0",
+        "3.0",
+        "4.0"
+      ],
+      "duration_or_scope": "10 min overview of Active Listening & No-Lose collaboration",
+      "co_review_recommended": false,
+      "notes": "Foundational overview of Dr. Thomas Gordon's Active Listening and collaborative family problem-solving."
     }
   ]
 }

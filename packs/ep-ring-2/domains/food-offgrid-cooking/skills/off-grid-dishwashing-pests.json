@@ -18,7 +18,7 @@
     "2.0": {
       "label": "Foundational Knowledge",
       "criteria": [
-        "Explains the 3-basin minimal-water dishwashing sequence (scrape/wipe dry first -> hot soapy wash -> clean rinse -> cold sanitizing dip with ~1 tablespoon unscented bleach per gallon -> air-dry cleanly).",
+        "Explains the 3-basin minimal-water dishwashing sequence: scrape/wipe dry first -> hot soapy wash -> clean rinse -> cool/lukewarm (55°F–75°F) sanitizing dip with 1 teaspoon unscented 6%–8.25% liquid bleach per gallon of clean water (~80–110 ppm, safely under the 200 ppm no-rinse food-contact ceiling) for >=1 minute -> air-dry completely (never towel-dry).",
         "Explains when using paper plates, foil pot liners, or parchment saves critical drinking water vs. when reusable cookware makes more sense.",
         "Identifies how rodents, ants, and pantry moths breach cardboard boxes and thin plastic bags during outages—and why sealed glass, metal, or thick food-grade HDPE containers keep staples safe."
       ]
@@ -41,18 +41,32 @@
   },
   "resources": [
     {
-      "title": "Emergency Disinfection of Drinking Water & Sanitizing Ratios",
+      "title": "Food and Water Safety During Power Outages and Floods",
       "type": "guide",
-      "author_or_source": "U.S. Environmental Protection Agency (EPA)",
-      "url": "https://www.epa.gov/ground-water-and-drinking-water/emergency-disinfection-drinking-water",
+      "author_or_source": "U.S. Food and Drug Administration (FDA)",
+      "url": "https://www.fda.gov/food/buy-store-serve-safe-food/food-and-water-safety-during-power-outages-and-floods",
       "age_band": "all-ages",
       "covers_levels": [
         "2.0",
         "3.0"
       ],
-      "duration_or_scope": "10 min reference",
+      "duration_or_scope": "10 min authoritative sanitizing & food-safety guide",
       "co_review_recommended": false,
-      "notes": "Clarifies safe unscented bleach handling and keeping clean water separate from wash water."
+      "notes": "Official federal guidance on safe bleach sanitizing ratios for cookware, surfaces, and utensils during outages."
+    },
+    {
+      "title": "Food Safety in Emergencies",
+      "type": "guide",
+      "author_or_source": "American Red Cross",
+      "url": "https://www.redcross.org/get-help/how-to-prepare-for-emergencies/types-of-emergencies/food-safety.html",
+      "age_band": "all-ages",
+      "covers_levels": [
+        "2.0",
+        "3.0"
+      ],
+      "duration_or_scope": "8 min guide",
+      "co_review_recommended": false,
+      "notes": "Practical household steps for sanitary food handling, pest-safe storage, and safe cleanup without running water."
     },
     {
       "title": "Emergency Food Storage & Survival Handbook",
@@ -62,7 +76,8 @@
       "age_band": "12-18",
       "covers_levels": [
         "2.0",
-        "3.0"
+        "3.0",
+        "4.0"
       ],
       "duration_or_scope": "Pest-Proof Storage & Off-Grid Kitchen section (~20 pages)",
       "co_review_recommended": false,

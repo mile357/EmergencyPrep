@@ -11,14 +11,14 @@
       "label": "Foundational Knowledge",
       "criteria": [
         "States the USDA blackout holding windows: an unopened refrigerator holds safe cold (~40°F or below) for about 4 hours, a full closed freezer holds for about 48 hours, and a half-full closed freezer holds for about 24 hours.",
-        "States the 40°F / 2-hour discard rule: perishable meat, poultry, seafood, eggs, dairy, and cut produce held above 40°F for 2 hours or more must be discarded—never rely on smell, appearance, or taste-testing.",
+        "States the USDA 40°F discard rule: perishable meat, poultry, seafood, eggs, dairy, and cut produce held above 40°F for 2 hours or more (or just 1 hour when ambient temperature exceeds 90°F during summer heatwaves) must be discarded—never rely on smell, appearance, or taste-testing.",
         "Explains the smart blackout eat-first sequence (use fridge perishables first, then thawing freezer items while still containing ice crystals or <=40°F, saving shelf-stable pantry items for last)."
       ]
     },
     "3.0": {
       "label": "Independent Mastery (Target — Zero-Purchase Launchpad, Zero Safety Violations)",
       "criteria": [
-        "Prints or hand-writes a 1-page USDA Blackout Food Triage Chart (4-hr fridge, 24/48-hr freezer, 40°F/2-hr discard, keep-vs.-discard table) and posts it inside a kitchen cabinet or pantry door.",
+        "Prints or hand-writes a 1-page USDA Blackout Food Triage Chart (4-hr fridge, 24/48-hr freezer, 40°F 2-hr / >90°F 1-hr discard, keep-vs.-discard table) and posts it inside a kitchen cabinet or pantry door.",
         "Checks whether the fridge and freezer have appliance thermometers (staging a thermometer if owned, or noting exact outage-start-time logging on the chart with zero new purchases required).",
         "Runs a 10-minute mock outage triage on the household's real current fridge and freezer contents—grouping items into Day 1 eat-first, safe-to-keep condiments/produce, and must-discard-after-4-hours categories with zero food-safety errors."
       ]
@@ -27,7 +27,7 @@
       "label": "Above & Beyond (Complete at least one)",
       "criteria": [
         "Optimizes freezer thermal mass (grouping frozen meats together on the bottom shelf to prevent drip contamination and filling empty freezer space with frozen water jugs that double as drinking water and ice packs) and measures freezer temperature stability.",
-        "Walks another household member through the live fridge triage chart and explains why 'when in doubt, throw it out' protects the household during an outage."
+        "Co-leads a quick, question-inviting fridge triage walkthrough with another household member, inviting them to test keep-vs.-discard decisions using the posted chart."
       ]
     }
   },
@@ -59,6 +59,21 @@
       "duration_or_scope": "8 min guide",
       "co_review_recommended": false,
       "notes": "Federal reference covering blackout food preservation, safe eat-first order, and pantry readiness."
+    },
+    {
+      "title": "Food and Water Safety During Power Outages and Floods",
+      "type": "guide",
+      "author_or_source": "U.S. Food and Drug Administration (FDA)",
+      "url": "https://www.fda.gov/food/buy-store-serve-safe-food/food-and-water-safety-during-power-outages-and-floods",
+      "age_band": "all-ages",
+      "covers_levels": [
+        "2.0",
+        "3.0",
+        "4.0"
+      ],
+      "duration_or_scope": "10 min authoritative federal chart",
+      "co_review_recommended": false,
+      "notes": "Official federal 4-hour fridge, 48-hour freezer, and 40°F 2-hour (>90°F 1-hour) discard reference."
     }
   ]
 }

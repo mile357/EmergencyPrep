@@ -16,18 +16,18 @@
           "options": [
             {
               "id": "a",
-              "label": "Familiar foods prevent kid refusal, GI upset, and expired wasted stockpiles",
-              "correct": true
+              "label": "Supermarket canned foods last indefinitely without needing any rotation",
+              "correct": false
             },
             {
               "id": "b",
-              "label": "Everyday supermarket foods never expire even after twenty years on a shelf",
+              "label": "Specialty emergency food buckets lack basic carbohydrates and calories",
               "correct": false
             },
             {
               "id": "c",
-              "label": "Specialty emergency buckets contain zero carbohydrates or calories",
-              "correct": false
+              "label": "Familiar foods avoid kid refusal, GI upset, and wasted expired stockpiles",
+              "correct": true
             },
             {
               "id": "u",
@@ -46,17 +46,17 @@
           "options": [
             {
               "id": "a",
-              "label": "Salty foods spoil faster at room temperature than unrefrigerated fresh milk",
+              "label": "High sodium blocks your body from absorbing protein during cold weather",
               "correct": false
             },
             {
               "id": "b",
-              "label": "High-sodium foods spike thirst and drain limited emergency drinking water",
+              "label": "High-sodium foods spike thirst and drain scarce drinking water",
               "correct": true
             },
             {
               "id": "c",
-              "label": "Salt prevents manual can openers from sealing lids cleanly",
+              "label": "Salty shelf-stable snacks spoil faster at room temperature than canned soup",
               "correct": false
             },
             {
@@ -72,22 +72,22 @@
           "id": "foc-pcp-q3",
           "criterion_index": 2,
           "critical_safety": false,
-          "prompt": "Before buying bulk dry rice or pasta for a 14-day pantry, what critical resource must you match against those foods?",
+          "prompt": "Before stocking bulk dry rice or pasta for a 14-day pantry, what critical resource must you match against those foods?",
           "options": [
             {
               "id": "a",
-              "label": "Whether the grocery store accepts contactless tap-to-pay during blackouts",
-              "correct": false
+              "label": "Extra cooking water and safe off-grid fuel needed to boil them",
+              "correct": true
             },
             {
               "id": "b",
-              "label": "Electric stand-mixer wattage needed to knead dried grains",
+              "label": "Extra freezer thermal space needed to keep dry grains pest-free",
               "correct": false
             },
             {
               "id": "c",
-              "label": "Extra cooking water and safe off-grid fuel needed to rehydrate and boil them",
-              "correct": true
+              "label": "High-wattage electric appliances needed to rehydrate dried starches",
+              "correct": false
             },
             {
               "id": "u",
@@ -111,17 +111,17 @@
           "options": [
             {
               "id": "a",
+              "label": "Plain salted pretzels, sweet soda, and dry bouillon seasoning cubes",
+              "correct": false
+            },
+            {
+              "id": "b",
               "label": "Canned black beans, tortillas, peanut butter, and canned fruit",
               "correct": true
             },
             {
-              "id": "b",
-              "label": "Raw dried kidney beans, frozen broccoli, and uncooked white rice",
-              "correct": false
-            },
-            {
               "id": "c",
-              "label": "Three bags of salty pretzels with zero protein or fiber",
+              "label": "Raw dried red kidney beans, frozen peas, and uncooked white rice",
               "correct": false
             },
             {
@@ -141,17 +141,17 @@
           "options": [
             {
               "id": "a",
-              "label": "Giant #10 cans cannot be opened with any manual hand-crank can opener",
-              "correct": false
-            },
-            {
-              "id": "b",
-              "label": "With no working fridge, opened leftovers spoil within hours and create waste",
+              "label": "Without refrigeration, opened leftovers spoil within hours and risk illness",
               "correct": true
             },
             {
+              "id": "b",
+              "label": "Bulk #10 cans cannot be opened safely with standard manual can openers",
+              "correct": false
+            },
+            {
               "id": "c",
-              "label": "Standard cans contain twice as many calories per ounce as bulk cans",
+              "label": "Single-meal cans remain sterile for three days at room temperature opened",
               "correct": false
             },
             {
@@ -167,16 +167,16 @@
           "id": "foc-ncm-q3",
           "criterion_index": 2,
           "critical_safety": false,
-          "prompt": "Which dry grain expands no-cook meal options simply by cold-soaking in room-temperature water?",
+          "prompt": "Which dry grain expands no-cook meal options safely by cold-soaking in room-temperature water?",
           "options": [
             {
               "id": "a",
-              "label": "Whole dried chickpeas or raw split peas",
+              "label": "Uncooked dried split peas or chickpeas",
               "correct": false
             },
             {
               "id": "b",
-              "label": "Uncooked raw kidney beans",
+              "label": "Raw dried red kidney beans",
               "correct": false
             },
             {
@@ -191,7 +191,7 @@
               "is_unsure": true
             }
           ],
-          "explanation": "Rolled oats and couscous rehydrate safely in cool water with zero heat, whereas raw dried beans require thorough boiling."
+          "explanation": "Rolled oats and couscous rehydrate safely in cool water with zero heat, whereas raw dried kidney beans are toxic unless thoroughly boiled."
         }
       ]
     },
@@ -202,21 +202,21 @@
           "id": "foc-ogc-q1",
           "criterion_index": 0,
           "critical_safety": true,
-          "prompt": "It is pouring rain outside during a blackout. Is it safe to cook dinner on a propane camp stove or charcoal grill inside a garage with the door half open?",
+          "prompt": "It is pouring rain outside during a blackout. Is it safe to cook on a propane camp stove or charcoal grill inside a garage with the door half open?",
           "options": [
             {
               "id": "a",
-              "label": "No—charcoal grills and camp stoves build lethal carbon monoxide even in open garages",
+              "label": "No—grills and camp stoves build lethal CO even inside open garages",
               "correct": true
             },
             {
               "id": "b",
-              "label": "Yes, as long as you keep cooking time under twenty minutes",
+              "label": "Yes—keeping cooking under twenty minutes keeps exhaust levels harmless",
               "correct": false
             },
             {
               "id": "c",
-              "label": "Yes, if a portable battery fan blows air toward the doorway",
+              "label": "Yes—placing a portable battery fan behind the grill clears all fumes",
               "correct": false
             },
             {
@@ -236,17 +236,17 @@
           "options": [
             {
               "id": "a",
-              "label": "A small tabletop charcoal hibachi set on the kitchen stovetop under the vent hood",
+              "label": "Outdoor propane camping burner placed right beside an open bedroom window",
               "correct": false
             },
             {
               "id": "b",
-              "label": "A portable battery power station running a low-watt kettle + insulated thermos rehydration",
+              "label": "Battery power station with low-watt kettle, thermos meal, or no-cook menu",
               "correct": true
             },
             {
               "id": "c",
-              "label": "A camping propane burner placed right beside an open apartment window",
+              "label": "Small tabletop charcoal grill set directly under the kitchen range hood",
               "correct": false
             },
             {
@@ -256,27 +256,27 @@
               "is_unsure": true
             }
           ],
-          "explanation": "Battery power stations emit zero exhaust indoors, making low-watt electric kettles and no-cook meals completely safe for apartments."
+          "explanation": "Battery stations and no-cook/thermos methods produce zero indoor exhaust; never burn charcoal or outdoor propane stoves inside an apartment."
         },
         {
           "id": "foc-ogc-q3",
           "criterion_index": 2,
           "critical_safety": true,
-          "prompt": "Where should spare 1-lb or 20-lb propane cylinders be stored safely between outages?",
+          "prompt": "What is the safest fire-suppression staging beside a propane camp stove—and where should spare propane cylinders be stored?",
           "options": [
             {
               "id": "a",
-              "label": "Under the kitchen sink next to the water shutoff for fast access",
+              "label": "A full bucket of cold water right beside the stove; spare cylinders under the sink",
               "correct": false
             },
             {
               "id": "b",
-              "label": "Lying flat inside a bedroom closet near winter blankets",
+              "label": "Damp kitchen dish towels draped over the burner; spare cylinders flat in a closet",
               "correct": false
             },
             {
               "id": "c",
-              "label": "Strictly outdoors in an upright, shaded, ventilated spot—never inside basements or closets",
+              "label": "Class ABC/BC extinguisher, metal lid, or baking soda (never water); cylinders outdoors",
               "correct": true
             },
             {
@@ -286,7 +286,7 @@
               "is_unsure": true
             }
           ],
-          "explanation": "Propane is heavier than air and leaks pool indoors near ignition sources—always store propane cylinders upright outdoors."
+          "explanation": "Water causes explosive flare-ups on grease or fuel fires (reserve water strictly for cooled charcoal embers), and propane cylinders belong upright outdoors."
         }
       ]
     },
@@ -301,17 +301,17 @@
           "options": [
             {
               "id": "a",
-              "label": "At the back of the row so older dated items move forward to be eaten first",
-              "correct": true
-            },
-            {
-              "id": "b",
-              "label": "Right in the front so the newest food always gets cooked first",
+              "label": "Inside a separate sealed storage bin untouched for five full years",
               "correct": false
             },
             {
+              "id": "b",
+              "label": "Behind older dated items so front-row stock gets eaten first",
+              "correct": true
+            },
+            {
               "id": "c",
-              "label": "In a separate sealed attic bin that stays untouched for five years",
+              "label": "Right in front so the freshest groceries always get cooked first",
               "correct": false
             },
             {
@@ -327,22 +327,22 @@
           "id": "foc-fpr-q2",
           "criterion_index": 1,
           "critical_safety": true,
-          "prompt": "While organizing your pantry, you find a canned soup whose lid is visibly bulging outward. What should you do?",
+          "prompt": "Which two canned/pantry food safety rules are mandatory during a pantry inspection?",
           "options": [
             {
               "id": "a",
-              "label": "Boil the soup for three minutes to make it safe since it is within its best-by date",
+              "label": "Boil bulging canned soup for three minutes; ignore dates on infant formula cans",
               "correct": false
             },
             {
               "id": "b",
-              "label": "Discard it immediately without opening or tasting—bulging signals dangerous bacterial gas",
-              "correct": true
+              "label": "Sniff swollen cans outdoors first; discard every canned veggie past its Best-By",
+              "correct": false
             },
             {
               "id": "c",
-              "label": "Open it outdoors to release pressure and sniff it before deciding",
-              "correct": false
+              "label": "Discard bulging/leaking cans immediately; treat infant formula Use-By as strict",
+              "correct": true
             },
             {
               "id": "u",
@@ -351,28 +351,28 @@
               "is_unsure": true
             }
           ],
-          "explanation": "Swollen, leaking, rusted, or deeply seam-dented cans can harbor botulism toxin and must be discarded immediately."
+          "explanation": "Swollen/leaking/seam-dented cans can harbor botulism toxin, and infant formula 'Use By' dates are strict federal safety limits unlike general pantry quality dates."
         },
         {
           "id": "foc-fpr-q3",
           "criterion_index": 2,
           "critical_safety": false,
-          "prompt": "What makes a FIFO pantry rotation rhythm stick reliably over months without relying on willpower?",
+          "prompt": "What makes a 14-day FIFO pantry habit stick cleanly without willpower or nagging?",
           "options": [
             {
               "id": "a",
-              "label": "Requiring a strict 90-minute spreadsheet inventory every single Sunday",
-              "correct": false
+              "label": "Anchor -> Tiny Behavior -> immediate Shine tied to dinner prep & groceries",
+              "correct": true
             },
             {
               "id": "b",
-              "label": "Replacing the entire 14-day pantry from scratch every 30 days",
+              "label": "Replacing your entire two-week food reserve from scratch every thirty days",
               "correct": false
             },
             {
               "id": "c",
-              "label": "Anchoring it to a regular grocery-unloading cue with a graceful reset after busy weeks",
-              "correct": true
+              "label": "A strict 90-minute weekly spreadsheet audit with zero missed weeks allowed",
+              "correct": false
             },
             {
               "id": "u",
@@ -381,7 +381,7 @@
               "is_unsure": true
             }
           ],
-          "explanation": "Tying a tiny 2-minute rotation step to unpacking groceries keeps friction low and recovers easily if a week gets hectic."
+          "explanation": "Pairing a tiny check with frequent dinner-prep/grocery cues plus a quick celebration wires the habit and recovers easily after busy weeks."
         }
       ]
     },
@@ -391,23 +391,23 @@
         {
           "id": "foc-bsl-q1",
           "criterion_index": 0,
-          "critical_safety": false,
-          "prompt": "Which dry staple cooks fastest with the least fuel and water during a prolonged outage?",
+          "critical_safety": true,
+          "prompt": "Why must raw dry red kidney beans NEVER be cold-soaked or cooked solely at low temperature in a retained-heat box?",
           "options": [
             {
               "id": "a",
-              "label": "Red lentils, couscous, quick oats, or angel-hair pasta",
-              "correct": true
+              "label": "Dry red kidney beans simply stay crunchy unless simmered with added baking soda",
+              "correct": false
             },
             {
               "id": "b",
-              "label": "Whole unsoaked dry kidney beans or whole barley",
+              "label": "Kidney beans lose all dietary fiber whenever soaked in room-temperature water",
               "correct": false
             },
             {
               "id": "c",
-              "label": "Thick steel-cut oats boiled uncovered for 45 minutes",
-              "correct": false
+              "label": "Undercooked kidney beans contain toxic lectin (PHA); soak & boil >=10–30 min at 212°F",
+              "correct": true
             },
             {
               "id": "u",
@@ -416,7 +416,7 @@
               "is_unsure": true
             }
           ],
-          "explanation": "Fast-cooking staples like red lentils, couscous, and quick oats slash fuel consumption compared to dense whole beans."
+          "explanation": "Per the FDA, undercooked dry red kidney beans heated below 212°F become up to 5x more toxic due to phytohaemagglutinin—use canned kidney beans for low-fuel meals."
         },
         {
           "id": "foc-bsl-q2",
@@ -426,17 +426,17 @@
           "options": [
             {
               "id": "a",
-              "label": "It eliminates the need to ever wash hands before eating",
-              "correct": false
-            },
-            {
-              "id": "b",
-              "label": "It cuts active boiling time dramatically and lets you use exact absorption water",
+              "label": "It slashes boil time and lets you cook with exact absorption water",
               "correct": true
             },
             {
+              "id": "b",
+              "label": "It eliminates the need to keep a lid on the pot while simmering",
+              "correct": false
+            },
+            {
               "id": "c",
-              "label": "It doubles the protein content of plain white pasta automatically",
+              "label": "It sterilizes untreated tap water without needing boiling or bleach",
               "correct": false
             },
             {
@@ -452,22 +452,22 @@
           "id": "foc-bsl-q3",
           "criterion_index": 2,
           "critical_safety": false,
-          "prompt": "How does retained-heat ('haybox' / insulated-pot) cooking finish a pot of rice or lentils after turning off the stove?",
+          "prompt": "How does retained-heat ('haybox' / insulated-pot) cooking finish safe fast-cooking grains or lentils after turning off the stove?",
           "options": [
             {
               "id": "a",
-              "label": "Setting the uncovered pot in direct window sunlight for ten minutes",
+              "label": "Set the uncovered pot in direct window sunlight for fifteen minutes",
               "correct": false
             },
             {
               "id": "b",
-              "label": "Pouring cold water into the pot immediately to lock in steam pressure",
-              "correct": false
+              "label": "Wrap the covered boiling pot tightly in towels/cooler to finish above 140°F",
+              "correct": true
             },
             {
               "id": "c",
-              "label": "Wrapping the covered boiling pot tightly in towels inside a cooler traps heat to finish cooking",
-              "correct": true
+              "label": "Stir cold water into the pot immediately to seal steam inside the lid",
+              "correct": false
             },
             {
               "id": "u",
@@ -486,22 +486,22 @@
         {
           "id": "foc-odp-q1",
           "criterion_index": 0,
-          "critical_safety": false,
-          "prompt": "In a 3-basin minimal-water dishwashing setup, what step BEFORE washing saves the most water?",
+          "critical_safety": true,
+          "prompt": "In a 3-basin minimal-water dishwashing setup, what is the safe CDC no-rinse sanitizing dip ratio and process after washing and rinsing?",
           "options": [
             {
               "id": "a",
-              "label": "Scraping and wiping plates completely clean with a spatula or paper towel first",
+              "label": "1 tsp unscented 6%–8.25% bleach per gallon cool water (>=1 min), air-dry",
               "correct": true
             },
             {
               "id": "b",
-              "label": "Soaking every dish in a full sink of hot running water for 15 minutes",
+              "label": "Skip soap completely and dip greasy plates straight into 1 tbsp bleach/gal",
               "correct": false
             },
             {
               "id": "c",
-              "label": "Skipping soap entirely and dipping greasy dishes straight into cold bleach",
+              "label": "1/4 cup scented bleach per gallon scalding-hot water (10 sec), towel-dry",
               "correct": false
             },
             {
@@ -511,28 +511,28 @@
               "is_unsure": true
             }
           ],
-          "explanation": "Removing food residue dry before dishes touch water keeps the wash basin clean and lets you wash a whole meal on cups of water."
+          "explanation": "1 teaspoon unscented bleach per gallon of cool/lukewarm water (~80–110 ppm, under the 200 ppm FDA limit) for >=1 minute followed by air-drying sanitizes safely."
         },
         {
           "id": "foc-odp-q2",
           "criterion_index": 1,
           "critical_safety": false,
-          "prompt": "Why is stocking a pack of paper plates or foil pot liners a smart water-conservation tool during a 2-week outage?",
+          "prompt": "Why is stocking paper plates or foil pot liners a smart water-conservation tool during a 2-week outage?",
           "options": [
             {
               "id": "a",
-              "label": "Paper plates disinfect raw meat automatically without needing soap",
+              "label": "Disposable paper plates neutralize raw-meat bacteria without soap",
               "correct": false
             },
             {
               "id": "b",
-              "label": "Cutting greasy dishwashing preserves limited potable water for drinking and hand hygiene",
-              "correct": true
+              "label": "Heavy-duty aluminum foil liners allow safe indoor charcoal cooking",
+              "correct": false
             },
             {
               "id": "c",
-              "label": "Foil liners let you cook safely over charcoal indoors",
-              "correct": false
+              "label": "Cutting greasy dishwashing saves scarce water for drinking and hygiene",
+              "correct": true
             },
             {
               "id": "u",
@@ -551,18 +551,18 @@
           "options": [
             {
               "id": "a",
-              "label": "Original thin cardboard boxes stacked directly on a garage floor",
+              "label": "Thin supermarket produce bags folded closed with plastic bread clips",
               "correct": false
             },
             {
               "id": "b",
-              "label": "Unsealed paper grocery bags clipped with a wooden clothespin",
-              "correct": false
+              "label": "Airtight glass jars, metal tins, or thick food-grade HDPE lidded tubs",
+              "correct": true
             },
             {
               "id": "c",
-              "label": "Airtight glass jars, metal tins, or thick food-grade HDPE lidded tubs off the floor",
-              "correct": true
+              "label": "Original cardboard cereal boxes stacked neatly on a cool garage floor",
+              "correct": false
             },
             {
               "id": "u",

@@ -12,14 +12,14 @@
       "criteria": [
         "Explains why carbon monoxide (CO) is invisible, odorless, and lethal, and lists early CO poisoning symptoms (headache, dizziness, nausea, confusion) that require immediately moving to fresh air and calling 911.",
         "States the strict 20-foot outdoor rule: portable generators, charcoal or gas grills, and outdoor camp stoves must NEVER run indoors, in garages (even with doors open), on enclosed porches, or within 20 feet of windows, doors, or vents.",
-        "Explains why battery LED flashlights, headlamps, and lanterns are vastly safer than open-flame candles during blackouts when fire-department response may be delayed."
+        "Explains why battery LED flashlights, headlamps, and lanterns are vastly safer than open-flame candles during blackouts and why unplugging sensitive electronics protects them from power-restoration surges."
       ]
     },
     "3.0": {
       "label": "Independent Mastery (Target — Zero-Purchase Launchpad, Zero Safety Violations)",
       "criteria": [
         "Tests every smoke alarm and carbon monoxide detector in the home or apartment, verifies battery backup (noting any expired or missing units on a priority fix list), and confirms CO alarms are placed near sleeping areas.",
-        "Audits blackout lighting using items already in the home, stages working flameless LED lights/flashlights in key rooms (bedroom, hallway, bathroom, kitchen), and removes open-flame candles from the blackout kit.",
+        "Audits blackout lighting using items already in the home, stages working flameless LED lights/flashlights in key rooms (logging any missing room lights on a priority fix list with zero Day-1 spend), and removes open-flame candles from the blackout kit.",
         "Walks out the property's safe outdoor clearance boundary (identifying where 20 feet from windows/vents falls, OR confirming zero-combustion rules for apartment balconies/hallways) and adds a 3-item surge-protection unplugging reminder (for major electronics during blackouts) onto the household outage card."
       ]
     },

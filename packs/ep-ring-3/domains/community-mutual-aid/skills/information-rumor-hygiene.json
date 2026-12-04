@@ -18,9 +18,9 @@
     "3.0": {
       "label": "Independent Mastery (Target — Dry Run & Offline Verification Card)",
       "criteria": [
-        "Applies the 3-step verification checklist across three realistic disaster rumor/scam scenarios (an unverified boil-water/curfew rumor, a caller demanding an upfront fee to process FEMA aid, and a door-to-door contractor demanding full cash upfront) explaining the exact safe response to each.",
+        "Completes a written 3-scenario Verification & Scam Response Worksheet (covering an unverified boil-water/curfew rumor, a caller demanding an upfront fee to process FEMA aid, and a door-to-door contractor demanding full cash upfront) recording the primary source to check and exact safe action for each.",
         "Adds verified official local information channels (county Emergency Management website/handle, electric/water utility outage numbers, local public radio frequency, and 211) to the household's printed offline Info Card.",
-        "Establishes a household 'Verify Before Sharing' norm so alarming word-of-mouth claims are checked calmly away from young children."
+        "Co-agrees on a brief 'Verify Before Sharing' household norm (keeping unverified alarms away from young children until checked) and writes it directly onto the printed offline Info Card alongside ReportFraud.ftc.gov."
       ]
     },
     "4.0": {
@@ -59,6 +59,21 @@
       "duration_or_scope": "10 min official portal",
       "co_review_recommended": false,
       "notes": "Official no-fee federal disaster assistance portal—knowing the real site prevents falling for paid impostor scams."
+    },
+    {
+      "title": "ReportFraud.ftc.gov — Official FTC Scam Reporting Portal",
+      "type": "guide",
+      "author_or_source": "Federal Trade Commission (FTC)",
+      "url": "https://reportfraud.ftc.gov/",
+      "age_band": "all-ages",
+      "covers_levels": [
+        "2.0",
+        "3.0",
+        "4.0"
+      ],
+      "duration_or_scope": "5 min official federal fraud-reporting tool",
+      "co_review_recommended": false,
+      "notes": "Official federal portal for reporting post-disaster contractor fraud, fake FEMA fees, and utility-impostor scams."
     }
   ]
 }

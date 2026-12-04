@@ -19,14 +19,14 @@
       "label": "Independent Mastery (Target — Printed Local Relief Directory)",
       "criteria": [
         "Researches and prints a 1-page Local Relief Directory tailored to their real city and county: 211 phone/text access, county Office of Emergency Management contact, two nearest public cooling/warming centers (e.g., library, recreation center), local food bank/community hub, and Red Cross shelter lookup.",
-        "Marks the exact locations of those local relief hubs onto the household's paper road/transit map so they can be reached with zero cell data.",
-        "Adds a 5-item Post-Outage Recovery Checklist (photos before cleanup, receipt envelope, breaker/appliance surge check, official boil-water lift check, and DisasterAssistance.gov reference) into the EFFAK binder."
+        "Marks the exact locations of those local relief hubs onto the household's paper road/transit map (or sketches a clean neighborhood hub route card if no paper map is staged yet) so they can be reached with zero cell data.",
+        "Adds a 5-item Post-Outage Recovery Checklist (photos before cleanup, receipt envelope, breaker/appliance surge check, official boil-water lift check, and DisasterAssistance.gov reference) into the household emergency binder."
       ]
     },
     "4.0": {
       "label": "Above & Beyond (Complete at least one)",
       "criteria": [
-        "Calls or checks their local county Emergency Management page to learn how local Points of Distribution (PODs) and medical-needs shelters are announced in their specific jurisdiction and appends those details to the printed directory.",
+        "Maps a constrained-access backup route to the nearest municipal cooling/warming center or relief hub (assuming the primary arterial road or bridge is blocked, or traveling without a car/with a stroller) and appends local county POD/medical-shelter announcement channels to the directory.",
         "Shares a clean copy of the Local Relief Directory with an older neighbor, new resident, or extended family member in the same county."
       ]
     }

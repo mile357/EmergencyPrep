@@ -16,6 +16,14 @@
         "soft": true
       },
       {
+        "type": "ring_breadth",
+        "ring": 2,
+        "min_level": 2.0,
+        "count_per_domain": 1,
+        "pack_id": "ep-ring-2",
+        "soft": true
+      },
+      {
         "type": "domain_count",
         "domain_id": "community-mutual-aid",
         "min_level": 2.0,

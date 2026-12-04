@@ -38,7 +38,7 @@ EmergencyPrep/
 
 | Design Pillar | Binding Standard |
 | :--- | :--- |
-| **`2 · 3 · 2` Balanced 3-Ring Symmetry** | **7 domains · 40 atomic skills** (~35% the size of `EntCurriculum`), clean Frontier Horizon pacing, custom `ring_titles`, and zero bloat. |
+| **`2 · 3 · 2` Balanced 3-Ring Symmetry** | **7 domains · 40 atomic skills** — compact enough to stay practical and approachable, with clean Frontier Horizon pacing, custom `ring_titles`, and zero bloat. |
 | **Strict `$0` / 15–30 Min Day-1 Launchpad** | All **6 Ring 1 Day-1 roots** (with **4 ⚡ 15-Min Wins**) require zero purchases and let a household reach Character Level 2 (`100 XP`) and bloom Ring 2 on Weekend 1. |
 | **Peacetime `3.0` Demonstration Rule** | Zero verbal-only `3.0`s: every skill uses **(a) Physical Walkthrough** (physically locate real shutoff/fixture + exact tool and demonstrate step-by-step *without interrupting live service*), **(b) Measurable Peacetime Dry Run** (e.g., thermometer delta for heat/cold sheltering, real zero-grid meal, dry-staged twin-bucket setup), or **(c) Printed Offline Reference Card** that works with zero power/internet. |
 | **Dual-Climate & Dual-Housing Parity** | Explicit contingencies for **both extreme heat and extreme cold** (US location-agnostic), plus **apartment/renter-safe `OR` pathways** on every utility, water, cooking, power, thermal, and transit skill. |
@@ -71,7 +71,8 @@ flowchart LR
   end
 
   HOB -- "utility-shutoff-mapping 2.0" --> WS
-  HOB -- "blackout-food-triage 2.0" --> FOC
+  HOB -- "blackout-food-triage 2.0 (OR)" --> FOC
+  FPC -- "stay-or-go-decisions 2.0 (OR)" --> FOC
   HOB -- "blackout-co-fire-safety 2.0" --> TSP
 
   R1 -. "both domains" .-> CKA
@@ -81,6 +82,7 @@ flowchart LR
   FPC -- "offline-comms-navigation 2.0" --> CMA
 
   R1 -. "1+ @ 3.0/domain" .-> CKB
+  R2 -. "1+ @ 2.0/domain" .-> CKB
   CKB -. "Capstone skill" .-> CMA
 ```
 
@@ -144,8 +146,8 @@ flowchart LR
    - *Peacetime 3.0*: Produces a 1-page household waste & sewer contingency plan covering no-flush triggers, drain backflow protection walkthrough, 14-day sealed containment for food scraps/diapers/medical trash when pickup halts, and safe graywater handling (yard dispersion vs. apartment sink/sealed containment).
 
 #### 4. `food-offgrid-cooking` — 2-Week Food & Off-Grid Cooking *(6 skills · `accent_hint: "#65A30D"`)*
-*Domain Unlock*: `home-outage-baseline.blackout-food-triage 2.0` (`soft: true`)
-1. `pantry-calorie-planning` — **14-Day "Store What You Eat" Pantry Plan** *(Starter · `[Artifact]`)*
+*Domain Unlock*: `home-outage-baseline.blackout-food-triage 2.0` OR `family-plan-comms.stay-or-go-decisions 2.0` (`soft: true`)
+1. `pantry-calorie-planning` — **14-Day 'Store What You Eat' Pantry Plan** *(Starter · `[Artifact]`)*
    - *Peacetime 3.0*: Builds a realistic 14-day household menu & calorie/protein check using foods the family actually eats (kid comfort foods, allergies, infant/elder dietary needs), reconciled against current pantry stock to list specific affordable shelf-stable additions.
 2. `no-cook-emergency-meals` — **Zero-Fuel & No-Cook Balanced Meals** *(Starter · `[Dry Run]`)*
    - *Peacetime 3.0*: Prepares and serves one complete, balanced zero-power/zero-heat household meal (using a manual can opener, shelf-stable proteins/grains/produce, and minimal cleanup) and confirms family/kid acceptability.
@@ -200,7 +202,7 @@ flowchart LR
    - *Peacetime 3.0*: Researches and prints a 1-page Local Relief Directory for the learner's real county/city (211, county Emergency Management, nearest Red Cross / municipal cooling & warming centers, food/water POD distribution hubs, and FEMA damage-documentation basics).
 4. `mutual-aid-interconnection` — **Plugging Into Community Mutual Aid Safely** *(prereq: `neighbor-readiness-mapping 2.0` + `official-relief-navigation 2.0` · `[Artifact]`)*
    - *Peacetime 3.0*: Identifies 2–3 real existing local civic, faith, school, or neighborhood mutual-aid networks, documenting how to request help cleanly without stigma, how to share surplus/skills within household boundaries, and safe food/water-sharing hygiene.
-5. `two-week-simulation-capstone` — **Household Resilience Dry-Run (Capstone)** *(prereq: Checkpoint B [`ep-ring-1` `1+` @ `3.0`/domain, `soft: true`] + `domain_count(community-mutual-aid, min_level=2.0, count=3)` · `[Dry Run + Artifact]`)*
+5. `two-week-simulation-capstone` — **Household Resilience Dry-Run (Capstone)** *(prereq: Checkpoint B [`ep-ring-1` `1+` @ `3.0`/domain + `ep-ring-2` `1+` @ `2.0`/domain, `soft: true`] + `domain_count(community-mutual-aid, min_level=2.0, count=3)` · `[Dry Run + Artifact]`)*
    - *Peacetime 3.0*: Completes a calm, opt-in household resilience simulation — **Live Mini-Outage Track**: 12–24 hours simulating no grid power/internet (staged lighting, offline info, zero-grid meal, minimal-water handwashing, family morale rhythm); **OR Dual-Climate Tabletop Track**: 90-minute Day 1 → Day 14 walkthrough for both extreme heat and extreme cold — followed by a 1-page after-action debrief updating the household gap list.
 
 ---
@@ -209,5 +211,5 @@ flowchart LR
 
 1. **Blueprint & Contracts**: Completed ([`docs/BLUEPRINT.md`](BLUEPRINT.md), [`docs/CONTRACTS.md`](CONTRACTS.md), [`AGENTS.md`](../AGENTS.md)).
 2. **Validator & Custom Icons**: Completed ([`scripts/validate_ep.py`](../scripts/validate_ep.py) + 7 monochrome `24×24` SVG domain emblems in `packs/ep-ring-N/icons/`).
-3. **Live Resource Verification**: Completed (all 47 unique external `https://` URLs live-verified HTTP 200 and all book ISBN-13 check digits verified).
-4. **3-Ring Pack Build & Audits**: Completed (`ep-ring-1`, `ep-ring-2`, `ep-ring-3` — 7 domains, 40 skills, 120 Schema v2 quiz items), passing standalone, combined, and live `lifeCurriculum` co-install validation with 0 errors and 0 warnings plus a fresh-context 4-lens curriculum audit.
+3. **Live Resource Verification**: Completed (all 52 unique external `https://` URLs live-verified HTTP 200 and all book ISBN-13 check digits verified).
+4. **3-Ring Pack Build & Audits**: Completed (`ep-ring-1`, `ep-ring-2`, `ep-ring-3` — 7 domains, 40 skills, 123 Schema v2 quiz items), passing standalone, combined, and live `lifeCurriculum` co-install validation with 0 errors and 0 warnings plus four independent clean-context SME/panel audits.

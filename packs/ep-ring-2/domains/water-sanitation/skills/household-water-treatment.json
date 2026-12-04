@@ -11,8 +11,9 @@
       "label": "Foundational Knowledge",
       "criteria": [
         "States the CDC/EPA rolling-boil standard (1 full minute at a rolling boil; 3 minutes above 6,500 feet / 2,000 meters) and why cloudy water must be pre-filtered or settled first.",
-        "States exact EPA/CDC household bleach disinfection rules: use ONLY fresh, unscented liquid chlorine bleach (5%–9% sodium hypochlorite—NEVER splashless, scented, or color-safe bleach), dose 8 drops (about 1/8 tsp) per gallon of clear water (16 drops if cloudy) for 6%–8.25% bleach, stir, and wait 30 minutes.",
-        "Explains the critical contamination limit: boiling and bleach kill germs (bacteria, viruses, parasites) but CANNOT remove fuel, industrial chemicals, heavy metals, or toxic algae—and states boil-water advisory rules (brushing teeth, washing produce, ice makers, baby formula)."
+        "States exact EPA/CDC household bleach disinfection rules: use ONLY fresh, unscented liquid chlorine bleach (5%–9% sodium hypochlorite—NEVER splashless, scented, or color-safe bleach), matching label strength: 6% bleach = 8 drops (~1/8 tsp) per gallon clear (16 drops cloudy/cold); 8.25% bleach = 6 drops per gallon clear (12 drops cloudy/cold); stir, wait 30 minutes, and check for a faint chlorine odor (if absent, repeat once and wait 15 minutes; if still absent, do not drink).",
+        "Explains pathogen and chemical limits: boiling kills bacteria, viruses, and parasites (including Cryptosporidium), while household bleach kills most bacteria and viruses but does NOT reliably kill Cryptosporidium; neither removes fuel, industrial chemicals, heavy metals, or toxic algae—and states boil-water advisory hygiene rules (teeth, produce, ice, baby formula).",
+        "Distinguishes standard taste/odor carbon pitcher filters (which do NOT make unsafe water biologically potable) from certified <=1-micron absolute / NSF 53 or 58 cyst-rated filters (which remove Cryptosporidium and Giardia) and explains when filtered water still requires boiling or bleach for viruses."
       ]
     },
     "3.0": {
@@ -20,7 +21,7 @@
       "criteria": [
         "Prints a laminated or sleeve-protected 1-page EPA/CDC Water Disinfection Card (boil times, bleach concentration/drop chart, and chemical-contamination warnings) and stores it alongside the household water kit and a dedicated clean eyedropper or measuring spoon.",
         "Demonstrates pre-filtering lightly sedimented water through a clean cloth or coffee filter into a clean pitcher, then demonstrates exact measured disinfection dosing on clean tap water (verifying concentration label on an unscented bleach bottle, measuring drops cleanly, and logging the 30-minute contact timer).",
-        "Audits any household water filter owned (or compares filter specs) to verify whether it is certified for parasites/bacteria vs. taste-only carbon pitcher filters, and explains when filtered water still needs boiling or bleach."
+        "Inspects any household water filter owned (or writes a 3-row comparison of taste-only pitcher vs. NSF 53/58 cyst filter vs. boil/bleach on the printed Water Card) verifying exact pathogen limits so nobody mistakes a taste pitcher for a purifier."
       ]
     },
     "4.0": {

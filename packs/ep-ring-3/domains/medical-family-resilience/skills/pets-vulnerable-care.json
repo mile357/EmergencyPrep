@@ -18,7 +18,7 @@
     "2.0": {
       "label": "Foundational Knowledge",
       "criteria": [
-        "Identifies critical 14-day adaptations for infants and toddlers (ready-to-feed liquid formula when boiling water is scarce, extra water for powdered formula, safe sleep without loose blankets in cold, extra diapers/wipes, and comfort objects).",
+        "Identifies critical 14-day adaptations for infants and toddlers (ready-to-feed liquid formula when boiling water is scarce—using opened liquid formula within 2 hours at room temp or 1 hour once feeding begins—extra water for powdered formula, safe sleep without loose blankets in cold, extra diapers/wipes, and comfort objects).",
         "Identifies critical adaptations for older adults and people with mobility, vision, hearing, or sensory needs (spare batteries for hearing aids/mobility chairs, written communication cards, extra warm/cool layers due to impaired thermoregulation, noise-canceling earmuffs/fidgets, and accessible evacuation assistance).",
         "Identifies critical 14-day pet readiness rules (separate pet water and food reserves, sturdy carrier/leash, current vaccination/microchip records for pet-friendly shelters, waste bags/litter, and never leaving pets behind during an evacuation)."
       ]
@@ -26,7 +26,7 @@
     "3.0": {
       "label": "Independent Mastery (Target — Tailored Continuity Card)",
       "criteria": [
-        "Selects one real higher-needs dependent in the household or extended family (pet, infant/toddler, older adult, or person with sensory/mobility needs—OR selects a realistic assigned profile if none currently apply) and creates a 1-page 14-Day Care Continuity Card.",
+        "Selects one real higher-needs dependent in the household or extended family (pet, infant/toddler, older adult, or person with sensory/mobility needs—OR a self-selected sample profile if none currently apply) and creates a 1-page 14-Day Care Continuity Card.",
         "Quantifies exact 14-day water, specialized food/formula, medication, sanitation, and heat/cold thermal adjustments tailored to that dependent.",
         "Verifies one concrete evacuation detail (such as staging a pet carrier/vet-record copy, mapping a pet-friendly or ADA-accessible shelter option, or staging spare sensory/mobility essentials in the grab bag)."
       ]
@@ -55,6 +55,21 @@
       "notes": "Complete checklist for pet water/food math, carriers, vet records, microchipping, and pet-friendly shelters."
     },
     {
+      "title": "Preparing People With Disabilities & Access Needs",
+      "type": "guide",
+      "author_or_source": "Ready.gov (FEMA)",
+      "url": "https://www.ready.gov/people-disabilities",
+      "age_band": "all-ages",
+      "covers_levels": [
+        "2.0",
+        "3.0",
+        "4.0"
+      ],
+      "duration_or_scope": "10 min access-needs guide",
+      "co_review_recommended": false,
+      "notes": "Covers mobility, hearing/vision, sensory, and personal support-network planning for extended outages."
+    },
+    {
       "title": "Emergency Preparedness for Older Adults",
       "type": "guide",
       "author_or_source": "American Red Cross",
@@ -62,26 +77,25 @@
       "age_band": "all-ages",
       "covers_levels": [
         "2.0",
-        "3.0",
-        "4.0"
+        "3.0"
       ],
       "duration_or_scope": "10 min guide",
       "co_review_recommended": false,
-      "notes": "Practical assessment guide for mobility, hearing/vision, medication, and support-network planning."
+      "notes": "Practical assessment guide for older adults' thermal, medication, mobility, and caregiver continuity."
     },
     {
-      "title": "Older Adults & Access-Needs Readiness",
+      "title": "Questions & Answers for Consumers Concerning Infant Formula",
       "type": "guide",
-      "author_or_source": "Ready.gov (FEMA)",
-      "url": "https://www.ready.gov/older-adults",
+      "author_or_source": "U.S. Food and Drug Administration (FDA)",
+      "url": "https://www.fda.gov/food/people-risk-foodborne-illness/questions-answers-consumers-concerning-infant-formula",
       "age_band": "all-ages",
       "covers_levels": [
         "2.0",
         "3.0"
       ],
-      "duration_or_scope": "8 min federal guide",
+      "duration_or_scope": "8 min infant feeding safety guide",
       "co_review_recommended": false,
-      "notes": "Covers personal support networks, accessible evacuation planning, and medical/thermal vulnerability."
+      "notes": "Official FDA guidance on safe water mixing, ready-to-feed timing windows, and infant formula handling."
     }
   ]
 }

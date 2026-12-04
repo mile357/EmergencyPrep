@@ -11,22 +11,22 @@
         {
           "id": "mfr-mdc-q1",
           "criterion_index": 0,
-          "critical_safety": false,
-          "prompt": "What is a practical, legal way to keep a 14-day buffer of daily maintenance prescriptions ready?",
+          "critical_safety": true,
+          "prompt": "What is a safe, legal way to keep a 14-day buffer of daily maintenance prescriptions ready?",
           "options": [
             {
               "id": "a",
-              "label": "Request 90-day refills where covered and refill a few days early on the normal cycle",
+              "label": "Use 90-day refills where covered and refill a few days early on cycle",
               "correct": true
             },
             {
               "id": "b",
-              "label": "Skip every other daily dose during normal months to stockpile spare pills",
+              "label": "Skip every second daily dose during normal months to stockpile spare pills",
               "correct": false
             },
             {
               "id": "c",
-              "label": "Dump all household pills together into one unmarked plastic travel bottle",
+              "label": "Combine all household prescriptions into one unlabeled travel pill bottle",
               "correct": false
             },
             {
@@ -36,27 +36,27 @@
               "is_unsure": true
             }
           ],
-          "explanation": "Never skip prescribed doses—use 90-day refills, early-window refills, or insurer emergency overrides while keeping medications in original labeled bottles."
+          "explanation": "Never skip prescribed doses—use 90-day refills, early-window refills, or insurer emergency overrides while keeping drugs in original labeled bottles."
         },
         {
           "id": "mfr-mdc-q2",
           "criterion_index": 1,
           "critical_safety": true,
-          "prompt": "Power goes out and you need to keep unopened refrigerated insulin cool. What cold-chain error can ruin insulin just as badly as high heat?",
+          "prompt": "Power goes out and you need to protect refrigerated insulin. Which cold-chain and inspection rules are accurate?",
           "options": [
             {
               "id": "a",
-              "label": "Keeping vials inside a clean insulated pouch shaded at room temperature briefly",
+              "label": "Store insulin inside a closed freezer compartment whenever electricity flickers",
               "correct": false
             },
             {
               "id": "b",
-              "label": "Letting vials freeze solid directly against ice packs or dry ice",
+              "label": "Never let vials freeze; note NPH/premixes are normally cloudy—check for clumps",
               "correct": true
             },
             {
               "id": "c",
-              "label": "Leaving the pharmacy prescription label attached to the carton",
+              "label": "Pack vials directly against ice blocks; discard any NPH vial that looks cloudy",
               "correct": false
             },
             {
@@ -66,27 +66,27 @@
               "is_unsure": true
             }
           ],
-          "explanation": "Frozen insulin loses potency permanently—separate vials from ice packs with a cloth barrier and follow FDA/manufacturer temperature guidance."
+          "explanation": "Frozen insulin loses potency permanently, and NPH/premix insulins are normally uniformly cloudy—watch for clumps, frosting, particles, or unexpected cloudiness in clear insulin."
         },
         {
           "id": "mfr-mdc-q3",
           "criterion_index": 2,
           "critical_safety": true,
-          "prompt": "Why must a household relying on a CPAP, nebulizer, or home oxygen maintain an independent battery or shelter plan EVEN AFTER enrolling in the electric utility's Medical Baseline program?",
+          "prompt": "Why must a household relying on a CPAP, nebulizer, or home oxygen keep an independent backup plan EVEN AFTER enrolling in the utility's Medical Baseline program?",
           "options": [
             {
               "id": "a",
-              "label": "Utilities automatically ship a free gas generator within thirty minutes of every storm",
+              "label": "Electric utilities deliver a free backup generator within thirty minutes of outages",
               "correct": false
             },
             {
               "id": "b",
-              "label": "Medical Baseline registries only cover residential internet routers, not electricity",
+              "label": "Medical Baseline programs only restore home broadband routers rather than outlets",
               "correct": false
             },
             {
               "id": "c",
-              "label": "Utility medical registries prioritize communication/restoration but cannot guarantee zero outages",
+              "label": "Utility registries help prioritize restoration but cannot guarantee zero outages",
               "correct": true
             },
             {
@@ -96,7 +96,7 @@
               "is_unsure": true
             }
           ],
-          "explanation": "Utility priority lists help with alerts and restoration order, but fallen lines still cut power—making an independent backup plan essential."
+          "explanation": "Utility priority lists help with alerts and restoration order, but fallen lines still cut power—making an independent battery or shelter plan essential."
         }
       ]
     },
@@ -107,21 +107,21 @@
           "id": "mfr-pfa-q1",
           "criterion_index": 0,
           "critical_safety": false,
-          "prompt": "In Psychological First Aid (Look–Listen–Link), what is the healthiest way to practice the 'Listen' step with a stressed family member?",
+          "prompt": "In Psychological First Aid (Look–Listen–Link), what is the healthiest way to practice 'Listen' with a stressed family member?",
           "options": [
             {
               "id": "a",
-              "label": "Listen calmly to their immediate concerns without lecturing or forcing bright-side positivity",
-              "correct": true
-            },
-            {
-              "id": "b",
-              "label": "Press them to recount every frightening detail repeatedly until they feel calm",
+              "label": "Remind them other households have it worse so they stop feeling overwhelmed",
               "correct": false
             },
             {
+              "id": "b",
+              "label": "Listen calmly to immediate concerns without lecturing or forced cheerfulness",
+              "correct": true
+            },
+            {
               "id": "c",
-              "label": "Tell them other people have it much worse so they should stop worrying",
+              "label": "Press them to repeat every frightening detail until their anxiety fades out",
               "correct": false
             },
             {
@@ -141,18 +141,18 @@
           "options": [
             {
               "id": "a",
-              "label": "Proof that your family cannot handle emergencies and should stop communicating",
+              "label": "Proof that your household cannot cooperate and should pause all check-ins",
               "correct": false
             },
             {
               "id": "b",
-              "label": "Normal sleep disruption and decision fatigue calling for hydration, rest shifts, and grounding",
-              "correct": true
+              "label": "A signal to monitor nonstop overnight news broadcasts for faster updates",
+              "correct": false
             },
             {
               "id": "c",
-              "label": "A sign to double down on monitoring nonstop news broadcasts overnight",
-              "correct": false
+              "label": "Normal sleep loss and decision fatigue calling for hydration and rest shifts",
+              "correct": true
             },
             {
               "id": "u",
@@ -166,23 +166,23 @@
         {
           "id": "mfr-pfa-q3",
           "criterion_index": 2,
-          "critical_safety": false,
-          "prompt": "What does the 'bridge, not therapist' rule mean in Psychological First Aid?",
+          "critical_safety": true,
+          "prompt": "What does the 'bridge, not therapist' boundary mean in Psychological First Aid?",
           "options": [
             {
               "id": "a",
-              "label": "Avoid offering any emotional comfort or listening unless you hold a clinical license",
-              "correct": false
+              "label": "Offer steady practical support and link severe distress promptly to 988 or 911",
+              "correct": true
             },
             {
               "id": "b",
-              "label": "Attempt to diagnose and treat acute panic or suicidal crisis solely inside the household",
+              "label": "Manage acute suicidal crisis or severe panic strictly inside the household",
               "correct": false
             },
             {
               "id": "c",
-              "label": "Offer steady practical support and connect severe distress promptly to 988, SAMHSA, or 911",
-              "correct": true
+              "label": "Avoid listening or offering calm comfort unless you hold a clinical license",
+              "correct": false
             },
             {
               "id": "u",
@@ -191,7 +191,7 @@
               "is_unsure": true
             }
           ],
-          "explanation": "PFA equips ordinary people to stabilize and comfort calmly while connecting acute mental-health crises to trained professionals."
+          "explanation": "PFA equips ordinary people to stabilize and comfort calmly while connecting acute mental-health or suicidal crises to 988, SAMHSA (1-800-985-5990), or 911."
         }
       ]
     },
@@ -202,22 +202,22 @@
           "id": "mfr-skd-q1",
           "criterion_index": 0,
           "critical_safety": false,
-          "prompt": "An 8-year-old asks anxiously on Day 2 of a power outage, 'When will the lights come back on?' What is the best adult response?",
+          "prompt": "An 8-year-old says tearfully on Day 2 of an outage, 'I hate the dark—when will the lights come back?' What is the best response?",
           "options": [
             {
               "id": "a",
-              "label": "Give a calm, honest update ('Crews are working on it—we have food, lights, and a solid plan')",
-              "correct": true
+              "label": "Promise firmly that power will return within the hour so they stop crying",
+              "correct": false
             },
             {
               "id": "b",
-              "label": "Promise firmly that power will definitely return in exactly one hour",
+              "label": "Keep continuous disaster broadcasts playing loudly so they see the full news",
               "correct": false
             },
             {
               "id": "c",
-              "label": "Play nonstop breaking disaster news in the background so they see everything",
-              "correct": false
+              "label": "Reflect their feelings first (Active Listening), then share calm honest facts",
+              "correct": true
             },
             {
               "id": "u",
@@ -226,27 +226,27 @@
               "is_unsure": true
             }
           ],
-          "explanation": "Honest, calm reassurance focused on helpers and concrete household plans builds trust without breaking promises or flooding kids with alarming media."
+          "explanation": "Starting with Active Listening validates the child's feelings before offering calm, truthful reassurance focused on helpers and concrete plans."
         },
         {
           "id": "mfr-skd-q2",
           "criterion_index": 1,
           "critical_safety": false,
-          "prompt": "Why does keeping familiar daily anchors (mealtimes, movement, quiet reading, bedtime story) help children during a week-long outage?",
+          "prompt": "Why does keeping familiar daily anchors (mealtimes, play, quiet reading, bedtime story) help children during a week-long outage?",
           "options": [
             {
               "id": "a",
-              "label": "Strict schedules prevent children from asking any questions about the weather",
-              "correct": false
-            },
-            {
-              "id": "b",
-              "label": "Predictable rhythms signal safety to kids' nervous systems even when surroundings feel unusual",
+              "label": "Predictable rhythms signal safety to kids even when surroundings feel unusual",
               "correct": true
             },
             {
+              "id": "b",
+              "label": "Skipping normal bedtime stories helps kids adjust faster to sleeping in the dark",
+              "correct": false
+            },
+            {
               "id": "c",
-              "label": "Skipping bedtime routines helps children adapt faster to sleeping in dark rooms",
+              "label": "Rigid minute-by-minute schedules prevent children from asking outage questions",
               "correct": false
             },
             {
@@ -266,18 +266,18 @@
           "options": [
             {
               "id": "a",
-              "label": "Putting them in charge of monitoring outdoor generator fuel lines alone",
+              "label": "Putting them in charge of monitoring outdoor generator fuel levels alone",
               "correct": false
             },
             {
               "id": "b",
-              "label": "Making them responsible for keeping younger siblings silent all afternoon",
-              "correct": false
+              "label": "Co-picking the evening board game or helping check room flashlights",
+              "correct": true
             },
             {
               "id": "c",
-              "label": "Picking the evening card game or helping check that room flashlights work",
-              "correct": true
+              "label": "Making them responsible for keeping younger siblings quiet all afternoon",
+              "correct": false
             },
             {
               "id": "u",
@@ -301,17 +301,17 @@
           "options": [
             {
               "id": "a",
-              "label": "Balanced glucose and sodium help the gut absorb water rapidly and prevent severe dehydration",
+              "label": "Balanced sugar and salt restore water and electrolytes fast",
               "correct": true
             },
             {
               "id": "b",
-              "label": "High-sugar soda sterilizes stomach bacteria faster than boiled drinking water",
+              "label": "Plain drinking water cannot hydrate the human body during warm summer days",
               "correct": false
             },
             {
               "id": "c",
-              "label": "Plain water cannot be absorbed by the human body during hot summer weather",
+              "label": "Carbonated sugary soda neutralizes stomach bacteria faster than boiled water",
               "correct": false
             },
             {
@@ -327,22 +327,22 @@
           "id": "mfr-deh-q2",
           "criterion_index": 1,
           "critical_safety": true,
-          "prompt": "When mixing emergency Oral Rehydration Solution without a pre-measured packet, why must you measure 6 level teaspoons sugar + 1/2 level teaspoon salt per 1 liter of safe water carefully?",
+          "prompt": "Which two safety rules govern emergency Oral Rehydration Solution (ORS) during a water/power outage?",
           "options": [
             {
               "id": "a",
-              "label": "Extra salt prevents the water from dissolving sugar at room temperature",
+              "label": "Estimate salt and sugar by eye in any mug; give homemade ORS freely to newborns",
               "correct": false
             },
             {
               "id": "b",
-              "label": "Guessing and adding too much salt can cause dangerous electrolyte imbalance, especially in kids",
-              "correct": true
+              "label": "Double the salt concentration so children rehydrate in half the usual time",
+              "correct": false
             },
             {
               "id": "c",
-              "label": "Measuring accurately only matters if the solution is served steaming hot",
-              "correct": false
+              "label": "Measure exact WHO ratio (6 tsp sugar + 1/2 tsp salt/L); NEVER homemade ORS <6 mo",
+              "correct": true
             },
             {
               "id": "u",
@@ -351,28 +351,28 @@
               "is_unsure": true
             }
           ],
-          "explanation": "Over-concentrated salt mixtures can dangerously worsen dehydration—always prefer commercial ORS packets or exact level measuring spoons."
+          "explanation": "Excess salt causes dangerous electrolyte imbalance, and infants under 6 months must NEVER receive homemade ORS or plain water without medical direction."
         },
         {
           "id": "mfr-deh-q3",
           "criterion_index": 2,
           "critical_safety": true,
-          "prompt": "Which symptom during a service disruption is an unmistakable red flag requiring immediate 911 / emergency medical care rather than home monitoring?",
+          "prompt": "Which symptom is an unmistakable red flag requiring immediate 911 / emergency medical care rather than home monitoring?",
           "options": [
             {
               "id": "a",
-              "label": "A mild 100.2°F fever in a playful, drinking 10-year-old with normal alertness",
+              "label": "A small scraped knee cleaned with soap and safe water that stopped bleeding fast",
               "correct": false
             },
             {
               "id": "b",
-              "label": "A minor scraped knee cleaned with soap and safe water that stopped bleeding promptly",
-              "correct": false
+              "label": "Labored breathing, confusion, 6+ hr dry infant diaper (8+ hr adult), <3 mo fever >=100.4°F",
+              "correct": true
             },
             {
               "id": "c",
-              "label": "Labored breathing, confusion, no urination for 8+ hours, or fever >=100.4°F in an infant under 3 months",
-              "correct": true
+              "label": "A mild 100.2°F fever in an alert, drinking 10-year-old who is urinating normally",
+              "correct": false
             },
             {
               "id": "u",
@@ -381,7 +381,37 @@
               "is_unsure": true
             }
           ],
-          "explanation": "Breathing distress, altered mental status, severe dehydration, and any fever in a newborn under 3 months demand urgent medical evaluation."
+          "explanation": "Breathing distress, confusion, severe dehydration (6+ hr dry diaper in infants / 8+ hr adult), and fever >=100.4°F under 3 months demand urgent care—never force fluids if confused."
+        },
+        {
+          "id": "mfr-deh-q4",
+          "criterion_index": 3,
+          "critical_safety": false,
+          "prompt": "When caring for a household member with stomach or respiratory illness during an outage, what prevents household-wide spread and tracks worsening?",
+          "options": [
+            {
+              "id": "a",
+              "label": "Ventilate a separate sick space, separate towels/utensils, and log fevers/fluids on paper",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "label": "Share one water cup across the family to save dishwashing water and rely on memory",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "label": "Keep all windows tightly shut in the sick room so outdoor breezes never enter",
+              "correct": false
+            },
+            {
+              "id": "u",
+              "label": "I'm not sure yet",
+              "correct": false,
+              "is_unsure": true
+            }
+          ],
+          "explanation": "Separating hygiene items, ventilating the sick space, and tracking fever/fluids/diapers on paper protects healthy caregivers and gives EMS crisp timelines."
         }
       ]
     },
@@ -396,18 +426,18 @@
           "options": [
             {
               "id": "a",
-              "label": "Close quarters, disrupted sleep, and uneven invisible workload drain everyone's patience",
-              "correct": true
+              "label": "Household conflict only occurs when families forget to pack board games",
+              "correct": false
             },
             {
               "id": "b",
-              "label": "Outage conflict only happens in households that forgot to buy board games",
+              "label": "Adult moods stay steady during blackouts as long as pantry food is stocked",
               "correct": false
             },
             {
               "id": "c",
-              "label": "Human mood never changes during blackouts as long as pantry food is stocked",
-              "correct": false
+              "label": "Close quarters, poor sleep, and invisible workload imbalance drain patience",
+              "correct": true
             },
             {
               "id": "u",
@@ -422,21 +452,21 @@
           "id": "mfr-hma-q2",
           "criterion_index": 1,
           "critical_safety": false,
-          "prompt": "Which statement is a true Gordon non-blaming I-Message during an exhausting outage day?",
+          "prompt": "Which statement is a clean, non-blaming 3-part Gordon I-Message (situation + tangible effect + feeling)?",
           "options": [
             {
               "id": "a",
-              "label": "I feel like you are being selfish and lazy while I do everything around here",
+              "label": "You never help out during stressful days unless somebody asks you three times",
               "correct": false
             },
             {
               "id": "b",
-              "label": "When I handle all the water hauling and meal cleanup alone, I get worn out and irritable—can we swap shifts?",
+              "label": "When jugs and dishes pile up past 8 p.m., I lose my rest shift and feel overwhelmed",
               "correct": true
             },
             {
               "id": "c",
-              "label": "You never help unless somebody reminds you three times",
+              "label": "I feel like you are being inconsiderate and leaving me to do every single job here",
               "correct": false
             },
             {
@@ -446,28 +476,28 @@
               "is_unsure": true
             }
           ],
-          "explanation": "A real I-Message states the concrete situation, tangible effect, and honest feeling—inviting problem-solving instead of defensiveness."
+          "explanation": "A true 3-part I-Message states the concrete situation, tangible effect, and honest feeling without blame or exaggeration."
         },
         {
           "id": "mfr-hma-q3",
           "criterion_index": 2,
           "critical_safety": false,
-          "prompt": "How does agreeing on a neutral 'cabin-fever reset signal' ahead of time protect family relationships?",
+          "prompt": "How does agreeing on a neutral 'cabin-fever reset signal' ahead of time protect household relationships?",
           "options": [
             {
               "id": "a",
-              "label": "It lets one household leader assign silent time-outs to other adults",
-              "correct": false
+              "label": "Anyone can take 15 quiet minutes to decompress without causing hurt feelings",
+              "correct": true
             },
             {
               "id": "b",
-              "label": "It eliminates the need to share chores or check in with children",
+              "label": "It lets one household captain issue mandatory quiet time-outs to other adults",
               "correct": false
             },
             {
               "id": "c",
-              "label": "Anyone can step away for 15 minutes of quiet decompression without triggering hurt feelings",
-              "correct": true
+              "label": "It replaces the need to divide meals, water hauling, or childcare fairly",
+              "correct": false
             },
             {
               "id": "u",
@@ -486,22 +516,22 @@
         {
           "id": "mfr-pvc-q1",
           "criterion_index": 0,
-          "critical_safety": false,
-          "prompt": "Why is stocking ready-to-feed liquid infant formula valuable during a power and water outage even if a baby normally uses powdered formula?",
+          "critical_safety": true,
+          "prompt": "Why is ready-to-feed liquid infant formula valuable during an outage—and what timing rule applies once opened?",
           "options": [
             {
               "id": "a",
-              "label": "It requires zero clean mixing water or bottle boiling when safe water and fuel are tight",
-              "correct": true
-            },
-            {
-              "id": "b",
-              "label": "Powdered formula cannot legally be mixed with boiled water during storms",
+              "label": "Powdered formula cannot legally be mixed with boiled water during utility outages",
               "correct": false
             },
             {
+              "id": "b",
+              "label": "Needs zero mixing water; use opened formula within 2 hrs room temp (1 hr feeding)",
+              "correct": true
+            },
+            {
               "id": "c",
-              "label": "Ready-to-feed cartons stay sterile for five days at room temperature after opening",
+              "label": "Stays sterile for 24 hours unrefrigerated after opening as long as capped tightly",
               "correct": false
             },
             {
@@ -511,7 +541,7 @@
               "is_unsure": true
             }
           ],
-          "explanation": "Unopened ready-to-feed liquid formula removes water-contamination and boiling hurdles during outages (while opened containers still require strict timing rules)."
+          "explanation": "Unopened ready-to-feed formula eliminates boiling/mixing water hurdles, while opened formula must be used within 2 hours at room temp (1 hour once feeding begins)."
         },
         {
           "id": "mfr-pvc-q2",
@@ -521,17 +551,17 @@
           "options": [
             {
               "id": "a",
-              "label": "Older adults require half as much drinking water per day as younger adults",
-              "correct": false
-            },
-            {
-              "id": "b",
-              "label": "Age and common medications can blunt thirst, sweating, and temperature regulation",
+              "label": "Age and common medications blunt thirst, sweating, and temperature regulation",
               "correct": true
             },
             {
+              "id": "b",
+              "label": "Older adults need half as much daily drinking water as younger healthy adults",
+              "correct": false
+            },
+            {
               "id": "c",
-              "label": "Standard smoke and CO alarms do not function in senior apartments",
+              "label": "Battery carbon-monoxide alarms fail more frequently inside senior apartments",
               "correct": false
             },
             {
@@ -551,17 +581,17 @@
           "options": [
             {
               "id": "a",
-              "label": "Leave pets indoors with a week of loose kibble on the floor so you travel lighter",
+              "label": "Release pets outdoors into the yard so they can find higher ground on their own",
               "correct": false
             },
             {
               "id": "b",
-              "label": "Release pets outdoors into the neighborhood so they can find higher ground alone",
+              "label": "Leave pets indoors with a week of loose kibble on the floor to travel lighter",
               "correct": false
             },
             {
               "id": "c",
-              "label": "If it is not safe for you to stay, it is not safe for pets—bring them with carrier, leash, and vet records",
+              "label": "If it is unsafe for you to stay, bring pets with carrier, leash, and vet records",
               "correct": true
             },
             {

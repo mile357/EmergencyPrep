@@ -28,7 +28,7 @@
       "criteria": [
         "Completes a 15-minute room-by-room hazard walkthrough of the home or apartment, logging exit clearances, fall/tip risks near beds, and chemical/battery storage conditions.",
         "Stages sturdy closed-toe shoes and a working flashlight beside beds (preventing dark-room cuts/injuries) and implements at least two concrete renter-safe hazard fixes (such as relocating heavy overhead items, clearing an exit corridor, or separating cleaning chemicals).",
-        "Physically locates the home or apartment hallway fire extinguisher, checks its pressure gauge and ABC rating, and performs a hands-off PASS dry-run walkthrough without discharging it."
+        "Physically locates the home or apartment-hallway fire extinguisher, checks its pressure gauge and ABC rating, and performs a hands-off PASS dry-run walkthrough (OR if no extinguisher is currently on-site, logs an ABC extinguisher on the priority list and walks the unit's two clear exit routes)."
       ]
     },
     "4.0": {
@@ -67,6 +67,20 @@
       "duration_or_scope": "10 min checklist",
       "co_review_recommended": false,
       "notes": "Baseline checklist for safe home tools, sturdy footwear, lighting, and dust/debris protection."
+    },
+    {
+      "title": "Home Fire Preparedness & Safety Checklist",
+      "type": "guide",
+      "author_or_source": "American Red Cross",
+      "url": "https://www.redcross.org/get-help/how-to-prepare-for-emergencies/types-of-emergencies/fire/home-fire-preparedness.html",
+      "age_band": "all-ages",
+      "covers_levels": [
+        "2.0",
+        "3.0"
+      ],
+      "duration_or_scope": "10 min safety guide",
+      "co_review_recommended": false,
+      "notes": "Practical checklist covering clear escape routes, extinguisher readiness, and eliminating home fire hazards."
     }
   ]
 }

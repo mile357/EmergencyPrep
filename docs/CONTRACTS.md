@@ -42,7 +42,7 @@ Every `packs/ep-ring-N/pack.json` MUST include:
 - `"source_repo"`: `"https://github.com/mile357/EmergencyPrep"`
 - `"source_branch"`: `"main"`
 - `"source_path"`: `"packs/ep-ring-N"`
-- Ring 1 (`ep-ring-1/pack.json`) MUST also provide `"tree_description"` (clearly noting late-teen/adult household scope, horizontal co-leadership sign-off, and `life-curriculum`'s `first-aid-response` as an optional companion tree).
+- Every pack (`ep-ring-1..3/pack.json`) MUST provide `"tree_description"` (clearly noting late-teen/adult household scope, horizontal co-leadership sign-off, and `life-curriculum`'s `first-aid-response` & `outdoors-wilderness` as optional companion domains).
 - Rings 2–3 use soft `"recommends"` (NEVER hard `"requires"`) referencing earlier `ep-ring-*` packs so every ring pack can be installed, enabled, or validated standalone without forcing hard pack locks or fusing with `life-curriculum`.
 
 ---
@@ -50,14 +50,15 @@ Every `packs/ep-ring-N/pack.json` MUST include:
 ## 2. Unlock Graph, `ring_breadth` Isolation & Cross-Pack Contracts
 
 ### 2.1 Zero Cross-Tree Bleed (`pack_id` Isolation)
-- Every `ring_breadth` rule in EmergencyPrep MUST specify an explicit `"pack_id": "ep-ring-1"` AND `"soft": true`:
+- Every `ring_breadth` rule in EmergencyPrep MUST specify an explicit `"pack_id"` (`"ep-ring-1"` or `"ep-ring-2"`) AND `"soft": true`:
   - **Checkpoint A** (Ring 3 domains):
     ```json
     { "type": "ring_breadth", "ring": 1, "min_level": 2.0, "count_per_domain": 2, "pack_id": "ep-ring-1", "soft": true }
     ```
-  - **Checkpoint B** (Ring 3 capstone `community-mutual-aid.two-week-simulation-capstone`):
+  - **Checkpoint B** (Ring 3 capstone `community-mutual-aid.two-week-simulation-capstone` — dual-ring breadth exercising Ring 1 & Ring 2):
     ```json
-    { "type": "ring_breadth", "ring": 1, "min_level": 3.0, "count_per_domain": 1, "pack_id": "ep-ring-1", "soft": true }
+    { "type": "ring_breadth", "ring": 1, "min_level": 3.0, "count_per_domain": 1, "pack_id": "ep-ring-1", "soft": true },
+    { "type": "ring_breadth", "ring": 2, "min_level": 2.0, "count_per_domain": 1, "pack_id": "ep-ring-2", "soft": true }
     ```
 - Omitting `"pack_id"` on `ring_breadth` is a **hard validation error** in `scripts/validate_ep.py`, because without it `lc_engine/graph.py` could evaluate against another tree's Ring 1 domains when co-installed.
 
@@ -108,7 +109,7 @@ Exact scale keys `["2.0", "3.0", "4.0"]`:
   - Provide **both** a solo-household transfer/optimization pathway AND a horizontal, non-coercive peer/family mentoring pathway (Active Listening, Method III agreements, zero lecturing or fear-mongering).
 - **Banned Anti-Pattern Phrases** (zero occurrences anywhere in `2.0`, `3.0`, or `4.0` criteria):
   - Gordon/neurodiversity bans: `without prompting`, `without reminder(s)`, `without needing reminder(s)`, `without arguing`, `without sulking`, forced `eye contact`, `actual paystub(s)`.
-  - Scope/tone bans: `doomsday`, `shtf`, `looters`, `bug out` *(prefer `evacuate` / `grab bag` / `go-bag`)*, `survivalist`, `weapons`, `firearms`.
+  - Scope/tone bans: `doomsday`, `shtf`, `looters`, `bug out` *(prefer `evacuate` / `grab bag` / `go-bag`)*, `societal/civilization collapse`, `survivalist`, `weapons`, `firearms`.
 
 ---
 

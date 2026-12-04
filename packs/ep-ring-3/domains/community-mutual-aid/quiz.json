@@ -16,17 +16,17 @@
           "options": [
             {
               "id": "a",
-              "label": "Blocked roads and overwhelmed 911 lines delay agencies while neighbors are steps away",
-              "correct": true
-            },
-            {
-              "id": "b",
-              "label": "Municipal emergency services never respond to residential neighborhoods",
+              "label": "Municipal emergency agencies never dispatch crews into residential blocks",
               "correct": false
             },
             {
+              "id": "b",
+              "label": "Blocked roads and busy 911 lines delay crews while neighbors are steps away",
+              "correct": true
+            },
+            {
               "id": "c",
-              "label": "Local ordinances require neighbors to manage city water mains independently",
+              "label": "Local building codes require neighbors to repair city water mains themselves",
               "correct": false
             },
             {
@@ -46,18 +46,18 @@
           "options": [
             {
               "id": "a",
-              "label": "It signals utility crews to skip restoring electric power to your block",
+              "label": "It tells relief trucks to leave bulk emergency water cases on your porch",
               "correct": false
             },
             {
               "id": "b",
-              "label": "It lets neighbors and responders see you are safe so they can prioritize 'HELP' homes faster",
-              "correct": true
+              "label": "It signals electric utility crews to skip restoring power to your block",
+              "correct": false
             },
             {
               "id": "c",
-              "label": "It tells delivery drivers to leave bulk emergency water on your porch",
-              "correct": false
+              "label": "Neighbors and responders see you are safe and reach 'HELP' homes faster",
+              "correct": true
             },
             {
               "id": "u",
@@ -76,18 +76,18 @@
           "options": [
             {
               "id": "a",
-              "label": "Asking every neighbor to submit a detailed inventory of their pantry and cash",
-              "correct": false
+              "label": "Gathering light opt-in contact info naturally without prying into supplies",
+              "correct": true
             },
             {
               "id": "b",
-              "label": "Posting every resident's medical diagnoses publicly on an apartment lobby wall",
+              "label": "Asking every neighbor for a full written inventory of their pantry and cash",
               "correct": false
             },
             {
               "id": "c",
-              "label": "Gathering basic opt-in contact info naturally without prying into private supplies or finances",
-              "correct": true
+              "label": "Posting residents' private medical conditions on an apartment lobby board",
+              "correct": false
             },
             {
               "id": "u",
@@ -111,18 +111,18 @@
           "options": [
             {
               "id": "a",
-              "label": "Verify against primary official channels (county EOC, water utility, NOAA/local radio) and check timestamps",
-              "correct": true
+              "label": "Ignore all official municipal boil-water advisories for the entire outage",
+              "correct": false
             },
             {
               "id": "b",
-              "label": "Repeat the warning immediately down the entire street before checking details",
+              "label": "Repeat the warning down the whole block right away before checking details",
               "correct": false
             },
             {
               "id": "c",
-              "label": "Ignore all municipal water advisories for the rest of the outage",
-              "correct": false
+              "label": "Check primary official sources (EOC, water utility, radio) and timestamps",
+              "correct": true
             },
             {
               "id": "u",
@@ -136,22 +136,22 @@
         {
           "id": "cma-irh-q2",
           "criterion_index": 1,
-          "critical_safety": true,
-          "prompt": "After a severe storm, someone claiming to be a FEMA representative calls and asks for a $150 processing fee to unlock disaster aid. What should you recognize immediately?",
+          "critical_safety": false,
+          "prompt": "After a severe storm, someone claiming to be a FEMA inspector demands a $150 application fee—or a contractor demands full cash upfront with no license. What should you recognize?",
           "options": [
             {
               "id": "a",
-              "label": "It is a normal expedited fee required during federal weather declarations",
-              "correct": false
-            },
-            {
-              "id": "b",
-              "label": "It is a scam—FEMA never charges application or inspection fees for disaster assistance",
+              "label": "Both are classic scams—FEMA never charges fees and legit pros give written estimates",
               "correct": true
             },
             {
+              "id": "b",
+              "label": "FEMA charges expedited storm fees and cash-only upfront deals speed up repairs",
+              "correct": false
+            },
+            {
               "id": "c",
-              "label": "It is safe to pay as long as you use a prepaid gift card instead of cash",
+              "label": "It is safe to pay small government processing fees via prepaid retail gift cards",
               "correct": false
             },
             {
@@ -161,28 +161,28 @@
               "is_unsure": true
             }
           ],
-          "explanation": "Federal and state disaster assistance applications are always free; anyone demanding money, gift cards, or wire transfers is an impostor."
+          "explanation": "Federal disaster aid is always free, and legitimate contractors provide written estimates and verifiable state licenses."
         },
         {
           "id": "cma-irh-q3",
           "criterion_index": 2,
           "critical_safety": false,
-          "prompt": "Which door-to-door repair offer right after a storm is a classic post-disaster contractor scam red flag?",
+          "prompt": "Once phone or internet service returns after an outage, where should you report suspected post-disaster fraud or impostor scams?",
           "options": [
             {
               "id": "a",
-              "label": "Providing a written estimate, verifiable state license number, and waiting for insurance review",
+              "label": "Post the caller's phone number on neighborhood flyers and take no official action",
               "correct": false
             },
             {
               "id": "b",
-              "label": "Suggesting you take photos of damage before any temporary tarping begins",
-              "correct": false
+              "label": "FTC ReportFraud.ftc.gov, your state attorney general, or local police non-emergency",
+              "correct": true
             },
             {
               "id": "c",
-              "label": "Demanding full payment in cash upfront with pressure to sign immediately and no written license",
-              "correct": true
+              "label": "Call 911 repeatedly until an ambulance or fire crew logs a consumer report",
+              "correct": false
             },
             {
               "id": "u",
@@ -191,7 +191,7 @@
               "is_unsure": true
             }
           ],
-          "explanation": "Legitimate contractors provide written estimates and verifiable credentials; high-pressure upfront cash demands are a major fraud warning."
+          "explanation": "Reporting scams to ReportFraud.ftc.gov, your state attorney general, or police non-emergency helps stop fraud rings targeting disaster-affected communities."
         }
       ]
     },
@@ -202,16 +202,16 @@
           "id": "cma-orn-q1",
           "criterion_index": 0,
           "critical_safety": false,
-          "prompt": "If a disruption stretches past a week and you need to find local cooling/warming centers, food banks, or utility aid, what nationwide 3-digit referral service connects you to local programs?",
+          "prompt": "If a disruption stretches past a week and you need local cooling/warming centers, food banks, or utility aid, what 3-digit US service connects you?",
           "options": [
             {
               "id": "a",
-              "label": "211 (United Way local community resource line)",
+              "label": "211 (local disaster & community referrals)",
               "correct": true
             },
             {
               "id": "b",
-              "label": "411 (commercial business directory assistance)",
+              "label": "411 (commercial directory assistance line)",
               "correct": false
             },
             {
@@ -232,22 +232,22 @@
           "id": "cma-orn-q2",
           "criterion_index": 1,
           "critical_safety": false,
-          "prompt": "When going to a public cooling center or Red Cross congregate shelter during an extended outage, what should you bring with you?",
+          "prompt": "When going to a public cooling center or Red Cross congregate shelter during an extended outage, what should you bring?",
           "options": [
             {
               "id": "a",
-              "label": "Gasoline cans, portable charcoal grills, and large kitchen appliances",
+              "label": "Nothing at all because shelters stock every resident's exact medications",
               "correct": false
             },
             {
               "id": "b",
-              "label": "Prescription medications, IDs, chargers, comfort/kid essentials, and special dietary items",
-              "correct": true
+              "label": "Gasoline cans, portable camp stoves, and full-size kitchen appliances",
+              "correct": false
             },
             {
               "id": "c",
-              "label": "Nothing at all because shelters stock every household's exact prescription drugs",
-              "correct": false
+              "label": "Prescriptions, IDs, phone chargers, kid comfort items, and special foods",
+              "correct": true
             },
             {
               "id": "u",
@@ -262,22 +262,22 @@
           "id": "cma-orn-q3",
           "criterion_index": 2,
           "critical_safety": false,
-          "prompt": "Grid electricity finally flickers back on after a 6-day blackout. What protects appliances and prevents waterborne illness during recovery?",
+          "prompt": "Grid power returns after a 6-day blackout. What protects appliances, claims, and health during recovery?",
           "options": [
             {
               "id": "a",
-              "label": "Flip every high-draw heater and appliance on simultaneously and drink tap water immediately",
+              "label": "Switch every heavy appliance on at once and drink tap water immediately",
               "correct": false
             },
             {
               "id": "b",
-              "label": "Throw away damaged items right away without taking photos or keeping repair receipts",
-              "correct": false
+              "label": "Reconnect appliances gradually, photo damage first, await official boil-water lift",
+              "correct": true
             },
             {
               "id": "c",
-              "label": "Reconnect appliances gradually to avoid surges, photograph damage before cleanup, and await official boil-water lift",
-              "correct": true
+              "label": "Discard damaged belongings right away before photographing or saving receipts",
+              "correct": false
             },
             {
               "id": "u",
@@ -286,7 +286,7 @@
               "is_unsure": true
             }
           ],
-          "explanation": "Staggering loads avoids restoration surges, documenting damage protects insurance/FEMA claims, and boil-water rules stay active until officials clear the lines."
+          "explanation": "Staggering loads avoids restoration surges, documenting damage protects insurance/FEMA claims, and boil-water rules stay active until officially lifted."
         }
       ]
     },
@@ -297,22 +297,22 @@
           "id": "cma-mai-q1",
           "criterion_index": 0,
           "critical_safety": false,
-          "prompt": "How does plugging into existing community mutual aid differ from trying to handle an extended 3-week outage completely alone?",
+          "prompt": "How does plugging into existing community mutual aid help if an outage stretches beyond two weeks?",
           "options": [
             {
               "id": "a",
-              "label": "Existing civic, faith, and neighborhood networks let households share strengths and ask for help cleanly without starting from scratch",
-              "correct": true
+              "label": "Community mutual aid replaces all personal 14-day water and medication planning",
+              "correct": false
             },
             {
               "id": "b",
-              "label": "Mutual aid requires every household to legally incorporate a nonprofit relief agency first",
+              "label": "Mutual aid requires every household to legally incorporate a nonprofit first",
               "correct": false
             },
             {
               "id": "c",
-              "label": "Mutual aid replaces all personal 14-day household water and medication planning",
-              "correct": false
+              "label": "Existing civic, faith, and neighborhood groups share strengths without starting fresh",
+              "correct": true
             },
             {
               "id": "u",
@@ -331,17 +331,17 @@
           "options": [
             {
               "id": "a",
-              "label": "Give away your family's last drinking water or medications so nobody feels turned down",
+              "label": "Give away your family's last drinking water or prescriptions so nobody hears no",
               "correct": false
             },
             {
               "id": "b",
-              "label": "Protect your household's core safety reserves first and state clearly what surplus or time you can share",
+              "label": "Protect your household's core baseline first and state clear sharing limits",
               "correct": true
             },
             {
               "id": "c",
-              "label": "Say yes to every request until caregiver exhaustion forces you to vanish completely",
+              "label": "Say yes to every request until exhaustion forces you to stop helping completely",
               "correct": false
             },
             {
@@ -356,23 +356,23 @@
         {
           "id": "cma-mai-q3",
           "criterion_index": 2,
-          "critical_safety": false,
-          "prompt": "Which practice keeps community food and water sharing safe during an outage?",
+          "critical_safety": true,
+          "prompt": "Which practice keeps community sharing and volunteering safe during an extended outage?",
           "options": [
             {
               "id": "a",
-              "label": "Distribute unlabeled homemade casseroles that sat unrefrigerated for six hours",
-              "correct": false
+              "label": "Share sealed food/water with allergen labels, meet publicly, skip damaged structures",
+              "correct": true
             },
             {
               "id": "b",
-              "label": "Enter structurally damaged buildings alone without training or protective gear",
+              "label": "Enter storm-damaged buildings alone without training or protective gear",
               "correct": false
             },
             {
               "id": "c",
-              "label": "Share factory-sealed water/food, label common allergens clearly, and meet in visible public spots with unfamiliar groups",
-              "correct": true
+              "label": "Hand out unlabeled homemade leftovers held unrefrigerated for six hours",
+              "correct": false
             },
             {
               "id": "u",
@@ -381,7 +381,7 @@
               "is_unsure": true
             }
           ],
-          "explanation": "Sealed items, clear allergen labels, and safe meeting spots protect everyone's health during community exchanges."
+          "explanation": "Sealed items, clear allergen labels, visible meeting spots, and staying out of damaged structures protect everyone's safety."
         }
       ]
     },
@@ -396,17 +396,17 @@
           "options": [
             {
               "id": "a",
-              "label": "It reveals practical friction like missing tools or awkward routines while stakes are zero",
-              "correct": true
-            },
-            {
-              "id": "b",
-              "label": "It proves your household will never need to update or rotate supplies again",
+              "label": "It guarantees your household will never need to rotate supplies again",
               "correct": false
             },
             {
+              "id": "b",
+              "label": "It uncovers practical friction like missing tools while stakes are zero",
+              "correct": true
+            },
+            {
               "id": "c",
-              "label": "It tests how long household members can endure discomfort without taking a break",
+              "label": "It measures how much physical discomfort family members can tolerate",
               "correct": false
             },
             {
@@ -422,21 +422,21 @@
           "id": "cma-tws-q2",
           "criterion_index": 1,
           "critical_safety": true,
-          "prompt": "During an opt-in 12–24 hour home mini-outage dry run, how should you handle your actual refrigerator and any powered medical devices?",
+          "prompt": "During an opt-in 12–24 hour home mini-outage dry run, how should you handle your actual refrigerator and powered medical devices?",
           "options": [
             {
               "id": "a",
-              "label": "Shut off the home main breaker completely overnight so real food spoils authentically",
-              "correct": false
-            },
-            {
-              "id": "b",
-              "label": "Leave real fridge and medical power safely ON while simulating blackout habits without spoiling food or risking health",
+              "label": "Keep real fridge and medical power ON while simulating outage routines safely",
               "correct": true
             },
             {
+              "id": "b",
+              "label": "Unplug home medical devices like CPAPs to test sleeping without backup power",
+              "correct": false
+            },
+            {
               "id": "c",
-              "label": "Disconnect medical devices like CPAPs to see how long someone can sleep without them",
+              "label": "Turn off the main house breaker overnight so food spoils authentically",
               "correct": false
             },
             {
@@ -446,7 +446,7 @@
               "is_unsure": true
             }
           ],
-          "explanation": "Peacetime simulations never endanger health or waste real food—keep essential appliances powered while practicing your off-grid lighting, meal, and water routines."
+          "explanation": "Peacetime simulations never endanger health or waste real food—keep essential appliances powered while practicing off-grid lighting, meal, and water routines."
         },
         {
           "id": "cma-tws-q3",
@@ -456,17 +456,17 @@
           "options": [
             {
               "id": "a",
-              "label": "Who made the most mistakes, who complained first, and what punishment prevents errors?",
+              "label": "Who made the most mistakes, who got tired first, and what rule prevents slips?",
               "correct": false
             },
             {
               "id": "b",
-              "label": "How much expensive gear can we buy immediately to avoid ever running another dry run?",
+              "label": "Which expensive specialty gadgets can replace practicing household routines?",
               "correct": false
             },
             {
               "id": "c",
-              "label": "What worked smoothly, what felt clunky or missing, and what 1–2 small fixes will we make next?",
+              "label": "What worked smoothly, what felt clunky/missing, and what 1–2 small fixes next?",
               "correct": true
             },
             {

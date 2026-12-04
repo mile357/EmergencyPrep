@@ -1242,6 +1242,8 @@ def _loc(path: Path, needle: str = "") -> str:
 
 
 def _is_valid_isbn13(isbn_raw: str) -> tuple[bool, str]:
+    if not re.fullmatch(r"[\d\s-]+", isbn_raw or ""):
+        return False, f"unexpected characters in ISBN-13 ({isbn_raw!r})"
     digits = [int(c) for c in isbn_raw if c.isdigit()]
     if len(digits) != 13:
         return False, f"expected 13 digits, got {len(digits)} ({isbn_raw!r})"
@@ -1250,6 +1252,21 @@ def _is_valid_isbn13(isbn_raw: str) -> tuple[bool, str]:
     if expected != digits[12]:
         return False, f"check digit mismatch (got {digits[12]}, expected {expected}) in {isbn_raw!r}"
     return True, ""
+
+
+def _scan_banned_phrases(obj: Any, filepath: Path, errors: list[str], ctx: str = "") -> None:
+    if isinstance(obj, str):
+        for pat, reason in BANNED_CRITERIA_PATTERNS:
+            if pat.search(obj):
+                errors.append(f"{_loc(filepath, obj[:40])}: {ctx} banned phrase ({reason}) -> {obj!r}")
+    elif isinstance(obj, list):
+        for i, item in enumerate(obj):
+            _scan_banned_phrases(item, filepath, errors, f"{ctx}[{i}]")
+    elif isinstance(obj, dict):
+        for k, v in obj.items():
+            if k in ("id", "domain_id", "skill_id", "url", "isbn", "source_repo", "source_path", "icon", "accent_hint"):
+                continue
+            _scan_banned_phrases(v, filepath, errors, f"{ctx}.{k}" if ctx else str(k))
 
 
 def _walk_rules(rule: Any, visitor: Any, path_prefix: str = "unlock_rules") -> None:
@@ -1360,8 +1377,10 @@ def check_disk_files_and_quality(
                     errors.append(
                         f"{rk_loc}: ring_titles[{rk!r}] should be {rv!r} (got {rtitles.get(rk)!r})"
                     )
-        if expected_ring == 1 and (not isinstance(pack_raw.get("tree_description"), str) or not pack_raw["tree_description"].strip()):
-            errors.append(f"{_loc(pack_file, 'tree_description')}: ep-ring-1 pack.json must include non-empty 'tree_description'")
+        if not isinstance(pack_raw.get("tree_description"), str) or not pack_raw["tree_description"].strip():
+            errors.append(f"{_loc(pack_file, 'tree_description')}: {pdir.name} pack.json must include non-empty 'tree_description'")
+        if not re.fullmatch(r"\d+\.\d+\.\d+", str(pack_raw.get("version") or "")):
+            errors.append(f"{_loc(pack_file, 'version')}: version must be semver X.Y.Z (got {pack_raw.get('version')!r})")
         if pack_raw.get("requires"):
             errors.append(
                 f"{_loc(pack_file, 'requires')}: use soft 'recommends' instead of hard 'requires' so each ring pack installs standalone"
@@ -1370,10 +1389,29 @@ def check_disk_files_and_quality(
             errors.append(
                 f"{_loc(pack_file, 'source_repo')}: source_repo must be {EXPECTED_SOURCE_REPO!r} (got {pack_raw.get('source_repo')!r})"
             )
+        if pack_raw.get("source_branch") != "main":
+            errors.append(
+                f"{_loc(pack_file, 'source_branch')}: source_branch must be 'main' (got {pack_raw.get('source_branch')!r})"
+            )
         if pack_raw.get("source_path") != f"packs/{pdir.name}":
             errors.append(
                 f"{_loc(pack_file, 'source_path')}: source_path must be 'packs/{pdir.name}' (got {pack_raw.get('source_path')!r})"
             )
+        recs = pack_raw.get("recommends")
+        if recs is not None:
+            if not isinstance(recs, list):
+                errors.append(f"{_loc(pack_file, 'recommends')}: recommends must be a list")
+            else:
+                for ridx, rec in enumerate(recs):
+                    if not isinstance(rec, dict):
+                        errors.append(f"{_loc(pack_file, 'recommends')}: recommends[{ridx}] must be an object")
+                        continue
+                    rid = str(rec.get("id") or "")
+                    if not re.fullmatch(r"ep-ring-[1-3]", rid):
+                        errors.append(f"{_loc(pack_file, rid or 'recommends')}: recommends[{ridx}].id invalid ({rid!r})")
+                    if rec.get("source_repo") != EXPECTED_SOURCE_REPO or rec.get("source_branch") != "main" or rec.get("source_path") != f"packs/{rid}":
+                        errors.append(f"{_loc(pack_file, rid or 'recommends')}: recommends[{ridx}] source metadata mismatch")
+        _scan_banned_phrases(pack_raw, pack_file, errors, "pack")
 
         # SVG icon checks
         icons_dir = pdir / "icons"
@@ -1396,8 +1434,13 @@ def check_disk_files_and_quality(
                     continue
                 try:
                     engine.parse_svg_icon_file(svg_path)
+                    svg_root = ET.fromstring(svg_path.read_text(encoding="utf-8"))
+                    if svg_root.attrib.get("viewBox") != "0 0 24 24":
+                        errors.append(f"{_rel(svg_path)}: root <svg> must have viewBox='0 0 24 24'")
+                    if svg_root.attrib.get("fill") != "none" or svg_root.attrib.get("stroke") != "currentColor" or svg_root.attrib.get("stroke-width") != "2":
+                        errors.append(f"{_rel(svg_path)}: root <svg> must use fill='none' stroke='currentColor' stroke-width='2'")
                     valid_svg_stems.add(ikey)
-                except (OSError, ValueError) as exc:
+                except (OSError, ValueError, ET.ParseError) as exc:
                     errors.append(f"{_rel(svg_path)}: SVG validation failed: {exc}")
 
         domains_root = pdir / "domains"
@@ -1430,18 +1473,24 @@ def check_disk_files_and_quality(
             icon_slug = str(dom.get("icon") or "").strip().lower()
             if not icon_slug:
                 errors.append(f"{_loc(dfile, 'icon')}: missing 'icon' slug")
+            elif icon_slug != did:
+                errors.append(f"{_loc(dfile, 'icon')}: domain icon {icon_slug!r} must match domain id {did!r}")
             elif icons_dir.is_dir() and icon_slug not in valid_svg_stems:
                 svg_rel = _rel(icons_dir / f"{icon_slug}.svg")
                 errors.append(
                     f"{_loc(dfile, 'icon')}: domain icon {icon_slug!r} has no valid SVG at {svg_rel}"
                 )
+            accent = str(dom.get("accent_hint") or "")
+            if not re.fullmatch(r"#[0-9a-fA-F]{6}", accent):
+                errors.append(f"{_loc(dfile, 'accent_hint')}: accent_hint must be a 6-digit hex color (got {accent!r})")
+            _scan_banned_phrases(dom, dfile, errors, "domain")
 
-            # Domain unlock_rules checks (no fractional min_level, explicit pack_id on ring_breadth)
+            # Domain unlock_rules checks (only 2.0/3.0 min_level, explicit pack_id + soft on cross-pack ring_breadth)
             def check_dom_rule(node: dict[str, Any], rpath: str) -> None:
                 if "min_level" in node and _fb_is_number(node["min_level"]):
                     ml = float(node["min_level"])
-                    if ml != int(ml):
-                        errors.append(f"{_loc(dfile, 'min_level')}: fractional min_level={ml} in {rpath} (use whole numbers 2.0 or 3.0)")
+                    if ml not in (2.0, 3.0):
+                        errors.append(f"{_loc(dfile, 'min_level')}: min_level={ml} in {rpath} must be 2.0 or 3.0")
                 if node.get("type") == "ring_breadth":
                     p_id = node.get("pack_id")
                     if not isinstance(p_id, str) or not p_id.strip().startswith("ep-ring-"):
@@ -1450,7 +1499,7 @@ def check_disk_files_and_quality(
                         )
                     if p_id != pid and node.get("soft") is not True:
                         errors.append(
-                            f"{_loc(dfile, 'ring_breadth')}: cross-pack {rpath} should set \"soft\": true"
+                            f"{_loc(dfile, 'ring_breadth')}: cross-pack {rpath} MUST set \"soft\": true"
                         )
 
             _walk_rules(dom.get("unlock_rules"), check_dom_rule)
@@ -1464,9 +1513,6 @@ def check_disk_files_and_quality(
             skill_files = sorted(f for f in sdir.glob("*.json") if not f.name.startswith("."))
             if not skill_files:
                 errors.append(f"{_rel(sdir)}: no skill JSON files found")
-
-            domain_skill_criteria_counts: dict[str, int] = {}
-            domain_skill_files: dict[str, Path] = {}
 
             for sfile in skill_files:
                 stats["skills"] += 1
@@ -1482,7 +1528,6 @@ def check_disk_files_and_quality(
                     errors.append(f"{_loc(sfile, 'id')}: skill id {sid!r} must match '{expected_sid}'")
                 if sk.get("domain_id") != ddir.name:
                     errors.append(f"{_loc(sfile, 'domain_id')}: domain_id {sk.get('domain_id')!r} must match '{ddir.name}'")
-                domain_skill_files[sid or expected_sid] = sfile
 
                 # Explicit skill_type on disk (never omitted!)
                 if "skill_type" not in sk or sk.get("skill_type") not in ("capability", "habit"):
@@ -1501,18 +1546,22 @@ def check_disk_files_and_quality(
                         )
 
                 # Skill unlock_rules checks
-                def check_skill_rule(node: dict[str, Any], rpath: str, _sfile: Path = sfile) -> None:
+                def check_skill_rule(node: dict[str, Any], rpath: str, _sfile: Path = sfile, _pid: str = pid) -> None:
                     if "min_level" in node and _fb_is_number(node["min_level"]):
                         ml = float(node["min_level"])
-                        if ml != int(ml):
+                        if ml not in (2.0, 3.0):
                             errors.append(
-                                f"{_loc(_sfile, 'min_level')}: fractional min_level={ml} in {rpath} (use whole numbers 2.0 or 3.0)"
+                                f"{_loc(_sfile, 'min_level')}: min_level={ml} in {rpath} must be 2.0 or 3.0"
                             )
                     if node.get("type") == "ring_breadth":
                         p_id = node.get("pack_id")
                         if not isinstance(p_id, str) or not p_id.strip().startswith("ep-ring-"):
                             errors.append(
                                 f"{_loc(_sfile, 'ring_breadth')}: {rpath} MUST specify explicit pack_id starting with 'ep-ring-' (got {p_id!r})"
+                            )
+                        if p_id != _pid and node.get("soft") is not True:
+                            errors.append(
+                                f"{_loc(_sfile, 'ring_breadth')}: cross-pack {rpath} MUST set \"soft\": true"
                             )
 
                 _walk_rules(sk.get("unlock_rules"), check_skill_rule)
@@ -1567,10 +1616,6 @@ def check_disk_files_and_quality(
                         errors.append(
                             f"{t2_loc}: scale['2.0'].label must be 'Foundational Knowledge' (got {t2_label!r})"
                         )
-                    t2_crits = t2.get("criteria")
-                    if isinstance(t2_crits, list):
-                        domain_skill_criteria_counts[sid or expected_sid] = len(t2_crits)
-
                     t4 = scale.get("4.0") if isinstance(scale.get("4.0"), dict) else {}
                     t4_label = str(t4.get("label") or "")
                     if "complete at least one" not in t4_label.lower():
@@ -1579,19 +1624,9 @@ def check_disk_files_and_quality(
                             f"{t4_loc}: scale['4.0'].label must include '(Complete at least one)' (got {t4_label!r})"
                         )
 
-                    for lvl in ("2.0", "3.0", "4.0"):
-                        crits = (scale.get(lvl) or {}).get("criteria") if isinstance(scale.get(lvl), dict) else []
-                        if not isinstance(crits, list):
-                            continue
-                        for cidx, line in enumerate(crits):
-                            txt = str(line or "")
-                            for pat, reason in BANNED_CRITERIA_PATTERNS:
-                                if pat.search(txt):
-                                    errors.append(
-                                        f"{_loc(sfile, txt[:40])}: scale[{lvl}].criteria[{cidx}] banned phrase ({reason}) -> {txt!r}"
-                                    )
+                _scan_banned_phrases(sk, sfile, errors, "skill")
 
-            # Quiz v2 & option-length bias checks
+            # Quiz v2 & psychometric checks
             qfile = ddir / "quiz.json"
             if not qfile.is_file():
                 errors.append(f"{_rel(ddir)}: missing quiz.json (100% v2 quiz coverage required)")
@@ -1607,12 +1642,17 @@ def check_disk_files_and_quality(
                 errors.append(f"{_loc(qfile, 'schema_version')}: quiz must use schema_version: 2")
                 continue
 
+            _scan_banned_phrases(quiz, qfile, errors, "quiz")
+
             pos_counts: dict[str, int] = {}
             dom_q_total = 0
+            dom_longest_corr = 0
+            skill_key_seqs: list[tuple[str, ...]] = []
             for sc in quiz.get("skill_checks") or []:
                 if not isinstance(sc, dict):
                     continue
                 sc_sid = str(sc.get("skill_id") or "")
+                seq: list[str] = []
                 for item in sc.get("questions") or []:
                     if not isinstance(item, dict):
                         continue
@@ -1625,14 +1665,19 @@ def check_disk_files_and_quality(
                     if correct_opts:
                         cid = str(correct_opts[0].get("id") or "")
                         pos_counts[cid] = pos_counts.get(cid, 0) + 1
+                        seq.append(cid)
                     if correct_opts and wrong_opts:
                         corr_len = len(str(correct_opts[0].get("label") or ""))
                         max_wrong = max(len(str(o.get("label") or "")) for o in wrong_opts)
+                        if corr_len > max_wrong:
+                            dom_longest_corr += 1
                         if corr_len > max_wrong * 1.65 and (corr_len - max_wrong) >= 25:
                             errors.append(
                                 f"{_loc(qfile, qid)}: severe option-length bias on {sc_sid}/{qid} "
                                 f"(correct={corr_len} chars vs max_wrong={max_wrong} chars; ratio={corr_len / max(max_wrong, 1):.2f}x, diff=+{corr_len - max_wrong})"
                             )
+                if seq:
+                    skill_key_seqs.append(tuple(seq))
 
             if dom_q_total >= 6 and pos_counts:
                 top_id, top_cnt = max(pos_counts.items(), key=lambda kv: kv[1])
@@ -1640,6 +1685,20 @@ def check_disk_files_and_quality(
                     errors.append(
                         f"{_rel(qfile)}: answer-position skew in {did!r} "
                         f"({top_cnt}/{dom_q_total} = {top_cnt / dom_q_total:.0%} correct answers at option {top_id!r}; balance across a/b/c)"
+                    )
+                if dom_longest_corr / dom_q_total > 0.55:
+                    errors.append(
+                        f"{_rel(qfile)}: domain-wide longest-option bias in {did!r} "
+                        f"({dom_longest_corr}/{dom_q_total} = {dom_longest_corr / dom_q_total:.0%} items have longest option correct; target <=55%)"
+                    )
+            if len(skill_key_seqs) >= 4:
+                seq_freq: dict[tuple[str, ...], int] = {}
+                for sq in skill_key_seqs:
+                    seq_freq[sq] = seq_freq.get(sq, 0) + 1
+                top_seq, top_seq_cnt = max(seq_freq.items(), key=lambda kv: kv[1])
+                if top_seq_cnt / len(skill_key_seqs) > 0.75:
+                    errors.append(
+                        f"{_rel(qfile)}: static per-skill key sequence {top_seq} repeated on {top_seq_cnt}/{len(skill_key_seqs)} skills in {did!r}"
                     )
 
             if did in SAFETY_CRITICAL_DOMAINS:
@@ -1676,8 +1735,16 @@ def check_standalone_packs(pack_dirs: list[Path], engine: EngineHandle) -> list[
                 errors.append(f"[standalone:{pdir.name}] {err}")
             try:
                 engine.evaluate_learner_graph(cat, {})
+                all_at_3 = {sid: 3.0 for sid in (cat.get("skills") or {})}
+                full_eval = engine.evaluate_learner_graph(cat, all_at_3)
+                locked_doms = sorted(set((cat.get("domains") or {}).keys()) - set(full_eval.get("unlocked_domains", [])))
+                locked_sks = sorted(set((cat.get("skills") or {}).keys()) - set(full_eval.get("unlocked_skills", [])))
+                if locked_doms:
+                    errors.append(f"[standalone:{pdir.name}] unreachable domain(s) standalone at all-3.0: {locked_doms}")
+                if locked_sks:
+                    errors.append(f"[standalone:{pdir.name}] unreachable skill(s) standalone at all-3.0: {locked_sks}")
             except Exception as exc:
-                errors.append(f"[standalone:{pdir.name}] Day-1 evaluate_learner_graph failed: {exc}")
+                errors.append(f"[standalone:{pdir.name}] evaluate_learner_graph failed: {exc}")
     return errors
 
 
@@ -1854,11 +1921,18 @@ def check_coinstall_with_life_curriculum(
         eval_ep_max = engine.evaluate_learner_graph(both_cat, {sid: 4.0 for sid in ep_skill_ids})
         lc_dom_ids = set(lc_cat["domains"].keys())
         lc_doms_zero = sorted(set(eval_zero["unlocked_domains"]) & lc_dom_ids)
-        lc_doms_ent_max = sorted(set(eval_ep_max["unlocked_domains"]) & lc_dom_ids)
-        if lc_doms_zero != lc_doms_ent_max:
+        lc_doms_ep_max = sorted(set(eval_ep_max["unlocked_domains"]) & lc_dom_ids)
+        if lc_doms_zero != lc_doms_ep_max:
             errors.append(
                 f"[co-install] cross-tree bleed: mastering EmergencyPrep unlocked life-curriculum domains "
-                f"{sorted(set(lc_doms_ent_max) - set(lc_doms_zero))}"
+                f"{sorted(set(lc_doms_ep_max) - set(lc_doms_zero))}"
+            )
+        lc_sks_zero = sorted(set(eval_zero["unlocked_skills"]) & lc_skill_ids)
+        lc_sks_ep_max = sorted(set(eval_ep_max["unlocked_skills"]) & lc_skill_ids)
+        if lc_sks_zero != lc_sks_ep_max:
+            errors.append(
+                f"[co-install] cross-tree bleed: mastering EmergencyPrep unlocked life-curriculum skills "
+                f"{sorted(set(lc_sks_ep_max) - set(lc_sks_zero))}"
             )
 
         # Check ring_breadth_by_tree isolation
@@ -1950,7 +2024,7 @@ def main(argv: Optional[list[str]] = None) -> int:
         all_errors.append(
             f"[habits] unexpected skill_type='habit' skill(s): {unexpected_habits} (expected only {sorted(EXPECTED_HABIT_SKILLS)})"
         )
-    if args.ring is None and {"ep-ring-1", "ep-ring-2", "ep-ring-3"}.issubset({p.name for p in pack_dirs}):
+    if "ep-ring-2" in {p.name for p in pack_dirs}:
         missing_habits = sorted(EXPECTED_HABIT_SKILLS - found_habits)
         if missing_habits:
             all_errors.append(

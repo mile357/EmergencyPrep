@@ -11,7 +11,7 @@
       "label": "Foundational Knowledge",
       "criteria": [
         "Explains practical ways to maintain a 14-day medication buffer legally (requesting 90-day refills where covered, refilling a few days early on the normal cycle, asking insurers about emergency/vacation overrides, and keeping prescriptions in original labeled bottles).",
-        "Explains cold-chain storage principles for refrigerated medications such as insulin (keeping unopened vials cool without freezing them directly against ice packs, checking FDA/manufacturer room-temperature windows, and inspecting for cloudiness/clumping).",
+        "Explains cold-chain storage principles for refrigerated medications such as insulin: keep unopened vials cool without freezing directly against ice packs, know FDA/manufacturer room-temperature windows, and inspect for unexpected cloudiness in normally clear insulins (noting NPH and premixed insulins are normally uniformly cloudy), clumping, frosting, particles, or any freezing (<32°F).",
         "Explains continuity planning for electricity-dependent medical devices (CPAP, nebulizers, home oxygen, powered wheelchairs): enrolling in the electric utility's Medical Baseline / Priority Restoration program AND keeping an independent battery backup or hospital/shelter transfer plan because utility registries do not guarantee uninterrupted power."
       ]
     },
@@ -20,13 +20,13 @@
       "criteria": [
         "Creates and prints a concise 1-page Household Medical & Allergy Card kept in the emergency binder (current prescriptions with exact dosages, prescriber and pharmacy phone numbers, allergies, insurance ID, and a pediatric weight-based OTC dosing reference if children are in the household).",
         "Audits the household's OTC and chronic-care supply (fever reducers, antihistamines, electrolyte packets, thermometer, spare eyeglasses/contacts) and outlines a realistic 14-day prescription refill/buffer strategy.",
-        "Documents a cold-chain cooler/evaporative pouch plan AND a powered-device backup + utility Medical Baseline plan (for real household needs, or using a realistic insulin/CPAP scenario if no household member currently relies on them)."
+        "Documents a cold-chain cooler/evaporative-wallet plan AND a powered-device backup + utility Medical Baseline plan (tailored to current household needs—or as a quick 5-minute 'visiting relative / future prescription' reference box if nobody currently uses refrigerated meds or powered devices)."
       ]
     },
     "4.0": {
       "label": "Above & Beyond (Complete at least one)",
       "criteria": [
-        "Tests an insulated lunch cooler or evaporative cooling wallet with a thermometer over 12–24 hours to verify safe cool-range holding without freezing (36°F–46°F) and checks local state emergency-refill pharmacy rules.",
+        "Tests an insulated lunch cooler with cloth-separated ice packs over 12–24 hours to verify refrigerated holding without freezing (36°F–46°F), OR tests an evaporative cooling wallet to verify safe in-use room-temperature holding (<86°F, typically ~65°F–78°F), and checks state emergency-refill pharmacy rules.",
         "Helps an older relative or household peer assemble their own printed medication card and utility Medical Baseline inquiry using respectful, privacy-preserving coaching."
       ]
     }

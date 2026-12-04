@@ -16,17 +16,17 @@
           "options": [
             {
               "id": "a",
+              "label": "2 hours, 2 days, 2 months, and 2 years of supply",
+              "correct": false
+            },
+            {
+              "id": "b",
               "label": "2 minutes, 2 hours, 2 days, and 2 weeks",
               "correct": true
             },
             {
-              "id": "b",
-              "label": "2 hours, 2 days, 2 months, and 2 years",
-              "correct": false
-            },
-            {
               "id": "c",
-              "label": "2 seconds, 2 minutes, 2 hours, and 2 days",
+              "label": "2 seconds, 2 minutes, 2 hours, and 2 days of response",
               "correct": false
             },
             {
@@ -36,7 +36,7 @@
               "is_unsure": true
             }
           ],
-          "explanation": "The 2x4 method steps calmly from immediate protection (2 min) through stabilization (2 hrs, 2 days) to 2-week household self-sufficiency."
+          "explanation": "The 2x4 method steps calmly from immediate safety (2 min) through stabilization (2 hrs, 2 days) to 2-week household self-sufficiency."
         },
         {
           "id": "fpc-lha-q2",
@@ -46,18 +46,18 @@
           "options": [
             {
               "id": "a",
-              "label": "A Warning means weather may develop sometime next week",
+              "label": "Conditions are favorable across the region, so monitor updates closely",
               "correct": false
             },
             {
               "id": "b",
-              "label": "A Warning means the hazard is imminent or occurring—take action now",
-              "correct": true
+              "label": "Forecast models suggest a storm could develop later in the week",
+              "correct": false
             },
             {
               "id": "c",
-              "label": "A Warning only applies to commercial buildings and highways",
-              "correct": false
+              "label": "The hazard is imminent or occurring—take protective action now",
+              "correct": true
             },
             {
               "id": "u",
@@ -76,18 +76,18 @@
           "options": [
             {
               "id": "a",
-              "label": "Smart speakers that require home Wi-Fi cloud connections",
-              "correct": false
+              "label": "Battery NOAA Weather Radio and local AM/FM broadcasts",
+              "correct": true
             },
             {
               "id": "b",
-              "label": "Email newsletters sent from your local utility provider",
+              "label": "Voice-assistant smart speakers paired to your home Wi-Fi router",
               "correct": false
             },
             {
               "id": "c",
-              "label": "Battery-powered NOAA Weather Radio and local AM/FM stations",
-              "correct": true
+              "label": "Automated utility email newsletters sent to your home desktop",
+              "correct": false
             },
             {
               "id": "u",
@@ -107,22 +107,22 @@
           "id": "fpc-fcr-q1",
           "criterion_index": 0,
           "critical_safety": false,
-          "prompt": "Why does an emergency communication plan designate an out-of-area relay contact?",
+          "prompt": "Why does a household emergency plan designate an out-of-area relay contact?",
           "options": [
             {
               "id": "a",
-              "label": "Out-of-area relays bypass overloaded local circuits so separated family can check in",
-              "correct": true
+              "label": "Emergency responders require an out-of-state relative before welfare checks",
+              "correct": false
             },
             {
               "id": "b",
-              "label": "Long-distance calls are always free during declared weather events",
+              "label": "Local telecom carriers disable regional dialing during every winter storm",
               "correct": false
             },
             {
               "id": "c",
-              "label": "Emergency services require a relative in another state before responding",
-              "correct": false
+              "label": "Out-of-area relays bypass jammed local circuits so family can check in",
+              "correct": true
             },
             {
               "id": "u",
@@ -131,27 +131,27 @@
               "is_unsure": true
             }
           ],
-          "explanation": "Local cell towers and exchanges jam quickly during regional disruptions, while a single contact outside the zone can relay updates between family members."
+          "explanation": "Local cell towers and exchanges jam quickly during regional disruptions, while one contact outside the zone can relay updates cleanly."
         },
         {
           "id": "fpc-fcr-q2",
           "criterion_index": 1,
           "critical_safety": false,
-          "prompt": "Cellular circuits are heavily congested after a major outage. Which phone method has the best chance of getting through?",
+          "prompt": "Cellular towers are heavily congested after a regional outage. Which phone method has the best chance of getting through?",
           "options": [
             {
               "id": "a",
-              "label": "High-definition video calls so everyone can see the situation",
-              "correct": false
-            },
-            {
-              "id": "b",
-              "label": "Short SMS text messages rather than repeated voice calls",
+              "label": "Short SMS text messages instead of repeated voice calls",
               "correct": true
             },
             {
+              "id": "b",
+              "label": "Redialing the same local voice number every thirty seconds until open",
+              "correct": false
+            },
+            {
               "id": "c",
-              "label": "Calling every 30 seconds until a voice channel opens up",
+              "label": "Switching to video calls so family members can see conditions live",
               "correct": false
             },
             {
@@ -171,18 +171,18 @@
           "options": [
             {
               "id": "a",
-              "label": "Kitchen table, backyard patio, and nearest grocery store",
+              "label": "Primary workplace lobby, county courthouse steps, and nearest highway exit",
               "correct": false
             },
             {
               "id": "b",
-              "label": "City hall steps, county airport, and state highway rest stop",
-              "correct": false
+              "label": "Immediate home-exterior, neighborhood, and out-of-neighborhood spots",
+              "correct": true
             },
             {
               "id": "c",
-              "label": "Immediate home-exterior spot, neighborhood spot, and out-of-neighborhood fallback",
-              "correct": true
+              "label": "Kitchen table, backyard patio, and the nearest neighborhood supermarket",
+              "correct": false
             },
             {
               "id": "u",
@@ -191,7 +191,7 @@
               "is_unsure": true
             }
           ],
-          "explanation": "Having near-home, neighborhood, and out-of-neighborhood spots ensures your household can reunite whether an issue affects one building or a whole district."
+          "explanation": "Having near-home, neighborhood, and out-of-neighborhood spots covers everything from a single-building fire to a district-wide event."
         }
       ]
     },
@@ -211,12 +211,12 @@
             },
             {
               "id": "b",
-              "label": "A 36-hour winter power outage with safe blankets and working CO alarms",
+              "label": "A 36-hour winter power outage with warm blankets and working CO alarms",
               "correct": false
             },
             {
               "id": "c",
-              "label": "A temporary municipal boil-water advisory with stored bottled water",
+              "label": "A temporary municipal boil-water advisory while you have sealed water",
               "correct": false
             },
             {
@@ -226,28 +226,28 @@
               "is_unsure": true
             }
           ],
-          "explanation": "You shelter in place when the structure stays safe and habitable, and evacuate immediately when fire, flood, hazmat, or unsafe indoor temperatures threaten safety."
+          "explanation": "Shelter in place while the structure stays safe and habitable; evacuate immediately when fire, flood, hazmat, or unsafe indoor temperatures threaten safety."
         },
         {
           "id": "fpc-sgd-q2",
           "criterion_index": 1,
           "critical_safety": false,
-          "prompt": "Which set of items belongs in a practical, lightweight 72-hour grab bag?",
+          "prompt": "Which items belong in a practical, lightweight 72-hour grab bag?",
           "options": [
             {
               "id": "a",
-              "label": "Heavy cast-iron cookware, 14 gallons of water, and glass food jars",
+              "label": "Fresh refrigerated produce, wax pillar candles, and full photo albums",
               "correct": false
             },
             {
               "id": "b",
-              "label": "Water, ready-to-eat food, seasonal layers, meds, flashlight, and ID copies",
-              "correct": true
+              "label": "Bulk dried beans, cast-iron skillets, and fourteen gallons of tap water",
+              "correct": false
             },
             {
               "id": "c",
-              "label": "Raw frozen meats, scented candles, and paper books for two weeks",
-              "correct": false
+              "label": "Water, no-cook food, seasonal layers, meds, flashlight, and ID copies",
+              "correct": true
             },
             {
               "id": "u",
@@ -256,28 +256,28 @@
               "is_unsure": true
             }
           ],
-          "explanation": "A 72-hour grab bag prioritizes portable hydration, no-cook calories, essential medications, lighting, layers, and key documents."
+          "explanation": "A 72-hour grab bag prioritizes portable hydration, ready-to-eat calories, essential medications, lighting, layers, and key documents."
         },
         {
           "id": "fpc-sgd-q3",
           "criterion_index": 2,
           "critical_safety": false,
-          "prompt": "Why should an evacuation plan map at least two routes out of both your building and neighborhood?",
+          "prompt": "Why should an evacuation plan map at least two exit routes out of both your building and neighborhood?",
           "options": [
             {
               "id": "a",
-              "label": "To save fuel by picking the shortest highway toll lane",
+              "label": "Insurance adjusters require proof you tested two separate evacuation roads",
               "correct": false
             },
             {
               "id": "b",
-              "label": "Because insurance policies require driving two separate roads",
-              "correct": false
+              "label": "Fallen trees, floodwater, or gridlock can block your primary route",
+              "correct": true
             },
             {
               "id": "c",
-              "label": "Because fallen trees, flooding, or traffic can block your primary route",
-              "correct": true
+              "label": "Fuel efficiency improves noticeably when splitting traffic onto side streets",
+              "correct": false
             },
             {
               "id": "u",
@@ -286,7 +286,7 @@
               "is_unsure": true
             }
           ],
-          "explanation": "Storm debris, downed power lines, or localized flooding can close a main exit road without warning, making a backup route essential."
+          "explanation": "Storm debris, downed lines, or localized flooding can close a main exit road without warning, making a backup route essential."
         }
       ]
     },
@@ -301,18 +301,18 @@
           "options": [
             {
               "id": "a",
-              "label": "Passive GPS positioning on your pre-downloaded offline maps",
-              "correct": true
+              "label": "Cloud-based business search for unfamiliar addresses across the county",
+              "correct": false
             },
             {
               "id": "b",
-              "label": "Live road-closure traffic layers and restaurant open hours",
+              "label": "Live road-closure traffic layers and real-time transit arrival alerts",
               "correct": false
             },
             {
               "id": "c",
-              "label": "Cloud-only map search for unfamiliar businesses across town",
-              "correct": false
+              "label": "Passive GPS location on your pre-downloaded offline maps",
+              "correct": true
             },
             {
               "id": "u",
@@ -331,17 +331,17 @@
           "options": [
             {
               "id": "a",
-              "label": "Leave cellular roaming on full power so it reconnects immediately",
+              "label": "Leave cellular roaming on full power so the phone reconnects immediately",
               "correct": false
             },
             {
               "id": "b",
-              "label": "Keep airplane mode on between scheduled check-ins and dim screen brightness",
+              "label": "Use airplane mode between check-ins, low-power mode, and a dim screen",
               "correct": true
             },
             {
               "id": "c",
-              "label": "Run Bluetooth and GPS tracking apps continuously in the background",
+              "label": "Keep Wi-Fi and Bluetooth scanning continuously to locate open hotspots",
               "correct": false
             },
             {
@@ -361,18 +361,18 @@
           "options": [
             {
               "id": "a",
-              "label": "NOAA lets you talk to emergency dispatchers; FRS only plays music",
-              "correct": false
+              "label": "NOAA receives official broadcasts; FRS gives short-range two-way talk",
+              "correct": true
             },
             {
               "id": "b",
-              "label": "Both require a cellular SIM card and paid monthly subscription",
+              "label": "Both require an active cellular SIM card and paid annual federal license",
               "correct": false
             },
             {
               "id": "c",
-              "label": "NOAA receives official broadcasts; FRS provides short-range two-way talk",
-              "correct": true
+              "label": "NOAA lets households call 911 dispatchers; FRS receives weather alerts",
+              "correct": false
             },
             {
               "id": "u",
@@ -392,21 +392,21 @@
           "id": "fpc-dce-q1",
           "criterion_index": 0,
           "critical_safety": false,
-          "prompt": "What are the four core record categories in FEMA's Emergency Financial First Aid Kit (EFFAK)?",
+          "prompt": "What are the four official sections in FEMA's Emergency Financial First Aid Kit (EFFAK)?",
           "options": [
             {
               "id": "a",
-              "label": "Household IDs, financial obligations, medical/insurance records, and home inventory",
-              "correct": true
-            },
-            {
-              "id": "b",
-              "label": "Travel itineraries, restaurant receipts, warranties, and loyalty cards",
+              "label": "Travel itineraries, appliance warranties, grocery budgets, and loyalty cards",
               "correct": false
             },
             {
+              "id": "b",
+              "label": "Household ID, Financial & Legal Docs, Medical Info, and Household Contacts",
+              "correct": true
+            },
+            {
               "id": "c",
-              "label": "Old utility bills, school yearbooks, vehicle brochures, and tax drafts",
+              "label": "Past utility bills, vehicle brochures, school calendars, and spare resumes",
               "correct": false
             },
             {
@@ -416,27 +416,27 @@
               "is_unsure": true
             }
           ],
-          "explanation": "EFFAK organizes identification, financial commitments, medical/insurance policies, and property inventories so recovery claims move smoothly."
+          "explanation": "EFFAK organizes Household Identification, Financial & Legal Documentation, Medical Information, and Household Contacts so recovery moves smoothly."
         },
         {
           "id": "fpc-dce-q2",
           "criterion_index": 1,
           "critical_safety": false,
-          "prompt": "Why is keeping small bills ($1s, $5s, $10s, $20s) better than only holding $100 bills in an offline cash buffer?",
+          "prompt": "Why is keeping small bills ($1s, $5s, $10s, $20s) better than holding only $100 bills in an offline cash buffer?",
           "options": [
             {
               "id": "a",
-              "label": "Large bills become legally invalid during state weather emergencies",
-              "correct": false
-            },
-            {
-              "id": "b",
-              "label": "Retailers running cash-only during outages often cannot break large bills",
+              "label": "Cash-only stores during outages often cannot break large bills",
               "correct": true
             },
             {
+              "id": "b",
+              "label": "Large bills require electronic counterfeit scanners to accept legally",
+              "correct": false
+            },
+            {
               "id": "c",
-              "label": "Small bills are waterproof while $100 bills dissolve in damp wallets",
+              "label": "Banks suspend honoring $100 bills whenever ATMs go offline regionally",
               "correct": false
             },
             {
@@ -456,17 +456,17 @@
           "options": [
             {
               "id": "a",
-              "label": "Save scans on an unencrypted thumb drive labeled with your home address",
+              "label": "Unencrypted PDF scans on a plain USB drive labeled with your address",
               "correct": false
             },
             {
               "id": "b",
-              "label": "Text photos of Social Security cards to a public neighborhood group chat",
+              "label": "Plaintext photos emailed to a shared neighborhood bulletin account",
               "correct": false
             },
             {
               "id": "c",
-              "label": "Store password-protected or encrypted copies inside a waterproof sleeve",
+              "label": "Password-protected encrypted copies inside a waterproof sleeve",
               "correct": true
             },
             {
@@ -496,12 +496,12 @@
             },
             {
               "id": "b",
-              "label": "Running intense surprise alarms guarantees nobody feels nervous later",
+              "label": "Reading a thick emergency binder alone builds faster recall than walking it",
               "correct": false
             },
             {
               "id": "c",
-              "label": "Memorizing a 40-page manual works better than seeing where gear lives",
+              "label": "Running intense surprise alarms guarantees nobody feels nervous later",
               "correct": false
             },
             {
@@ -521,7 +521,7 @@
           "options": [
             {
               "id": "a",
-              "label": "Warn them vividly about worst-case disasters so they take it seriously",
+              "label": "Describe worst-case disaster scenes vividly so they take drills seriously",
               "correct": false
             },
             {
@@ -531,7 +531,7 @@
             },
             {
               "id": "c",
-              "label": "Hide all readiness steps from kids so they never know plans exist",
+              "label": "Hide all preparedness plans from children so they never think about storms",
               "correct": false
             },
             {
@@ -551,12 +551,12 @@
           "options": [
             {
               "id": "a",
-              "label": "One household captain grades everyone else's performance privately",
+              "label": "Avoid raising practical disagreements so the walkthrough finishes quickly",
               "correct": false
             },
             {
               "id": "b",
-              "label": "Skip discussing disagreements and hope tasks sort themselves out later",
+              "label": "One designated household captain inspects and grades everyone else's kits",
               "correct": false
             },
             {

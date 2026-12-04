@@ -45,12 +45,12 @@ python3 scripts/validate_ep.py --life-curriculum-dir /path/to/lifeCurriculum --r
 Every change MUST pass with **0 errors and 0 warnings**:
 - Strict LifeCurriculum Schema v2 validation (`validate_catalog(..., strict_v2=True)`) and acyclic unlock DAG.
 - Standalone ring validation (every cross-pack unlock rule has `"soft": true`), combined 3-ring validation, and co-install validation alongside `lifeCurriculum/packs` with zero `domain_id`/`skill_id` collisions and zero cross-tree `ring_breadth` bleed.
-- Explicit `"pack_id": "ep-ring-1"` + `"soft": true` on every `ring_breadth` rule.
+- Explicit `"pack_id"` (`"ep-ring-1"` or `"ep-ring-2"`) + `"soft": true` on every cross-pack `ring_breadth` rule.
 - Whole-number `min_level` thresholds (`2.0` or `3.0`) only — zero fractional unlock thresholds.
 - Explicit `"skill_type"` (`"capability"` or `"habit"`) on every skill; **0 habits on Ring 1 Day-1 roots**; only **1 Type-B bounded 14-day habit experiment** across the 40-skill tree (`food-offgrid-cooking.fifo-pantry-rotation`).
 - Scale label invariants: `scale["2.0"].label == "Foundational Knowledge"` (purely declarative) and `"complete at least one"` in `scale["4.0"].label` (including both solo-household and horizontal peer-mentoring pathways).
 - Peacetime `3.0` Observability Standard: every `3.0` requires concrete physical assembly, a measurable peacetime dry run (e.g., thermometer check), a printed offline artifact, or a hands-off physical walkthrough locating the real fixture + tool (never pure verbal Q&A).
-- Zero banned anti-pattern phrases (Gordon/neurodiversity compliance phrases AND fear/doomsday/tactical terms: `doomsday`, `shtf`, `looters`, `collapse`, `survivalist`, `weapons`, `firearms`, `without prompting`, `without reminders`, `without arguing`, `without sulking`, forced `eye contact`).
+- Zero banned anti-pattern phrases (Gordon/neurodiversity compliance phrases AND fear/doomsday/tactical terms: `doomsday`, `shtf`, `looters`, `bug out`, `societal/civilization collapse`, `survivalist`, `weapons`, `firearms`, `without prompting`, `without reminders`, `without arguing`, `without sulking`, forced `eye contact`).
 - 100% Quiz v2 coverage (`schema_version: 2`, `max_level: 2.0`, every skill and every `2.0` `criterion_index` covered, 3–4 items/skill, 4 if 4 bullets at `2.0`, 3–4 non-unsure options + 1 `is_unsure: true`, `"critical_safety": true` on life-safety hazards, zero severe option-length bias).
 - Live-verified resources (`>= 1` per skill, `age_band` strictly `"all-ages"` or `"12-18"`, valid `https://` URLs, check-digit-valid ISBN-13 on every `type: "book"`).
 - Sanitized monochrome `24×24` SVG icons in `icons/*.svg` passing `lc_engine.icons.parse_svg_icon_file`.

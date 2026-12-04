@@ -23,7 +23,7 @@
     "2.0": {
       "label": "Foundational Knowledge",
       "criteria": [
-        "Explains the Air Quality Index (AQI) thresholds and why fine particulate smoke (PM2.5) penetrates standard cloth/surgical masks—making well-fitted N95/KN95 respirators and HEPA or MERV-13 filtration essential.",
+        "Explains Air Quality Index (AQI) thresholds and why fine smoke (PM2.5) penetrates cloth/surgical masks—making well-fitted N95/KN95 respirators and HEPA or MERV-13 filtration essential (noting children under age 2 must NEVER wear masks due to suffocation risk, and NIOSH does not certify pediatric N95s—use kid-sized KN95/KF94 or clean-room filtration for ages 2+).",
         "Explains how to operate home/apartment HVAC during smoke events (closing fresh-air intakes, setting systems to recirculate with a clean MERV-13 filter if supported, and avoiding indoor pollution like frying, vacuuming without HEPA, or burning candles/incense).",
         "Distinguishes multi-day smoke 'clean room' setup from short-term (1–3 hour) hazmat 'seal-the-room' plastic-and-tape advisories—including why tightly taped rooms must be unsealed once authorities give the all-clear to prevent CO2 buildup and dangerous overheating."
       ]
@@ -32,14 +32,14 @@
       "label": "Independent Mastery (Target — Walkthrough & Dry Run)",
       "criteria": [
         "Selects the best 'clean-air room' in the house or apartment (minimal windows/doors, space for household members, and cooling options if smoke coincides with summer heat) and performs a physical walkthrough of HVAC/window-AC shutoff or recirculation settings.",
-        "Tests or dry-stages one practical clean-air method: verifies a portable HEPA purifier filter/placement, dry-fits a MERV-13 filter onto a box fan (Corsi-Rosenthal concept), OR stages a painter's-tape/towel gap-sealing kit with clear safe-duration heat/CO2 notes.",
-        "Checks and stages properly sized, snug-fitting N95/KN95 respirators (noting safe fit basics and pediatric options for kids) and bookmarks local AQI monitoring."
+        "Tests or dry-stages one practical clean-air method: verifies a portable HEPA purifier, dry-fits a MERV-13 filter onto a 2012-or-newer UL-507 safety-fused box fan (never run unattended), OR stages a painter's-tape/towel gap-sealing kit for short-term hazmat advisories.",
+        "Checks properly sized N95/KN95 respirators (noting safe fit basics and pediatric >=2-yr / <2-yr rules) and prints a 1-page Clean-Air & Hazmat Unseal Card (AQI action tiers, HVAC recirculation steps, and safe-duration heat/CO2 unseal limits)."
       ]
     },
     "4.0": {
       "label": "Above & Beyond (Complete at least one)",
       "criteria": [
-        "Assembles and runs a DIY MERV-13 box-fan filter (or audits HVAC filter MERV rating and static-pressure limits for their unit) and documents a combined 'Hot + Smoky Day' action plan balancing cooling and clean air.",
+        "Assembles and runs a DIY MERV-13 filter on a verified 2012+ UL-507 safety-fused box fan (or audits HVAC filter MERV rating and static-pressure limits for their unit) and documents a combined 'Hot + Smoky Day' action plan balancing cooling and clean air.",
         "Coaches a household member or neighbor on checking N95 seal fit (nose bridge pinch + breath check) and setting up an EPA-style clean-air room calmly."
       ]
     }

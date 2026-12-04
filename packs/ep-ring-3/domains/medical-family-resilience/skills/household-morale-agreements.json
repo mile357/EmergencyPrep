@@ -41,6 +41,21 @@
   },
   "resources": [
     {
+      "title": "Parent Effectiveness Training (P.E.T.) — I-Messages & Method III No-Lose Problem Solving",
+      "type": "guide",
+      "author_or_source": "Gordon Training International",
+      "url": "https://www.gordontraining.com/parent-programs/parent-effectiveness-training-p-e-t/",
+      "age_band": "12-18",
+      "covers_levels": [
+        "2.0",
+        "3.0",
+        "4.0"
+      ],
+      "duration_or_scope": "10 min overview of Gordon's Method III & I-Messages",
+      "co_review_recommended": false,
+      "notes": "Primary reference for Dr. Thomas Gordon's Active Listening, non-blaming I-Messages, and Method III No-Lose agreements."
+    },
+    {
       "title": "Coping With Disaster — Family Cohesion & Stress",
       "type": "guide",
       "author_or_source": "Ready.gov (FEMA)",
@@ -64,9 +79,9 @@
         "2.0",
         "4.0"
       ],
-      "duration_or_scope": "Group Behavior & Calm Leadership chapters (~35 pages)",
+      "duration_or_scope": "Part Two, Ch. 5: Groupthink (~25 pages)",
       "co_review_recommended": false,
-      "notes": "Shows how clear communication and cooperative group norms outperform command-and-control during extended emergencies."
+      "notes": "Shows how clear roles and cooperative group norms outperform command-and-control during extended emergencies."
     }
   ]
 }
