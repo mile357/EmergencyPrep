@@ -1,0 +1,65 @@
+{
+  "id": "water-sanitation.water-storage-math",
+  "domain_id": "water-sanitation",
+  "name": "14-Day Water Math & Container Strategy",
+  "summary": "Calculate a realistic 14-day household water reserve and choose safe, food-grade storage that actually fits your house or apartment.",
+  "order": 1,
+  "skill_type": "capability",
+  "unlock_rules": null,
+  "scale": {
+    "2.0": {
+      "label": "Foundational Knowledge",
+      "criteria": [
+        "Calculates the FEMA/Oregon 2-Weeks-Ready baseline (1 gallon per person per day x 14 days) and identifies conditions that double drinking demand (extreme heat, nursing mothers, illness, heavy physical activity, plus extra for pets and cooking).",
+        "Identifies safe food-grade water containers (factory-sealed commercial water, food-grade HDPE #2 jugs/bricks, clean sanitized 2-liter PET bottles) versus unsafe containers (milk jugs whose thin seams break and harbor milk residue, glass jugs, or containers that ever held chemicals).",
+        "Explains safe storage conditions (cool, dark, off bare concrete if using thin plastic, away from fuel/pesticides, and rotating home-filled tap water every 6 months)."
+      ]
+    },
+    "3.0": {
+      "label": "Independent Mastery (Target — House or Apartment Track)",
+      "criteria": [
+        "Calculates and writes down the exact 14-day household water target (accounting for adults, children, pets, and a hot-weather margin) on a printed household supply sheet.",
+        "Maps realistic, load-safe storage spots inside their actual house or apartment (accounting for water weight at ~8.3 lb/gallon—such as low closet floors, under-bed 1-gallon jugs, stackable 5-gallon bricks, or a pre-event bathtub-liner plan for tight apartments).",
+        "Stages, labels with fill/expiration dates, and verifies at least a starter 3-day potable reserve (with a clear incremental 2x4 step plan to build toward 14 days)."
+      ]
+    },
+    "4.0": {
+      "label": "Above & Beyond (Complete at least one)",
+      "criteria": [
+        "Designs and tests a space-efficient water dispensing setup (such as a gravity spigot or siphon pump on a 5-gallon container) that a teenager or adult can pour cleanly without lifting 42 pounds.",
+        "Helps another household or apartment-dwelling peer calculate their 14-day water budget and find realistic, weight-safe storage spots using collaborative problem-solving."
+      ]
+    }
+  },
+  "resources": [
+    {
+      "title": "Water Preparedness — Storage, Containers & Rotation",
+      "type": "guide",
+      "author_or_source": "Ready.gov (FEMA)",
+      "url": "https://www.ready.gov/water",
+      "age_band": "all-ages",
+      "covers_levels": [
+        "2.0",
+        "3.0"
+      ],
+      "duration_or_scope": "10 min federal guide",
+      "co_review_recommended": false,
+      "notes": "Covers the 1-gallon/person/day baseline, food-grade container selection, and 6-month tap-water rotation."
+    },
+    {
+      "title": "Be 2 Weeks Ready — Water Plan Framework",
+      "type": "guide",
+      "author_or_source": "Oregon Department of Emergency Management (ODEM)",
+      "url": "https://www.oregon.gov/oem/hazardsprep/pages/2-weeks-ready.aspx",
+      "age_band": "all-ages",
+      "covers_levels": [
+        "2.0",
+        "3.0",
+        "4.0"
+      ],
+      "duration_or_scope": "15 min 14-day water guide",
+      "co_review_recommended": false,
+      "notes": "Practical 14-day water math, apartment storage ideas, and incremental container building."
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "id": "water-sanitation",
+  "name": "Water & Off-Grid Sanitation",
+  "short_name": "Water & Hygiene",
+  "ring": 2,
+  "order": 3,
+  "icon": "water-sanitation",
+  "accent_hint": "#0D9488",
+  "description": "Store, harvest, and disinfect a 14-day household water supply and maintain clean, odor-controlled sanitation when taps and sewers go offline.",
+  "unlock_rules": {
+    "all_of": [
+      {
+        "type": "skill_min",
+        "skill_id": "home-outage-baseline.utility-shutoff-mapping",
+        "min_level": 2.0,
+        "soft": true
+      }
+    ]
+  }
+}

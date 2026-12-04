@@ -1,0 +1,64 @@
+{
+  "id": "water-sanitation.household-water-treatment",
+  "domain_id": "water-sanitation",
+  "name": "Household Water Boiling, Bleach & Filtration",
+  "summary": "Make questionable tap or emergency water biologically safe to drink using rolling-boil rules, exact EPA/CDC unscented bleach ratios, and household filtration.",
+  "order": 2,
+  "skill_type": "capability",
+  "unlock_rules": null,
+  "scale": {
+    "2.0": {
+      "label": "Foundational Knowledge",
+      "criteria": [
+        "States the CDC/EPA rolling-boil standard (1 full minute at a rolling boil; 3 minutes above 6,500 feet / 2,000 meters) and why cloudy water must be pre-filtered or settled first.",
+        "States exact EPA/CDC household bleach disinfection rules: use ONLY fresh, unscented liquid chlorine bleach (5%–9% sodium hypochlorite—NEVER splashless, scented, or color-safe bleach), dose 8 drops (about 1/8 tsp) per gallon of clear water (16 drops if cloudy) for 6%–8.25% bleach, stir, and wait 30 minutes.",
+        "Explains the critical contamination limit: boiling and bleach kill germs (bacteria, viruses, parasites) but CANNOT remove fuel, industrial chemicals, heavy metals, or toxic algae—and states boil-water advisory rules (brushing teeth, washing produce, ice makers, baby formula)."
+      ]
+    },
+    "3.0": {
+      "label": "Independent Mastery (Target — Dry Run & Offline Card, Zero Safety Violations)",
+      "criteria": [
+        "Prints a laminated or sleeve-protected 1-page EPA/CDC Water Disinfection Card (boil times, bleach concentration/drop chart, and chemical-contamination warnings) and stores it alongside the household water kit and a dedicated clean eyedropper or measuring spoon.",
+        "Demonstrates pre-filtering lightly sedimented water through a clean cloth or coffee filter into a clean pitcher, then demonstrates exact measured disinfection dosing on clean tap water (verifying concentration label on an unscented bleach bottle, measuring drops cleanly, and logging the 30-minute contact timer).",
+        "Audits any household water filter owned (or compares filter specs) to verify whether it is certified for parasites/bacteria vs. taste-only carbon pitcher filters, and explains when filtered water still needs boiling or bleach."
+      ]
+    },
+    "4.0": {
+      "label": "Above & Beyond (Complete at least one)",
+      "criteria": [
+        "Sets up and tests a household gravity water filter (or compares boil fuel cost vs. bleach vs. filtration across 14 days for their household size) documenting clean-vs.-dirty container separation.",
+        "Coaches another household member through reading a bleach label for sodium hypochlorite percentage and using the printed disinfection card safely without relying on memory."
+      ]
+    }
+  },
+  "resources": [
+    {
+      "title": "Emergency Disinfection of Drinking Water",
+      "type": "guide",
+      "author_or_source": "U.S. Environmental Protection Agency (EPA)",
+      "url": "https://www.epa.gov/ground-water-and-drinking-water/emergency-disinfection-drinking-water",
+      "age_band": "all-ages",
+      "covers_levels": [
+        "2.0",
+        "3.0"
+      ],
+      "duration_or_scope": "10 min authoritative chart & guide",
+      "co_review_recommended": false,
+      "notes": "Official EPA table for boiling durations, 6% and 8.25% unscented bleach drop ratios, and chemical contamination limits."
+    },
+    {
+      "title": "Water Preparedness & Emergency Treatment",
+      "type": "guide",
+      "author_or_source": "Ready.gov (FEMA)",
+      "url": "https://www.ready.gov/water",
+      "age_band": "all-ages",
+      "covers_levels": [
+        "2.0",
+        "3.0"
+      ],
+      "duration_or_scope": "10 min guide",
+      "co_review_recommended": false,
+      "notes": "Clear summary of boiling, chlorination, and boil-water advisory hygiene for households."
+    }
+  ]
+}

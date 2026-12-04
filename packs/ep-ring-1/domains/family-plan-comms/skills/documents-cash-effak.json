@@ -1,0 +1,73 @@
+{
+  "id": "family-plan-comms.documents-cash-effak",
+  "domain_id": "family-plan-comms",
+  "name": "Vital Documents (EFFAK) & Offline Cash Plan",
+  "summary": "Protect essential household records using FEMA's EFFAK checklist and prepare a practical small-bill cash plan for when card readers and ATMs go offline.",
+  "order": 5,
+  "skill_type": "capability",
+  "unlock_rules": {
+    "all_of": [
+      {
+        "type": "skill_min",
+        "skill_id": "family-plan-comms.family-comms-reunification",
+        "min_level": 2.0
+      }
+    ]
+  },
+  "scale": {
+    "2.0": {
+      "label": "Foundational Knowledge",
+      "criteria": [
+        "Identifies the four core document categories in FEMA's Emergency Financial First Aid Kit (EFFAK): household identification, financial/legal obligations, medical/insurance records, and property/renter inventory.",
+        "Explains why card terminals, tap-to-pay, and ATMs fail during regional power or telecom outages and why small denominations ($1s, $5s, $10s, $20s) matter when merchants cannot make change.",
+        "Explains basic security and privacy hygiene for emergency records (waterproof physical sleeve, encrypted/password-protected digital copies, and avoiding unencrypted plain USB drives left unsecured)."
+      ]
+    },
+    "3.0": {
+      "label": "Independent Mastery (Target)",
+      "criteria": [
+        "Assembles a FEMA EFFAK-aligned grab folder (waterproof zip sleeve or binder) and/or encrypted digital mirror containing copies or an exact location index of household IDs, insurance policies (homeowner or renter), medical cards, and key account contacts.",
+        "Captures a quick room-by-room smartphone photo or video walk-through of the home or apartment contents for insurance documentation and backs it up securely.",
+        "Writes a realistic household small-bill cash target tailored to their actual budget (zero requirement to hold large cash sums) with a discreet, dry storage plan."
+      ]
+    },
+    "4.0": {
+      "label": "Above & Beyond (Complete at least one)",
+      "criteria": [
+        "Reviews homeowner or renter insurance deductibles and coverage gaps (such as flood, earthquake, or utility-spoilage riders) and writes a 1-page claim-readiness summary for the household binder.",
+        "Supports an older family member or household peer in organizing their own EFFAK folder with clear privacy boundaries and zero pressure."
+      ]
+    }
+  },
+  "resources": [
+    {
+      "title": "Financial Preparedness & Emergency Financial First Aid Kit (EFFAK)",
+      "type": "guide",
+      "author_or_source": "Ready.gov (FEMA)",
+      "url": "https://www.ready.gov/financial-preparedness",
+      "age_band": "all-ages",
+      "covers_levels": [
+        "2.0",
+        "3.0",
+        "4.0"
+      ],
+      "duration_or_scope": "15 min guide & EFFAK checklist",
+      "co_review_recommended": false,
+      "notes": "Official federal EFFAK checklist for vital documents, small-bill cash readiness, and insurance photo inventories."
+    },
+    {
+      "title": "Just in Case: How to Be Self-Sufficient When the Unexpected Happens",
+      "type": "book",
+      "author_or_source": "Kathy Harrison",
+      "isbn": "978-1603420358",
+      "age_band": "12-18",
+      "covers_levels": [
+        "2.0",
+        "3.0"
+      ],
+      "duration_or_scope": "Ch. 1–2: Household Planning & Vital Records (~25 pages)",
+      "co_review_recommended": false,
+      "notes": "Calm, practical family guide to organizing household records, contacts, and incremental readiness without overwhelm."
+    }
+  ]
+}

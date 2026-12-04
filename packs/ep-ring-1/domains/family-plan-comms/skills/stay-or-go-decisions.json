@@ -1,0 +1,64 @@
+{
+  "id": "family-plan-comms.stay-or-go-decisions",
+  "domain_id": "family-plan-comms",
+  "name": "Stay-or-Go Triggers & 72-Hr Grab Check",
+  "summary": "Know exactly when sheltering at home is safer versus when to evacuate, and stage a practical 72-hour grab bag from items you already own.",
+  "order": 3,
+  "skill_type": "capability",
+  "unlock_rules": null,
+  "scale": {
+    "2.0": {
+      "label": "Foundational Knowledge",
+      "criteria": [
+        "Contrasts conditions where sheltering in place is safer (grid blackout, winter storm, brief boil-water outage) with clear triggers to evacuate (structural fire, advancing wildfire/flood, chemical release, or indoor temperatures becoming medically unsafe).",
+        "Lists the core essentials of a lightweight 72-hour grab bag: drinking water, ready-to-eat food, seasonal layers, flashlight, phone cable/power bank, essential medications, copies of IDs, and kid or pet comfort essentials.",
+        "Explains why evacuation planning requires at least two exit routes out of both the home/apartment building and the surrounding neighborhood."
+      ]
+    },
+    "3.0": {
+      "label": "Independent Mastery (Target — Zero-Purchase Launchpad)",
+      "criteria": [
+        "Writes a clear 1-page household Stay-or-Go Trigger sheet listing objective conditions for leaving, two primary driving or transit/walking routes out of the neighborhood, and a destination plan (friend, relative, or shelter).",
+        "Completes a calm 10-minute dry run assembling a 72-hour grab bag strictly from items already in the home (using an existing backpack or duffel—zero new purchases required) and checks that it can be carried comfortably.",
+        "Logs any missing high-priority items (such as spare medications, extra glasses, or infant supplies) onto a prioritized, low-cost checklist kept with the bag."
+      ]
+    },
+    "4.0": {
+      "label": "Above & Beyond (Complete at least one)",
+      "criteria": [
+        "Maps a secondary evacuation plan for a constrained scenario—such as leaving on foot or via public transit with a child, stroller, or pet if primary roads are gridlocked.",
+        "Coaches another household member or peer through building their own zero-purchase 72-hour grab bag using collaborative feedback and zero gear-shaming."
+      ]
+    }
+  },
+  "resources": [
+    {
+      "title": "Evacuation & Shelter-in-Place Guidance",
+      "type": "guide",
+      "author_or_source": "Ready.gov (FEMA)",
+      "url": "https://www.ready.gov/evacuation",
+      "age_band": "all-ages",
+      "covers_levels": [
+        "2.0",
+        "3.0"
+      ],
+      "duration_or_scope": "10 min action guide",
+      "co_review_recommended": false,
+      "notes": "Clear before, during, and after guidance for deciding when to evacuate and planning multiple exit routes."
+    },
+    {
+      "title": "Low and No-Cost Preparedness",
+      "type": "guide",
+      "author_or_source": "Ready.gov (FEMA)",
+      "url": "https://www.ready.gov/low-and-no-cost",
+      "age_band": "all-ages",
+      "covers_levels": [
+        "2.0",
+        "3.0"
+      ],
+      "duration_or_scope": "8 min budget-friendly guide",
+      "co_review_recommended": false,
+      "notes": "Practical federal checklist for building real household readiness immediately without spending money on specialty gear."
+    }
+  ]
+}

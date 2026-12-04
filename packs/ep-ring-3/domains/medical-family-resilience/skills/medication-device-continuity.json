@@ -1,0 +1,65 @@
+{
+  "id": "medical-family-resilience.medication-device-continuity",
+  "domain_id": "medical-family-resilience",
+  "name": "14-Day Medications, Cold-Chain & Powered Devices",
+  "summary": "Protect essential prescriptions, temperature-sensitive medicines, and home medical devices through a 2-week power or supply-chain disruption.",
+  "order": 1,
+  "skill_type": "capability",
+  "unlock_rules": null,
+  "scale": {
+    "2.0": {
+      "label": "Foundational Knowledge",
+      "criteria": [
+        "Explains practical ways to maintain a 14-day medication buffer legally (requesting 90-day refills where covered, refilling a few days early on the normal cycle, asking insurers about emergency/vacation overrides, and keeping prescriptions in original labeled bottles).",
+        "Explains cold-chain storage principles for refrigerated medications such as insulin (keeping unopened vials cool without freezing them directly against ice packs, checking FDA/manufacturer room-temperature windows, and inspecting for cloudiness/clumping).",
+        "Explains continuity planning for electricity-dependent medical devices (CPAP, nebulizers, home oxygen, powered wheelchairs): enrolling in the electric utility's Medical Baseline / Priority Restoration program AND keeping an independent battery backup or hospital/shelter transfer plan because utility registries do not guarantee uninterrupted power."
+      ]
+    },
+    "3.0": {
+      "label": "Independent Mastery (Target — Offline Card & Continuity Plan)",
+      "criteria": [
+        "Creates and prints a concise 1-page Household Medical & Allergy Card kept in the emergency binder (current prescriptions with exact dosages, prescriber and pharmacy phone numbers, allergies, insurance ID, and a pediatric weight-based OTC dosing reference if children are in the household).",
+        "Audits the household's OTC and chronic-care supply (fever reducers, antihistamines, electrolyte packets, thermometer, spare eyeglasses/contacts) and outlines a realistic 14-day prescription refill/buffer strategy.",
+        "Documents a cold-chain cooler/evaporative pouch plan AND a powered-device backup + utility Medical Baseline plan (for real household needs, or using a realistic insulin/CPAP scenario if no household member currently relies on them)."
+      ]
+    },
+    "4.0": {
+      "label": "Above & Beyond (Complete at least one)",
+      "criteria": [
+        "Tests an insulated lunch cooler or evaporative cooling wallet with a thermometer over 12–24 hours to verify safe cool-range holding without freezing (36°F–46°F) and checks local state emergency-refill pharmacy rules.",
+        "Helps an older relative or household peer assemble their own printed medication card and utility Medical Baseline inquiry using respectful, privacy-preserving coaching."
+      ]
+    }
+  },
+  "resources": [
+    {
+      "title": "Safe Drug Use After a Natural Disaster",
+      "type": "guide",
+      "author_or_source": "U.S. Food and Drug Administration (FDA)",
+      "url": "https://www.fda.gov/drugs/emergency-preparedness-drugs/safe-drug-use-after-natural-disaster",
+      "age_band": "all-ages",
+      "covers_levels": [
+        "2.0",
+        "3.0"
+      ],
+      "duration_or_scope": "10 min authoritative FDA guide",
+      "co_review_recommended": false,
+      "notes": "Official guidance on refrigerated medications like insulin during blackouts, heat exposure, and checking drug safety."
+    },
+    {
+      "title": "Preparing People With Disabilities & Medical Needs",
+      "type": "guide",
+      "author_or_source": "Ready.gov (FEMA)",
+      "url": "https://www.ready.gov/people-disabilities",
+      "age_band": "all-ages",
+      "covers_levels": [
+        "2.0",
+        "3.0",
+        "4.0"
+      ],
+      "duration_or_scope": "10 min continuity guide",
+      "co_review_recommended": false,
+      "notes": "Covers powered medical device backups, utility medical registries, and printed medication/care documentation."
+    }
+  ]
+}

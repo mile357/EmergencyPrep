@@ -1,0 +1,65 @@
+{
+  "id": "water-sanitation.minimal-water-hygiene",
+  "domain_id": "water-sanitation",
+  "name": "Water-Conserving Hygiene & Infection Control",
+  "summary": "Prevent stomach illness and skin infections during a water outage using a minimal-water handwashing station and smart family hygiene routines.",
+  "order": 3,
+  "skill_type": "capability",
+  "unlock_rules": null,
+  "scale": {
+    "2.0": {
+      "label": "Foundational Knowledge",
+      "criteria": [
+        "Explains why hand hygiene and clean food-prep surfaces are the primary defense against diarrheal outbreaks during water and sewer disruptions.",
+        "Distinguishes when alcohol-based hand sanitizer (>=60% alcohol) works well (routine quick cleanups on clean-looking hands) versus when soap and clean water are mandatory (visibly dirty/greasy hands, after toilet/diaper care, and before preparing food).",
+        "Identifies household-specific hygiene continuity needs across 14 days (menstrual supplies, infant diapers/wipes, elder skin care, oral hygiene with safe water, and no-rinse body wipes)."
+      ]
+    },
+    "3.0": {
+      "label": "Independent Mastery (Target — Measurable Dry Run & Checklist)",
+      "criteria": [
+        "Builds and tests a working minimal-water handwashing station from household or low-cost items (spigot jug, clean pump bottle, or tippy-tap + catch basin + bar/liquid soap + clean towel), measuring water used per 20-second handwash (targeting <=8–12 oz per wash).",
+        "Stages a dedicated hygiene pouch or bin checklist covering 14 days of soap, >=60% hand sanitizer, body wipes, dental care, and household-specific menstrual, infant, or elder hygiene supplies.",
+        "Demonstrates safe surface sanitizing etiquette (washing away grease/dirt first, then applying a properly diluted bleach or EPA-registered disinfectant with required wet dwell time—never mixing bleach with vinegar or ammonia)."
+      ]
+    },
+    "4.0": {
+      "label": "Above & Beyond (Complete at least one)",
+      "criteria": [
+        "Designs a compact 14-day family water-rationing hygiene schedule (allocating exact ounces per person per day for handwashing, brushing teeth, and sponge-bathing) and tests it across one full evening at home.",
+        "Walks a household member or teenager through using the minimal-water handwashing station cleanly without contaminating the clean spigot or soap."
+      ]
+    }
+  },
+  "resources": [
+    {
+      "title": "Survival Kit Supplies — Sanitation & Personal Hygiene",
+      "type": "guide",
+      "author_or_source": "American Red Cross",
+      "url": "https://www.redcross.org/get-help/how-to-prepare-for-emergencies/survival-kit-supplies.html",
+      "age_band": "all-ages",
+      "covers_levels": [
+        "2.0",
+        "3.0"
+      ],
+      "duration_or_scope": "10 min checklist",
+      "co_review_recommended": false,
+      "notes": "Lists essential household sanitation, moist towelette, soap, and personal hygiene supplies for extended outages."
+    },
+    {
+      "title": "Just in Case: How to Be Self-Sufficient When the Unexpected Happens",
+      "type": "book",
+      "author_or_source": "Kathy Harrison",
+      "isbn": "978-1603420358",
+      "age_band": "12-18",
+      "covers_levels": [
+        "2.0",
+        "3.0",
+        "4.0"
+      ],
+      "duration_or_scope": "Sanitation & Hygiene chapter (~20 pages)",
+      "co_review_recommended": false,
+      "notes": "Practical family strategies for minimal-water handwashing, sponge baths, and infant/elder hygiene when taps are dry."
+    }
+  ]
+}

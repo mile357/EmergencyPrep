@@ -1,0 +1,64 @@
+{
+  "id": "food-offgrid-cooking.off-grid-cooking-safety",
+  "domain_id": "food-offgrid-cooking",
+  "name": "Safe Off-Grid Cooking & Fuel Budgeting",
+  "summary": "Prepare warm meals safely without grid power—with strict outdoor-only combustion rules for yards and safe electric-free alternatives for apartment renters.",
+  "order": 3,
+  "skill_type": "capability",
+  "unlock_rules": null,
+  "scale": {
+    "2.0": {
+      "label": "Foundational Knowledge",
+      "criteria": [
+        "States the strict indoor carbon-monoxide cooking ban: NEVER operate charcoal grills, propane camp stoves, or camping gas burners indoors, inside garages, or on enclosed balconies—even with windows cracked.",
+        "Matches off-grid heating options safely to housing type (outdoor yard/patio: propane/butane camp stove or grill >=20 ft from openings; apartment/no-yard: no-cook meals, portable battery power station with low-watt kettle/induction burner, or strictly indoor-rated chafing/gel fuel with dedicated ventilation and working CO alarm).",
+        "Explains safe fuel storage and budgeting (keeping propane cylinders strictly outdoors/ventilated, knowing roughly how many boils/meals a 1-lb canister or fuel cell delivers, and staging a fire extinguisher or water/baking soda nearby)."
+      ]
+    },
+    "3.0": {
+      "label": "Independent Mastery (Target — Yard or Apartment Track, Zero Safety Violations)",
+      "criteria": [
+        "Yard / Outdoor Track: Sets up an outdoor camp stove or grill on a stable, non-flammable surface well away from overhangs/openings with a fire extinguisher or water bucket staged, boils water and cooks one hot meal cleanly, and estimates fuel needed for 14 days of hot meals.",
+        "OR Apartment / No-Flame Track: Completes one safe indoor-approved hot meal or hot-drink dry run (such as heating water via a portable battery power station + low-watt kettle and finishing food in an insulated thermos/pouch, OR strictly indoor-rated chafing gel with active window ventilation + battery CO alarm verified) with zero combustion-safety violations.",
+        "Documents the household's safe cooking setup, fuel/battery budget, and fire-safety checklist on a 1-page card stored with the cooking kit."
+      ]
+    },
+    "4.0": {
+      "label": "Above & Beyond (Complete at least one)",
+      "criteria": [
+        "Compares fuel/energy efficiency across two off-grid methods (for example, wind-shielded camp stove vs. retained-heat thermos cooking, or battery-station induction vs. no-cook + hot beverage) measuring exact fuel grams or Watt-hours per meal.",
+        "Coaches another adult or late teen through safe off-grid stove setup, leak/stability checks, and strict CO boundaries with zero safety shortcuts."
+      ]
+    }
+  },
+  "resources": [
+    {
+      "title": "Power Outages — Safe Cooking & Carbon Monoxide Rules",
+      "type": "guide",
+      "author_or_source": "Ready.gov (FEMA)",
+      "url": "https://www.ready.gov/power-outages",
+      "age_band": "all-ages",
+      "covers_levels": [
+        "2.0",
+        "3.0"
+      ],
+      "duration_or_scope": "10 min action guide",
+      "co_review_recommended": false,
+      "notes": "Explicitly details why camp stoves and grills must stay outdoors and safe power-outage cooking rules."
+    },
+    {
+      "title": "Power Outage Safety — Cooking & Appliances",
+      "type": "guide",
+      "author_or_source": "American Red Cross",
+      "url": "https://www.redcross.org/get-help/how-to-prepare-for-emergencies/types-of-emergencies/power-outage.html",
+      "age_band": "all-ages",
+      "covers_levels": [
+        "2.0",
+        "3.0"
+      ],
+      "duration_or_scope": "10 min guide",
+      "co_review_recommended": false,
+      "notes": "Clear household guidance on avoiding indoor combustion hazards and keeping backup cooking safe."
+    }
+  ]
+}

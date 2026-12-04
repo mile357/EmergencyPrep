@@ -1,0 +1,65 @@
+{
+  "id": "family-plan-comms.family-comms-reunification",
+  "domain_id": "family-plan-comms",
+  "name": "Family Comms & Reunification Plan",
+  "summary": "Build a printed family communication and meeting-point plan so everyone knows how to reconnect if phones are congested or household members are apart.",
+  "order": 2,
+  "skill_type": "capability",
+  "unlock_rules": null,
+  "scale": {
+    "2.0": {
+      "label": "Foundational Knowledge",
+      "criteria": [
+        "Explains why an out-of-area relay contact works better than calling locally when regional cellular switches are overloaded.",
+        "Explains why short SMS text messages often go through when voice calls fail during network congestion.",
+        "Identifies the three required layers of a household reunification plan: an immediate outside-the-home spot, a neighborhood spot, and an out-of-neighborhood/regional fallback (plus school or childcare pickup authorizations)."
+      ]
+    },
+    "3.0": {
+      "label": "Independent Mastery (Target — Zero-Purchase Launchpad)",
+      "criteria": [
+        "Completes and prints wallet-sized and fridge/kit copies of a Family Emergency Communication Card listing household numbers, an agreed out-of-area relay contact, two meeting spots, and backup school/childcare or work contacts.",
+        "Sends a brief, calm check-in text to confirm the out-of-area relay contact understands their role and has the household's details saved.",
+        "Reviews the printed card with household members (or a local buddy for solo households) so everyone knows where their copy is kept without relying on an unlocked smartphone."
+      ]
+    },
+    "4.0": {
+      "label": "Above & Beyond (Complete at least one)",
+      "criteria": [
+        "Expands the plan with a PACE communication ladder (Primary, Alternate, Contingency, Emergency) covering both daytime work/school separation and nighttime home disruptions.",
+        "Helps a relative, friend, or older adult set up their own printed pocket communication card using Active Listening and zero urgency or fear-based language."
+      ]
+    }
+  },
+  "resources": [
+    {
+      "title": "Make a Plan — Family Communication & Reunification",
+      "type": "guide",
+      "author_or_source": "Ready.gov (FEMA)",
+      "url": "https://www.ready.gov/plan",
+      "age_band": "all-ages",
+      "covers_levels": [
+        "2.0",
+        "3.0"
+      ],
+      "duration_or_scope": "10 min guide & printable templates",
+      "co_review_recommended": false,
+      "notes": "Includes printable pocket communication cards and clear checklists for meeting points and out-of-area contacts."
+    },
+    {
+      "title": "Make a Disaster Plan",
+      "type": "guide",
+      "author_or_source": "American Red Cross",
+      "url": "https://www.redcross.org/get-help/how-to-prepare-for-emergencies/make-a-plan.html",
+      "age_band": "all-ages",
+      "covers_levels": [
+        "2.0",
+        "3.0",
+        "4.0"
+      ],
+      "duration_or_scope": "10 min household planning guide",
+      "co_review_recommended": false,
+      "notes": "Step-by-step guidance for coordinating household contacts, meeting spots, and childcare/elder backup plans."
+    }
+  ]
+}

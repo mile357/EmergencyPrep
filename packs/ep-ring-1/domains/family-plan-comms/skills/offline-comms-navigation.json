@@ -1,0 +1,72 @@
+{
+  "id": "family-plan-comms.offline-comms-navigation",
+  "domain_id": "family-plan-comms",
+  "name": "Offline Info, Maps & Short-Range Comms",
+  "summary": "Navigate and receive reliable information when cellular data and home internet are down for days using offline maps, broadcast radio, and battery discipline.",
+  "order": 4,
+  "skill_type": "capability",
+  "unlock_rules": {
+    "all_of": [
+      {
+        "type": "skill_min",
+        "skill_id": "family-plan-comms.local-hazards-alerts",
+        "min_level": 2.0
+      }
+    ]
+  },
+  "scale": {
+    "2.0": {
+      "label": "Foundational Knowledge",
+      "criteria": [
+        "Explains why GPS location still works in airplane mode when regional map tiles are pre-downloaded, while live traffic and web search fail without data.",
+        "Identifies key smartphone battery-extension practices during a multi-day outage (low-power mode, airplane mode during signal dead zones, dimmed screen, disabling background sync).",
+        "Distinguishes receive-only broadcast tools (NOAA Weather Radio, AM/FM car or portable radio) from two-way short-range household radios (license-free FRS channels vs. licensed GMRS)."
+      ]
+    },
+    "3.0": {
+      "label": "Independent Mastery (Target)",
+      "criteria": [
+        "Downloads offline regional map tiles covering home, work, school, hospitals, and evacuation corridors onto a phone AND stages a marked paper road/transit map in the household kit.",
+        "Runs a 10-minute airplane-mode dry run verifying offline map routing and smartphone ultra-low-power settings.",
+        "Demonstrates reception on at least one non-internet broadcast receiver (portable/crank NOAA or AM/FM radio, OR vehicle AM/FM radio for households without a portable unit; optional FRS/GMRS short-range channel check if radios are owned)."
+      ]
+    },
+    "4.0": {
+      "label": "Above & Beyond (Complete at least one)",
+      "criteria": [
+        "Runs a short-range neighborhood check-in test using two FRS/GMRS radios (or maps dead zones and broadcast reception across rooms in an apartment/house) and documents a clear check-in schedule (e.g., top of the hour for 5 minutes to save battery).",
+        "Walks a household member or neighbor through downloading offline maps and configuring low-power mode cleanly on their own device."
+      ]
+    }
+  },
+  "resources": [
+    {
+      "title": "NOAA Weather Radio All Hazards (NWR)",
+      "type": "guide",
+      "author_or_source": "National Weather Service (NOAA)",
+      "url": "https://www.weather.gov/nwr/",
+      "age_band": "all-ages",
+      "covers_levels": [
+        "2.0",
+        "3.0"
+      ],
+      "duration_or_scope": "10 min reference & station lookup",
+      "co_review_recommended": false,
+      "notes": "Official guide to NOAA Weather Radio frequencies, SAME county alerting, and 24/7 off-grid weather/hazard broadcasts."
+    },
+    {
+      "title": "Be Informed — Staying Connected During Outages",
+      "type": "guide",
+      "author_or_source": "Ready.gov (FEMA)",
+      "url": "https://www.ready.gov/be-informed",
+      "age_band": "all-ages",
+      "covers_levels": [
+        "2.0",
+        "3.0"
+      ],
+      "duration_or_scope": "8 min overview",
+      "co_review_recommended": false,
+      "notes": "Summarizes redundant official information channels when internet and cell networks are disrupted."
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "id": "food-offgrid-cooking.off-grid-dishwashing-pests",
+  "domain_id": "food-offgrid-cooking",
+  "name": "Minimal-Water Dishwashing & Pest Control",
+  "summary": "Keep cooking gear sanitized on cups of water instead of gallons and protect stored food from rodents and pantry pests during a 2-week outage.",
+  "order": 6,
+  "skill_type": "capability",
+  "unlock_rules": {
+    "all_of": [
+      {
+        "type": "skill_min",
+        "skill_id": "food-offgrid-cooking.no-cook-emergency-meals",
+        "min_level": 2.0
+      }
+    ]
+  },
+  "scale": {
+    "2.0": {
+      "label": "Foundational Knowledge",
+      "criteria": [
+        "Explains the 3-basin minimal-water dishwashing sequence (scrape/wipe dry first -> hot soapy wash -> clean rinse -> cold sanitizing dip with ~1 tablespoon unscented bleach per gallon -> air-dry cleanly).",
+        "Explains when using paper plates, foil pot liners, or parchment saves critical drinking water vs. when reusable cookware makes more sense.",
+        "Identifies how rodents, ants, and pantry moths breach cardboard boxes and thin plastic bags during outages—and why sealed glass, metal, or thick food-grade HDPE containers keep staples safe."
+      ]
+    },
+    "3.0": {
+      "label": "Independent Mastery (Target — Measurable Dry Run & Audit)",
+      "criteria": [
+        "Runs a complete post-meal cleanup using either a 3-basin minimal-water wash/rinse/sanitize setup (pre-wiping plates thoroughly with a scraper/paper towel) OR a lined-pot/minimal-dish method, measuring total water consumed.",
+        "Audits the household's emergency food shelves for pest vulnerability (cardboard grain boxes, open sugar/flour bags, floor-level storage) and moves at least three vulnerable staples into airtight rigid containers or lidded tubs.",
+        "Adds a compact 'Clean Kitchen Off-Grid' note (scraper, spray soap bottle, unscented bleach sanitizing ratio, trash liners) to the household kitchen kit."
+      ]
+    },
+    "4.0": {
+      "label": "Above & Beyond (Complete at least one)",
+      "criteria": [
+        "Tests a two-spray-bottle dishwashing method (1 bottle soapy water + 1 bottle clean rinse + wipe-dry + sanitizing spray) on a full family dinner and records total ounces of water used.",
+        "Walks a household member through pre-scraping, safe sanitizing-solution mixing, and airtight pantry repackaging without nagging."
+      ]
+    }
+  },
+  "resources": [
+    {
+      "title": "Emergency Disinfection of Drinking Water & Sanitizing Ratios",
+      "type": "guide",
+      "author_or_source": "U.S. Environmental Protection Agency (EPA)",
+      "url": "https://www.epa.gov/ground-water-and-drinking-water/emergency-disinfection-drinking-water",
+      "age_band": "all-ages",
+      "covers_levels": [
+        "2.0",
+        "3.0"
+      ],
+      "duration_or_scope": "10 min reference",
+      "co_review_recommended": false,
+      "notes": "Clarifies safe unscented bleach handling and keeping clean water separate from wash water."
+    },
+    {
+      "title": "Emergency Food Storage & Survival Handbook",
+      "type": "book",
+      "author_or_source": "Peggy Layton",
+      "isbn": "978-0761563679",
+      "age_band": "12-18",
+      "covers_levels": [
+        "2.0",
+        "3.0"
+      ],
+      "duration_or_scope": "Pest-Proof Storage & Off-Grid Kitchen section (~20 pages)",
+      "co_review_recommended": false,
+      "notes": "Practical strategies for protecting dry staples from rodents/insects and keeping cookware sanitary on limited water."
+    }
+  ]
+}

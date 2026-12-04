@@ -1,0 +1,82 @@
+{
+  "id": "community-mutual-aid.two-week-simulation-capstone",
+  "domain_id": "community-mutual-aid",
+  "name": "Household Resilience Dry-Run (Capstone)",
+  "summary": "Put all three rings together in a calm, opt-in 12–24 hour household mini-outage dry run—or a dual-climate heat-and-cold tabletop—to find real gaps while the lights still work.",
+  "order": 5,
+  "skill_type": "capability",
+  "unlock_rules": {
+    "all_of": [
+      {
+        "type": "ring_breadth",
+        "ring": 1,
+        "min_level": 3.0,
+        "count_per_domain": 1,
+        "pack_id": "ep-ring-1",
+        "soft": true
+      },
+      {
+        "type": "domain_count",
+        "domain_id": "community-mutual-aid",
+        "min_level": 2.0,
+        "count": 3
+      }
+    ]
+  },
+  "scale": {
+    "2.0": {
+      "label": "Foundational Knowledge",
+      "criteria": [
+        "Explains why low-stakes peacetime simulations uncover hidden friction (missing can openers, wrong battery sizes, awkward water pouring, unclear kid bedtime transitions) far better than paper checklists alone.",
+        "Explains safe simulation guardrails: keep live refrigerators/freezers and medical devices powered normally (simulate rules by keeping doors shut/logged rather than spoiling real food or risking health), make participation opt-in and calm, and call an immediate pause if stress spikes.",
+        "Explains the 3-question After-Action Debrief (What worked smoothly? What felt clunky or missing? What 1–2 small fixes will we make this month?)."
+      ]
+    },
+    "3.0": {
+      "label": "Independent Mastery (Target — Live Mini-Outage OR Dual-Climate Tabletop Capstone)",
+      "criteria": [
+        "Live Mini-Outage Track: Plans and completes a calm, opt-in 12–24 hour household simulation (keeping real fridge/medical power safely on while leaving room lights, Wi-Fi, and normal cooking off) practicing staged LED lighting, offline info/radio check, one zero-grid meal, minimal-water handwashing, and family morale/kid rhythm anchors.",
+        "OR Dual-Climate Tabletop Track: Runs a structured 90-minute household tabletop walking calmly from Day 1 through Day 14 across BOTH an extreme-heat blackout scenario AND an extreme-cold water/power outage scenario, physically pulling out every printed offline card and staged kit referenced.",
+        "Completes a constructive 1-page After-Action Debrief answering what worked smoothly, what friction surfaced, and the top three concrete upgrades added to the household readiness binder."
+      ]
+    },
+    "4.0": {
+      "label": "Above & Beyond (Complete at least one)",
+      "criteria": [
+        "Runs a second, opposite-season mini-simulation (e.g., testing winter cold-zone bedtime if the first run was summer cooling) and verifies that all three fixes from the first debrief resolved the original friction.",
+        "Mentors another household or extended-family unit in planning their own calm, opt-in 12-hour resilience dry run and non-blaming after-action review."
+      ]
+    }
+  },
+  "resources": [
+    {
+      "title": "Be 2 Weeks Ready — Household Practice & Toolkit",
+      "type": "guide",
+      "author_or_source": "Oregon Department of Emergency Management (ODEM)",
+      "url": "https://www.oregon.gov/oem/hazardsprep/pages/2-weeks-ready.aspx",
+      "age_band": "all-ages",
+      "covers_levels": [
+        "2.0",
+        "3.0",
+        "4.0"
+      ],
+      "duration_or_scope": "15 min capstone review guide",
+      "co_review_recommended": false,
+      "notes": "Pulls all 8 units of 14-day household readiness together for practical review and incremental gap-closing."
+    },
+    {
+      "title": "The Unthinkable: Who Survives When Disaster Strikes—and Why",
+      "type": "book",
+      "author_or_source": "Amanda Ripley",
+      "isbn": "978-0307352903",
+      "age_band": "12-18",
+      "covers_levels": [
+        "2.0",
+        "4.0"
+      ],
+      "duration_or_scope": "Part 3: The Decisive Moment & Practice (~40 pages)",
+      "co_review_recommended": false,
+      "notes": "Explains why calm, low-stakes rehearsal builds effortless real-world competence when unexpected disruptions hit."
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "id": "thermal-shelter-power.extreme-cold-microclimate",
+  "domain_id": "thermal-shelter-power",
+  "name": "Extreme Cold Indoor Warm-Zone Sheltering",
+  "summary": "Keep your household warm and safe without grid heat by building an insulated single-room thermal microclimate and verifying heat retention with a thermometer.",
+  "order": 1,
+  "skill_type": "capability",
+  "unlock_rules": null,
+  "scale": {
+    "2.0": {
+      "label": "Foundational Knowledge",
+      "criteria": [
+        "Explains the four mechanisms of body heat loss indoors (conduction into cold floors, convection through drafts, radiation toward uninsulated glass, and evaporation from damp cotton sweat) and how a single-room warm zone counters all four.",
+        "Explains how a small indoor tent (or blanket fort over a sturdy table) plus insulated pads off the floor traps body warmth safely—while preserving a small upper vent gap to prevent condensation and stale air.",
+        "Identifies safe cold-weather layering (moisture-wicking base, insulating wool/fleece mid-layer, dry hat, loose warm socks, and safe wearable sleep layers instead of loose blankets for infants under 12 months) AND acute hypothermia red flags (slurred speech, confusion, drowsiness, or stopped shivering—requiring immediate 911 and gentle core rewarming)."
+      ]
+    },
+    "3.0": {
+      "label": "Independent Mastery (Target — Measurable Peacetime Dry Run)",
+      "criteria": [
+        "Selects the optimal interior 'warm room' in their house or apartment (smallest room with fewest exterior walls/windows and safe egress) and builds a peacetime dry-run thermal setup: blocks door/window drafts with rolled towels/blankets and stages an indoor tent or insulated floor sleeping zone.",
+        "Stages dry layering kits (base layer, fleece/wool, hat, dry socks, sleeping bag or layered blankets) for household members—including safe sleep layers for infants/kids if applicable (avoiding loose suffocation blankets for infants under 12 months).",
+        "Uses a household thermometer to record baseline room temperature vs. inside-microclimate temperature retention over a 30–60 minute test (verifying measurable warmth gain or reduced draft loss even outside winter weather) and notes clear triggers for relocating to a municipal warming center."
+      ]
+    },
+    "4.0": {
+      "label": "Above & Beyond (Complete at least one)",
+      "criteria": [
+        "Audits window-insulation and draft-blocking materials for their home or apartment (bubble wrap/clear film, heavy curtains, door snakes) and runs a before/after thermometer comparison on the coldest window or doorway.",
+        "Coaches a household member or teenager through setting up the indoor tent/warm zone safely, emphasizing ventilation, dry layers, and zero open-flame heat inside."
+      ]
+    }
+  },
+  "resources": [
+    {
+      "title": "Winter Weather & Extreme Cold Preparedness",
+      "type": "guide",
+      "author_or_source": "Ready.gov (FEMA)",
+      "url": "https://www.ready.gov/winter-weather",
+      "age_band": "all-ages",
+      "covers_levels": [
+        "2.0",
+        "3.0"
+      ],
+      "duration_or_scope": "10 min federal guide",
+      "co_review_recommended": false,
+      "notes": "Covers single-room cold sheltering, layering, hypothermia awareness, and staying safe when home heat fails."
+    },
+    {
+      "title": "Cold Weather Safety — Wind Chill & Indoor Warmth",
+      "type": "guide",
+      "author_or_source": "National Weather Service (NOAA)",
+      "url": "https://www.weather.gov/safety/cold",
+      "age_band": "all-ages",
+      "covers_levels": [
+        "2.0",
+        "3.0"
+      ],
+      "duration_or_scope": "10 min weather safety reference",
+      "co_review_recommended": false,
+      "notes": "Explains cold-weather dressing layers, hypothermia warning signs, and protecting vulnerable household members."
+    }
+  ]
+}

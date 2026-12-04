@@ -1,0 +1,11 @@
+{
+  "id": "family-plan-comms",
+  "name": "Family Plan & Offline Comms",
+  "short_name": "Plan & Comms",
+  "ring": 1,
+  "order": 1,
+  "icon": "family-plan-comms",
+  "accent_hint": "#2B6CB0",
+  "description": "Build a calm, clear household plan for alerts, reunification, vital documents, and offline navigation before cell or internet service drops.",
+  "unlock_rules": null
+}

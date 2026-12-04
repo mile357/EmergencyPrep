@@ -1,0 +1,579 @@
+{
+  "schema_version": 2,
+  "domain_id": "family-plan-comms",
+  "title": "Family Plan & Offline Comms — Fast-Forward Check",
+  "description": "See which Level 2.0 planning and offline-communications foundations you already know so you can jump straight into hands-on 3.0 walkthroughs.",
+  "max_level": 2.0,
+  "skill_checks": [
+    {
+      "skill_id": "family-plan-comms.local-hazards-alerts",
+      "questions": [
+        {
+          "id": "fpc-lha-q1",
+          "criterion_index": 0,
+          "critical_safety": false,
+          "prompt": "In the 2x4 household preparedness method, what are the four planning time horizons?",
+          "options": [
+            {
+              "id": "a",
+              "label": "2 minutes, 2 hours, 2 days, and 2 weeks",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "label": "2 hours, 2 days, 2 months, and 2 years",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "label": "2 seconds, 2 minutes, 2 hours, and 2 days",
+              "correct": false
+            },
+            {
+              "id": "u",
+              "label": "I'm not sure yet",
+              "correct": false,
+              "is_unsure": true
+            }
+          ],
+          "explanation": "The 2x4 method steps calmly from immediate protection (2 min) through stabilization (2 hrs, 2 days) to 2-week household self-sufficiency."
+        },
+        {
+          "id": "fpc-lha-q2",
+          "criterion_index": 1,
+          "critical_safety": false,
+          "prompt": "The National Weather Service issues a Severe Thunderstorm Warning for your county. How does a Warning differ from a Watch?",
+          "options": [
+            {
+              "id": "a",
+              "label": "A Warning means weather may develop sometime next week",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "label": "A Warning means the hazard is imminent or occurring—take action now",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "label": "A Warning only applies to commercial buildings and highways",
+              "correct": false
+            },
+            {
+              "id": "u",
+              "label": "I'm not sure yet",
+              "correct": false,
+              "is_unsure": true
+            }
+          ],
+          "explanation": "A Watch means conditions are favorable so you should prepare; a Warning means the hazard is imminent or happening right now."
+        },
+        {
+          "id": "fpc-lha-q3",
+          "criterion_index": 2,
+          "critical_safety": false,
+          "prompt": "Home Wi-Fi and fiber internet go down during a windstorm. Which alert channel still works without home broadband?",
+          "options": [
+            {
+              "id": "a",
+              "label": "Smart speakers that require home Wi-Fi cloud connections",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "label": "Email newsletters sent from your local utility provider",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "label": "Battery-powered NOAA Weather Radio and local AM/FM stations",
+              "correct": true
+            },
+            {
+              "id": "u",
+              "label": "I'm not sure yet",
+              "correct": false,
+              "is_unsure": true
+            }
+          ],
+          "explanation": "NOAA Weather Radio, local AM/FM broadcasts, and cellular WEA alerts operate independently of home broadband."
+        }
+      ]
+    },
+    {
+      "skill_id": "family-plan-comms.family-comms-reunification",
+      "questions": [
+        {
+          "id": "fpc-fcr-q1",
+          "criterion_index": 0,
+          "critical_safety": false,
+          "prompt": "Why does an emergency communication plan designate an out-of-area relay contact?",
+          "options": [
+            {
+              "id": "a",
+              "label": "Out-of-area relays bypass overloaded local circuits so separated family can check in",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "label": "Long-distance calls are always free during declared weather events",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "label": "Emergency services require a relative in another state before responding",
+              "correct": false
+            },
+            {
+              "id": "u",
+              "label": "I'm not sure yet",
+              "correct": false,
+              "is_unsure": true
+            }
+          ],
+          "explanation": "Local cell towers and exchanges jam quickly during regional disruptions, while a single contact outside the zone can relay updates between family members."
+        },
+        {
+          "id": "fpc-fcr-q2",
+          "criterion_index": 1,
+          "critical_safety": false,
+          "prompt": "Cellular circuits are heavily congested after a major outage. Which phone method has the best chance of getting through?",
+          "options": [
+            {
+              "id": "a",
+              "label": "High-definition video calls so everyone can see the situation",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "label": "Short SMS text messages rather than repeated voice calls",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "label": "Calling every 30 seconds until a voice channel opens up",
+              "correct": false
+            },
+            {
+              "id": "u",
+              "label": "I'm not sure yet",
+              "correct": false,
+              "is_unsure": true
+            }
+          ],
+          "explanation": "Short SMS texts use tiny bursts of bandwidth and queue automatically, whereas repeated voice calls worsen local congestion."
+        },
+        {
+          "id": "fpc-fcr-q3",
+          "criterion_index": 2,
+          "critical_safety": false,
+          "prompt": "Which three meeting-point layers belong in a complete household reunification plan?",
+          "options": [
+            {
+              "id": "a",
+              "label": "Kitchen table, backyard patio, and nearest grocery store",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "label": "City hall steps, county airport, and state highway rest stop",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "label": "Immediate home-exterior spot, neighborhood spot, and out-of-neighborhood fallback",
+              "correct": true
+            },
+            {
+              "id": "u",
+              "label": "I'm not sure yet",
+              "correct": false,
+              "is_unsure": true
+            }
+          ],
+          "explanation": "Having near-home, neighborhood, and out-of-neighborhood spots ensures your household can reunite whether an issue affects one building or a whole district."
+        }
+      ]
+    },
+    {
+      "skill_id": "family-plan-comms.stay-or-go-decisions",
+      "questions": [
+        {
+          "id": "fpc-sgd-q1",
+          "criterion_index": 0,
+          "critical_safety": true,
+          "prompt": "Which situation is a clear trigger to evacuate rather than shelter in place?",
+          "options": [
+            {
+              "id": "a",
+              "label": "Advancing floodwater, structural fire, or unsafe indoor temperatures",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "label": "A 36-hour winter power outage with safe blankets and working CO alarms",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "label": "A temporary municipal boil-water advisory with stored bottled water",
+              "correct": false
+            },
+            {
+              "id": "u",
+              "label": "I'm not sure yet",
+              "correct": false,
+              "is_unsure": true
+            }
+          ],
+          "explanation": "You shelter in place when the structure stays safe and habitable, and evacuate immediately when fire, flood, hazmat, or unsafe indoor temperatures threaten safety."
+        },
+        {
+          "id": "fpc-sgd-q2",
+          "criterion_index": 1,
+          "critical_safety": false,
+          "prompt": "Which set of items belongs in a practical, lightweight 72-hour grab bag?",
+          "options": [
+            {
+              "id": "a",
+              "label": "Heavy cast-iron cookware, 14 gallons of water, and glass food jars",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "label": "Water, ready-to-eat food, seasonal layers, meds, flashlight, and ID copies",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "label": "Raw frozen meats, scented candles, and paper books for two weeks",
+              "correct": false
+            },
+            {
+              "id": "u",
+              "label": "I'm not sure yet",
+              "correct": false,
+              "is_unsure": true
+            }
+          ],
+          "explanation": "A 72-hour grab bag prioritizes portable hydration, no-cook calories, essential medications, lighting, layers, and key documents."
+        },
+        {
+          "id": "fpc-sgd-q3",
+          "criterion_index": 2,
+          "critical_safety": false,
+          "prompt": "Why should an evacuation plan map at least two routes out of both your building and neighborhood?",
+          "options": [
+            {
+              "id": "a",
+              "label": "To save fuel by picking the shortest highway toll lane",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "label": "Because insurance policies require driving two separate roads",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "label": "Because fallen trees, flooding, or traffic can block your primary route",
+              "correct": true
+            },
+            {
+              "id": "u",
+              "label": "I'm not sure yet",
+              "correct": false,
+              "is_unsure": true
+            }
+          ],
+          "explanation": "Storm debris, downed power lines, or localized flooding can close a main exit road without warning, making a backup route essential."
+        }
+      ]
+    },
+    {
+      "skill_id": "family-plan-comms.offline-comms-navigation",
+      "questions": [
+        {
+          "id": "fpc-ocn-q1",
+          "criterion_index": 0,
+          "critical_safety": false,
+          "prompt": "Your phone is in airplane mode during a regional cell blackout, and you pre-downloaded local map tiles. What still works?",
+          "options": [
+            {
+              "id": "a",
+              "label": "Passive GPS positioning on your pre-downloaded offline maps",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "label": "Live road-closure traffic layers and restaurant open hours",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "label": "Cloud-only map search for unfamiliar businesses across town",
+              "correct": false
+            },
+            {
+              "id": "u",
+              "label": "I'm not sure yet",
+              "correct": false,
+              "is_unsure": true
+            }
+          ],
+          "explanation": "GPS receives one-way satellite signals even in airplane mode, so pre-downloaded offline maps continue showing your location."
+        },
+        {
+          "id": "fpc-ocn-q2",
+          "criterion_index": 1,
+          "critical_safety": false,
+          "prompt": "Cell towers are completely dark during Day 2 of an outage. What is the best way to preserve smartphone battery?",
+          "options": [
+            {
+              "id": "a",
+              "label": "Leave cellular roaming on full power so it reconnects immediately",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "label": "Keep airplane mode on between scheduled check-ins and dim screen brightness",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "label": "Run Bluetooth and GPS tracking apps continuously in the background",
+              "correct": false
+            },
+            {
+              "id": "u",
+              "label": "I'm not sure yet",
+              "correct": false,
+              "is_unsure": true
+            }
+          ],
+          "explanation": "Searching endlessly for a dead cell tower drains batteries rapidly; airplane mode plus low-power settings stretches charge for days."
+        },
+        {
+          "id": "fpc-ocn-q3",
+          "criterion_index": 2,
+          "critical_safety": false,
+          "prompt": "How does a NOAA Weather Radio differ from an FRS handheld walkie-talkie?",
+          "options": [
+            {
+              "id": "a",
+              "label": "NOAA lets you talk to emergency dispatchers; FRS only plays music",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "label": "Both require a cellular SIM card and paid monthly subscription",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "label": "NOAA receives official broadcasts; FRS provides short-range two-way talk",
+              "correct": true
+            },
+            {
+              "id": "u",
+              "label": "I'm not sure yet",
+              "correct": false,
+              "is_unsure": true
+            }
+          ],
+          "explanation": "NOAA Weather Radios are receive-only official alert receivers, while license-free FRS handhelds allow short-range two-way household voice check-ins."
+        }
+      ]
+    },
+    {
+      "skill_id": "family-plan-comms.documents-cash-effak",
+      "questions": [
+        {
+          "id": "fpc-dce-q1",
+          "criterion_index": 0,
+          "critical_safety": false,
+          "prompt": "What are the four core record categories in FEMA's Emergency Financial First Aid Kit (EFFAK)?",
+          "options": [
+            {
+              "id": "a",
+              "label": "Household IDs, financial obligations, medical/insurance records, and home inventory",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "label": "Travel itineraries, restaurant receipts, warranties, and loyalty cards",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "label": "Old utility bills, school yearbooks, vehicle brochures, and tax drafts",
+              "correct": false
+            },
+            {
+              "id": "u",
+              "label": "I'm not sure yet",
+              "correct": false,
+              "is_unsure": true
+            }
+          ],
+          "explanation": "EFFAK organizes identification, financial commitments, medical/insurance policies, and property inventories so recovery claims move smoothly."
+        },
+        {
+          "id": "fpc-dce-q2",
+          "criterion_index": 1,
+          "critical_safety": false,
+          "prompt": "Why is keeping small bills ($1s, $5s, $10s, $20s) better than only holding $100 bills in an offline cash buffer?",
+          "options": [
+            {
+              "id": "a",
+              "label": "Large bills become legally invalid during state weather emergencies",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "label": "Retailers running cash-only during outages often cannot break large bills",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "label": "Small bills are waterproof while $100 bills dissolve in damp wallets",
+              "correct": false
+            },
+            {
+              "id": "u",
+              "label": "I'm not sure yet",
+              "correct": false,
+              "is_unsure": true
+            }
+          ],
+          "explanation": "When electronic registers and ATMs are offline, small bills let you pay exact amounts without losing change or being turned away."
+        },
+        {
+          "id": "fpc-dce-q3",
+          "criterion_index": 2,
+          "critical_safety": false,
+          "prompt": "What is the safest way to carry digital backups of vital household documents in a grab bag?",
+          "options": [
+            {
+              "id": "a",
+              "label": "Save scans on an unencrypted thumb drive labeled with your home address",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "label": "Text photos of Social Security cards to a public neighborhood group chat",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "label": "Store password-protected or encrypted copies inside a waterproof sleeve",
+              "correct": true
+            },
+            {
+              "id": "u",
+              "label": "I'm not sure yet",
+              "correct": false,
+              "is_unsure": true
+            }
+          ],
+          "explanation": "Encrypting digital copies and sealing paper copies in a waterproof sleeve protects both water resilience and identity security."
+        }
+      ]
+    },
+    {
+      "skill_id": "family-plan-comms.calm-family-walkthrough",
+      "questions": [
+        {
+          "id": "fpc-cfw-q1",
+          "criterion_index": 0,
+          "critical_safety": false,
+          "prompt": "Why do brief, calm peacetime walkthroughs help people act more effectively during real outages?",
+          "options": [
+            {
+              "id": "a",
+              "label": "Physical familiarity counters stress-induced freezing and normalcy bias",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "label": "Running intense surprise alarms guarantees nobody feels nervous later",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "label": "Memorizing a 40-page manual works better than seeing where gear lives",
+              "correct": false
+            },
+            {
+              "id": "u",
+              "label": "I'm not sure yet",
+              "correct": false,
+              "is_unsure": true
+            }
+          ],
+          "explanation": "Seeing where supplies and meeting spots actually are builds calm familiarity so stress does not derail basic steps."
+        },
+        {
+          "id": "fpc-cfw-q2",
+          "criterion_index": 1,
+          "critical_safety": false,
+          "prompt": "What is the healthiest way to introduce a household outage walkthrough to children?",
+          "options": [
+            {
+              "id": "a",
+              "label": "Warn them vividly about worst-case disasters so they take it seriously",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "label": "Frame it calmly around helpers, simple steps, and a reassuring plan",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "label": "Hide all readiness steps from kids so they never know plans exist",
+              "correct": false
+            },
+            {
+              "id": "u",
+              "label": "I'm not sure yet",
+              "correct": false,
+              "is_unsure": true
+            }
+          ],
+          "explanation": "Calm, matter-of-fact framing focused on clear plans and trusted helpers builds child confidence without causing fear."
+        },
+        {
+          "id": "fpc-cfw-q3",
+          "criterion_index": 2,
+          "critical_safety": false,
+          "prompt": "During a household readiness walkthrough with another adult, how does Method III collaboration prevent friction?",
+          "options": [
+            {
+              "id": "a",
+              "label": "One household captain grades everyone else's performance privately",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "label": "Skip discussing disagreements and hope tasks sort themselves out later",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "label": "Everyone surfaces needs and co-adjusts roles so the plan works for all",
+              "correct": true
+            },
+            {
+              "id": "u",
+              "label": "I'm not sure yet",
+              "correct": false,
+              "is_unsure": true
+            }
+          ],
+          "explanation": "Horizontal Method III check-ins turn preparedness into shared ownership rather than top-down inspection."
+        }
+      ]
+    }
+  ]
+}

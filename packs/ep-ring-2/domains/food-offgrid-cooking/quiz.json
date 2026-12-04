@@ -1,0 +1,579 @@
+{
+  "schema_version": 2,
+  "domain_id": "food-offgrid-cooking",
+  "title": "2-Week Food & Off-Grid Cooking — Fast-Forward Check",
+  "description": "Check your Level 2.0 deep-pantry, FIFO rotation, and safe off-grid cooking knowledge before hands-on meal prep.",
+  "max_level": 2.0,
+  "skill_checks": [
+    {
+      "skill_id": "food-offgrid-cooking.pantry-calorie-planning",
+      "questions": [
+        {
+          "id": "foc-pcp-q1",
+          "criterion_index": 0,
+          "critical_safety": false,
+          "prompt": "Why is 'store what you eat, eat what you store' preferred over buying unfamiliar specialty survival buckets?",
+          "options": [
+            {
+              "id": "a",
+              "label": "Familiar foods prevent kid refusal, GI upset, and expired wasted stockpiles",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "label": "Everyday supermarket foods never expire even after twenty years on a shelf",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "label": "Specialty emergency buckets contain zero carbohydrates or calories",
+              "correct": false
+            },
+            {
+              "id": "u",
+              "label": "I'm not sure yet",
+              "correct": false,
+              "is_unsure": true
+            }
+          ],
+          "explanation": "Eating familiar shelf-stable meals keeps morale high, avoids sudden dietary shock, and lets you rotate food smoothly into everyday dinners."
+        },
+        {
+          "id": "foc-pcp-q2",
+          "criterion_index": 1,
+          "critical_safety": false,
+          "prompt": "Why should a 14-day emergency pantry avoid relying heavily on super-salty snack foods?",
+          "options": [
+            {
+              "id": "a",
+              "label": "Salty foods spoil faster at room temperature than unrefrigerated fresh milk",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "label": "High-sodium foods spike thirst and drain limited emergency drinking water",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "label": "Salt prevents manual can openers from sealing lids cleanly",
+              "correct": false
+            },
+            {
+              "id": "u",
+              "label": "I'm not sure yet",
+              "correct": false,
+              "is_unsure": true
+            }
+          ],
+          "explanation": "Excess sodium increases water demand when drinking water is rationed, so balance meals with lower-sodium proteins, grains, and canned produce."
+        },
+        {
+          "id": "foc-pcp-q3",
+          "criterion_index": 2,
+          "critical_safety": false,
+          "prompt": "Before buying bulk dry rice or pasta for a 14-day pantry, what critical resource must you match against those foods?",
+          "options": [
+            {
+              "id": "a",
+              "label": "Whether the grocery store accepts contactless tap-to-pay during blackouts",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "label": "Electric stand-mixer wattage needed to knead dried grains",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "label": "Extra cooking water and safe off-grid fuel needed to rehydrate and boil them",
+              "correct": true
+            },
+            {
+              "id": "u",
+              "label": "I'm not sure yet",
+              "correct": false,
+              "is_unsure": true
+            }
+          ],
+          "explanation": "Dry staples are cheap and dense, but they require extra stored water and cooking fuel—always pair them with ready-to-eat foods."
+        }
+      ]
+    },
+    {
+      "skill_id": "food-offgrid-cooking.no-cook-emergency-meals",
+      "questions": [
+        {
+          "id": "foc-ncm-q1",
+          "criterion_index": 0,
+          "critical_safety": false,
+          "prompt": "Which combination makes a balanced zero-heat, zero-power household meal?",
+          "options": [
+            {
+              "id": "a",
+              "label": "Canned black beans, tortillas, peanut butter, and canned fruit",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "label": "Raw dried kidney beans, frozen broccoli, and uncooked white rice",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "label": "Three bags of salty pretzels with zero protein or fiber",
+              "correct": false
+            },
+            {
+              "id": "u",
+              "label": "I'm not sure yet",
+              "correct": false,
+              "is_unsure": true
+            }
+          ],
+          "explanation": "Combining ready-to-eat canned proteins, tortillas/grains, nut butter, and canned produce gives balanced nutrition with zero heat."
+        },
+        {
+          "id": "foc-ncm-q2",
+          "criterion_index": 1,
+          "critical_safety": false,
+          "prompt": "Why are standard single-meal cans/pouches safer than giant bulk #10 cans during a multi-day power outage?",
+          "options": [
+            {
+              "id": "a",
+              "label": "Giant #10 cans cannot be opened with any manual hand-crank can opener",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "label": "With no working fridge, opened leftovers spoil within hours and create waste",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "label": "Standard cans contain twice as many calories per ounce as bulk cans",
+              "correct": false
+            },
+            {
+              "id": "u",
+              "label": "I'm not sure yet",
+              "correct": false,
+              "is_unsure": true
+            }
+          ],
+          "explanation": "Opening only what your household eats in one sitting prevents foodborne illness when you cannot refrigerate leftovers."
+        },
+        {
+          "id": "foc-ncm-q3",
+          "criterion_index": 2,
+          "critical_safety": false,
+          "prompt": "Which dry grain expands no-cook meal options simply by cold-soaking in room-temperature water?",
+          "options": [
+            {
+              "id": "a",
+              "label": "Whole dried chickpeas or raw split peas",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "label": "Uncooked raw kidney beans",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "label": "Rolled oats or fine couscous",
+              "correct": true
+            },
+            {
+              "id": "u",
+              "label": "I'm not sure yet",
+              "correct": false,
+              "is_unsure": true
+            }
+          ],
+          "explanation": "Rolled oats and couscous rehydrate safely in cool water with zero heat, whereas raw dried beans require thorough boiling."
+        }
+      ]
+    },
+    {
+      "skill_id": "food-offgrid-cooking.off-grid-cooking-safety",
+      "questions": [
+        {
+          "id": "foc-ogc-q1",
+          "criterion_index": 0,
+          "critical_safety": true,
+          "prompt": "It is pouring rain outside during a blackout. Is it safe to cook dinner on a propane camp stove or charcoal grill inside a garage with the door half open?",
+          "options": [
+            {
+              "id": "a",
+              "label": "No—charcoal grills and camp stoves build lethal carbon monoxide even in open garages",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "label": "Yes, as long as you keep cooking time under twenty minutes",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "label": "Yes, if a portable battery fan blows air toward the doorway",
+              "correct": false
+            },
+            {
+              "id": "u",
+              "label": "I'm not sure yet",
+              "correct": false,
+              "is_unsure": true
+            }
+          ],
+          "explanation": "Never burn charcoal or outdoor propane/camp stoves inside homes, garages, or enclosed porches—switch to no-cook meals when weather blocks safe outdoor cooking."
+        },
+        {
+          "id": "foc-ogc-q2",
+          "criterion_index": 1,
+          "critical_safety": true,
+          "prompt": "Which warm-meal approach is safe for an apartment resident with no yard and a strict balcony no-grill rule?",
+          "options": [
+            {
+              "id": "a",
+              "label": "A small tabletop charcoal hibachi set on the kitchen stovetop under the vent hood",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "label": "A portable battery power station running a low-watt kettle + insulated thermos rehydration",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "label": "A camping propane burner placed right beside an open apartment window",
+              "correct": false
+            },
+            {
+              "id": "u",
+              "label": "I'm not sure yet",
+              "correct": false,
+              "is_unsure": true
+            }
+          ],
+          "explanation": "Battery power stations emit zero exhaust indoors, making low-watt electric kettles and no-cook meals completely safe for apartments."
+        },
+        {
+          "id": "foc-ogc-q3",
+          "criterion_index": 2,
+          "critical_safety": true,
+          "prompt": "Where should spare 1-lb or 20-lb propane cylinders be stored safely between outages?",
+          "options": [
+            {
+              "id": "a",
+              "label": "Under the kitchen sink next to the water shutoff for fast access",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "label": "Lying flat inside a bedroom closet near winter blankets",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "label": "Strictly outdoors in an upright, shaded, ventilated spot—never inside basements or closets",
+              "correct": true
+            },
+            {
+              "id": "u",
+              "label": "I'm not sure yet",
+              "correct": false,
+              "is_unsure": true
+            }
+          ],
+          "explanation": "Propane is heavier than air and leaks pool indoors near ignition sources—always store propane cylinders upright outdoors."
+        }
+      ]
+    },
+    {
+      "skill_id": "food-offgrid-cooking.fifo-pantry-rotation",
+      "questions": [
+        {
+          "id": "foc-fpr-q1",
+          "criterion_index": 0,
+          "critical_safety": false,
+          "prompt": "In a First-In-First-Out (FIFO) pantry shelf, where do newly purchased cans go when you unpack groceries?",
+          "options": [
+            {
+              "id": "a",
+              "label": "At the back of the row so older dated items move forward to be eaten first",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "label": "Right in the front so the newest food always gets cooked first",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "label": "In a separate sealed attic bin that stays untouched for five years",
+              "correct": false
+            },
+            {
+              "id": "u",
+              "label": "I'm not sure yet",
+              "correct": false,
+              "is_unsure": true
+            }
+          ],
+          "explanation": "Loading new stock behind older stock guarantees your 14-day reserve rotates continuously into everyday meals."
+        },
+        {
+          "id": "foc-fpr-q2",
+          "criterion_index": 1,
+          "critical_safety": true,
+          "prompt": "While organizing your pantry, you find a canned soup whose lid is visibly bulging outward. What should you do?",
+          "options": [
+            {
+              "id": "a",
+              "label": "Boil the soup for three minutes to make it safe since it is within its best-by date",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "label": "Discard it immediately without opening or tasting—bulging signals dangerous bacterial gas",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "label": "Open it outdoors to release pressure and sniff it before deciding",
+              "correct": false
+            },
+            {
+              "id": "u",
+              "label": "I'm not sure yet",
+              "correct": false,
+              "is_unsure": true
+            }
+          ],
+          "explanation": "Swollen, leaking, rusted, or deeply seam-dented cans can harbor botulism toxin and must be discarded immediately."
+        },
+        {
+          "id": "foc-fpr-q3",
+          "criterion_index": 2,
+          "critical_safety": false,
+          "prompt": "What makes a FIFO pantry rotation rhythm stick reliably over months without relying on willpower?",
+          "options": [
+            {
+              "id": "a",
+              "label": "Requiring a strict 90-minute spreadsheet inventory every single Sunday",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "label": "Replacing the entire 14-day pantry from scratch every 30 days",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "label": "Anchoring it to a regular grocery-unloading cue with a graceful reset after busy weeks",
+              "correct": true
+            },
+            {
+              "id": "u",
+              "label": "I'm not sure yet",
+              "correct": false,
+              "is_unsure": true
+            }
+          ],
+          "explanation": "Tying a tiny 2-minute rotation step to unpacking groceries keeps friction low and recovers easily if a week gets hectic."
+        }
+      ]
+    },
+    {
+      "skill_id": "food-offgrid-cooking.bulk-staples-low-water",
+      "questions": [
+        {
+          "id": "foc-bsl-q1",
+          "criterion_index": 0,
+          "critical_safety": false,
+          "prompt": "Which dry staple cooks fastest with the least fuel and water during a prolonged outage?",
+          "options": [
+            {
+              "id": "a",
+              "label": "Red lentils, couscous, quick oats, or angel-hair pasta",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "label": "Whole unsoaked dry kidney beans or whole barley",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "label": "Thick steel-cut oats boiled uncovered for 45 minutes",
+              "correct": false
+            },
+            {
+              "id": "u",
+              "label": "I'm not sure yet",
+              "correct": false,
+              "is_unsure": true
+            }
+          ],
+          "explanation": "Fast-cooking staples like red lentils, couscous, and quick oats slash fuel consumption compared to dense whole beans."
+        },
+        {
+          "id": "foc-bsl-q2",
+          "criterion_index": 1,
+          "critical_safety": false,
+          "prompt": "How does pre-soaking dry pasta in cool water before cooking save resources during an outage?",
+          "options": [
+            {
+              "id": "a",
+              "label": "It eliminates the need to ever wash hands before eating",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "label": "It cuts active boiling time dramatically and lets you use exact absorption water",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "label": "It doubles the protein content of plain white pasta automatically",
+              "correct": false
+            },
+            {
+              "id": "u",
+              "label": "I'm not sure yet",
+              "correct": false,
+              "is_unsure": true
+            }
+          ],
+          "explanation": "Pre-soaked pasta hydrates in cool water and finishes in 1–2 minutes of heat, saving both fuel and precious water."
+        },
+        {
+          "id": "foc-bsl-q3",
+          "criterion_index": 2,
+          "critical_safety": false,
+          "prompt": "How does retained-heat ('haybox' / insulated-pot) cooking finish a pot of rice or lentils after turning off the stove?",
+          "options": [
+            {
+              "id": "a",
+              "label": "Setting the uncovered pot in direct window sunlight for ten minutes",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "label": "Pouring cold water into the pot immediately to lock in steam pressure",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "label": "Wrapping the covered boiling pot tightly in towels inside a cooler traps heat to finish cooking",
+              "correct": true
+            },
+            {
+              "id": "u",
+              "label": "I'm not sure yet",
+              "correct": false,
+              "is_unsure": true
+            }
+          ],
+          "explanation": "Trapping the pot's stored heat inside thick insulation finishes grains cleanly with zero extra burner fuel while holding food safely hot."
+        }
+      ]
+    },
+    {
+      "skill_id": "food-offgrid-cooking.off-grid-dishwashing-pests",
+      "questions": [
+        {
+          "id": "foc-odp-q1",
+          "criterion_index": 0,
+          "critical_safety": false,
+          "prompt": "In a 3-basin minimal-water dishwashing setup, what step BEFORE washing saves the most water?",
+          "options": [
+            {
+              "id": "a",
+              "label": "Scraping and wiping plates completely clean with a spatula or paper towel first",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "label": "Soaking every dish in a full sink of hot running water for 15 minutes",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "label": "Skipping soap entirely and dipping greasy dishes straight into cold bleach",
+              "correct": false
+            },
+            {
+              "id": "u",
+              "label": "I'm not sure yet",
+              "correct": false,
+              "is_unsure": true
+            }
+          ],
+          "explanation": "Removing food residue dry before dishes touch water keeps the wash basin clean and lets you wash a whole meal on cups of water."
+        },
+        {
+          "id": "foc-odp-q2",
+          "criterion_index": 1,
+          "critical_safety": false,
+          "prompt": "Why is stocking a pack of paper plates or foil pot liners a smart water-conservation tool during a 2-week outage?",
+          "options": [
+            {
+              "id": "a",
+              "label": "Paper plates disinfect raw meat automatically without needing soap",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "label": "Cutting greasy dishwashing preserves limited potable water for drinking and hand hygiene",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "label": "Foil liners let you cook safely over charcoal indoors",
+              "correct": false
+            },
+            {
+              "id": "u",
+              "label": "I'm not sure yet",
+              "correct": false,
+              "is_unsure": true
+            }
+          ],
+          "explanation": "Reducing dirty dishes during a water shortage protects precious drinking and handwashing reserves."
+        },
+        {
+          "id": "foc-odp-q3",
+          "criterion_index": 2,
+          "critical_safety": false,
+          "prompt": "Which storage container best protects dry oats, rice, and pasta from rodents and pantry insects?",
+          "options": [
+            {
+              "id": "a",
+              "label": "Original thin cardboard boxes stacked directly on a garage floor",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "label": "Unsealed paper grocery bags clipped with a wooden clothespin",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "label": "Airtight glass jars, metal tins, or thick food-grade HDPE lidded tubs off the floor",
+              "correct": true
+            },
+            {
+              "id": "u",
+              "label": "I'm not sure yet",
+              "correct": false,
+              "is_unsure": true
+            }
+          ],
+          "explanation": "Rodents and pantry moths chew effortlessly through cardboard and thin plastic; rigid airtight containers protect your entire food reserve."
+        }
+      ]
+    }
+  ]
+}

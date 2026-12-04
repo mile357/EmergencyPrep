@@ -1,0 +1,32 @@
+{
+  "id": "ep-ring-3",
+  "name": "Emergency Preparedness · Extended Resilience & Mutual Aid (Ring 3)",
+  "version": "1.0.0",
+  "description": "Medication and powered-device continuity, Psychological First Aid for adults and kids, neighbor check-ins, disaster scam defense, and interconnecting with official relief and community mutual aid.",
+  "author": "EmergencyPrep",
+  "tree_id": "emergency-prep",
+  "tree_name": "Emergency Preparedness",
+  "ring_horizon_label": "Resilience Domains Ahead",
+  "ring_titles": {
+    "1": "RING 1 · 72-HOUR BASELINE",
+    "2": "RING 2 · 2-WEEK HOUSEHOLD SYSTEMS",
+    "3": "RING 3 · EXTENDED RESILIENCE & MUTUAL AID"
+  },
+  "source_repo": "https://github.com/mile357/EmergencyPrep",
+  "source_branch": "main",
+  "source_path": "packs/ep-ring-3",
+  "recommends": [
+    {
+      "id": "ep-ring-1",
+      "source_repo": "https://github.com/mile357/EmergencyPrep",
+      "source_branch": "main",
+      "source_path": "packs/ep-ring-1"
+    },
+    {
+      "id": "ep-ring-2",
+      "source_repo": "https://github.com/mile357/EmergencyPrep",
+      "source_branch": "main",
+      "source_path": "packs/ep-ring-2"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "id": "medical-family-resilience",
+  "name": "Medical Continuity & Family Calm",
+  "short_name": "Health & Calm",
+  "ring": 3,
+  "order": 6,
+  "icon": "medical-family-resilience",
+  "accent_hint": "#E11D48",
+  "description": "Protect prescriptions and powered medical devices, handle delayed-EMS home care, practice Psychological First Aid, and keep children and dependents steady.",
+  "unlock_rules": {
+    "all_of": [
+      {
+        "type": "ring_breadth",
+        "ring": 1,
+        "min_level": 2.0,
+        "count_per_domain": 2,
+        "pack_id": "ep-ring-1",
+        "soft": true
+      },
+      {
+        "type": "skill_min",
+        "skill_id": "water-sanitation.minimal-water-hygiene",
+        "min_level": 2.0,
+        "soft": true
+      }
+    ]
+  }
+}

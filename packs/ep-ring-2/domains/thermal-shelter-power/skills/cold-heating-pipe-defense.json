@@ -1,0 +1,72 @@
+{
+  "id": "thermal-shelter-power.cold-heating-pipe-defense",
+  "domain_id": "thermal-shelter-power",
+  "name": "Safe Cold Heating & Pipe Freeze Defense",
+  "summary": "Distinguish safe from fatal alternative heating during winter blackouts and walk through freeze-proofing or draining pipes before sub-freezing indoor temperatures burst them.",
+  "order": 4,
+  "skill_type": "capability",
+  "unlock_rules": {
+    "all_of": [
+      {
+        "type": "skill_min",
+        "skill_id": "thermal-shelter-power.extreme-cold-microclimate",
+        "min_level": 2.0
+      }
+    ]
+  },
+  "scale": {
+    "2.0": {
+      "label": "Foundational Knowledge",
+      "criteria": [
+        "Explains why gas ovens/stovetops, charcoal grills, and unvented outdoor propane heaters are lethal indoor heat sources (carbon monoxide, oxygen depletion, and fire) and identifies strict safety requirements for indoor-rated heaters (3-foot clearance from combustibles, active ventilation crack, low-oxygen shutoff, and working battery CO alarm).",
+        "Explains why freezing water expands inside plumbing and bursts pipes—especially along exterior walls, crawlspaces, garages, and outdoor hose bibbs—and when indoor temperatures approach 32°F–40°F during a prolonged blackout.",
+        "Explains the tiered freeze-defense progression: disconnecting exterior hoses and insulating exposed lines -> opening under-sink cabinet doors -> allowing a gentle pencil-lead drip on exterior-wall faucets (while municipal water works) -> shutting main water and draining lowest/highest faucets if leaving an unheated house."
+      ]
+    },
+    "3.0": {
+      "label": "Independent Mastery (Target — Physical Walkthrough, Zero Safety Violations)",
+      "criteria": [
+        "Audits any alternative heat sources in the home (fireplace/woodstove flue/clearance, indoor-rated heater, or zero-combustion warm-zone plan) against a 3-foot clearance and battery-CO-alarm safety checklist.",
+        "Homeowner Track: Performs a hands-off physical walkthrough identifying exterior hose bibbs, vulnerable exterior-wall/basement pipes, under-sink cabinets to open, and the exact main-shutoff + high-to-low faucet draining sequence (without actually draining live lines) — OR Apartment / Renter Track: locates exterior-wall plumbing/radiator draft points and verifies landlord/building freeze-alert and thermostat-outage procedures.",
+        "Posts a 1-page Winter Outage Heating & Pipe Card (3-foot clearances, zero-oven/grill CO rule, and exact freeze-defense or landlord-contact steps) inside the emergency binder."
+      ]
+    },
+    "4.0": {
+      "label": "Above & Beyond (Complete at least one)",
+      "criteria": [
+        "Installs low-cost passive freeze-proofing ahead of winter (insulated outdoor faucet covers, foam pipe sleeves on accessible garage/basement lines, or draft seals on cold utility doors) and documents the audit.",
+        "Guides another household member through the vulnerable-pipe walkthrough and indoor CO-heating rules with calm, clear demonstrations."
+      ]
+    }
+  },
+  "resources": [
+    {
+      "title": "Winter Storm Preparedness — Safe Heating & Pipe Protection",
+      "type": "guide",
+      "author_or_source": "American Red Cross",
+      "url": "https://www.redcross.org/get-help/how-to-prepare-for-emergencies/types-of-emergencies/winter-storm.html",
+      "age_band": "all-ages",
+      "covers_levels": [
+        "2.0",
+        "3.0"
+      ],
+      "duration_or_scope": "10 min winter storm guide",
+      "co_review_recommended": false,
+      "notes": "Step-by-step guidance on preventing frozen pipes, safe alternative heating clearances, and carbon-monoxide safety."
+    },
+    {
+      "title": "Winter Weather Safety",
+      "type": "guide",
+      "author_or_source": "National Weather Service (NOAA)",
+      "url": "https://www.weather.gov/safety/winter",
+      "age_band": "all-ages",
+      "covers_levels": [
+        "2.0",
+        "3.0"
+      ],
+      "duration_or_scope": "10 min reference",
+      "co_review_recommended": false,
+      "notes": "Covers severe winter storm readiness, avoiding unsafe indoor heat sources, and home protection."
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "id": "medical-family-resilience.delayed-ems-home-care",
+  "domain_id": "medical-family-resilience",
+  "name": "Home Illness Care & Red-Flag Triage When EMS Is Delayed",
+  "summary": "Manage routine dehydration, fever, and stomach illness safely at home during service disruptions while recognizing unmistakable red flags requiring immediate emergency care.",
+  "order": 4,
+  "skill_type": "capability",
+  "unlock_rules": {
+    "all_of": [
+      {
+        "type": "skill_min",
+        "skill_id": "medical-family-resilience.medication-device-continuity",
+        "min_level": 2.0
+      }
+    ]
+  },
+  "scale": {
+    "2.0": {
+      "label": "Foundational Knowledge",
+      "criteria": [
+        "Explains why dehydration from vomiting or diarrhea is the most urgent non-trauma medical threat during a water/power outage—especially in young children and older adults—and explains how Oral Rehydration Solution (ORS) restores fluids and electrolytes far more safely than plain water or sugary soda alone.",
+        "States the exact safe WHO/CDC emergency ORS standard: prefer pre-measured commercial ORS packets mixed in exact safe-water volumes, OR the verified emergency ratio (1 liter safe water + 6 level teaspoons sugar + 1/2 level teaspoon salt—never guessing measurements, because excess salt is dangerous).",
+        "Distinguishes routine home-manageable symptoms from immediate 911/ER red flags (trouble breathing, chest pain, confusion/unresponsiveness, signs of severe dehydration such as no urination for 8+ hours or sunken eyes, uncontrolled bleeding, stiff neck with high fever, or infant under 3 months with fever >=100.4°F)."
+      ]
+    },
+    "3.0": {
+      "label": "Independent Mastery (Target — Dry Run & Offline Reference, Zero Safety Violations)",
+      "criteria": [
+        "Prints a 1-page Delayed-EMS Home Care & Red-Flag Card (exact ORS mixing instructions, Poison Control 1-800-222-1222, clear 911/ER escalation red flags, and a note reminding that acute CPR/bleeding trauma belongs in clinical first-aid training) and stores it in the medical kit.",
+        "Demonstrates preparing one exact sample batch of Oral Rehydration Solution using either a commercial ORS packet OR verified level measuring spoons (6 level tsp sugar + 1/2 level tsp salt in 1 liter safe water, tasting 'no saltier than tears') without estimating by eye.",
+        "Sets up a mock household sick-room plan (dedicated ventilation, separate hand-hygiene station, clean towel/bucket, and simple paper fever/fluid/medication time log) and cleanly sorts six realistic scenarios into home-care vs. immediate-911 red flags."
+      ]
+    },
+    "4.0": {
+      "label": "Above & Beyond (Complete at least one)",
+      "criteria": [
+        "Audits the home medical kit for delayed-care gaps (digital thermometer with spare battery, commercial ORS packets, fever reducers, clean syringe for pediatric dosing, blister/burn dressings) and notes nearest urgent care and ER routes on the paper map.",
+        "Walks another adult in the household through the fever/fluid time log and exact ORS mixing card using calm, clear feedback."
+      ]
+    }
+  },
+  "resources": [
+    {
+      "title": "Diarrhoeal Disease & Oral Rehydration Therapy (ORS)",
+      "type": "guide",
+      "author_or_source": "World Health Organization (WHO)",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/diarrhoeal-disease",
+      "age_band": "all-ages",
+      "covers_levels": [
+        "2.0",
+        "3.0"
+      ],
+      "duration_or_scope": "10 min clinical fact sheet",
+      "co_review_recommended": false,
+      "notes": "Authoritative explanation of dehydration red flags and why Oral Rehydration Salts prevent life-threatening fluid loss."
+    },
+    {
+      "title": "Just in Case: How to Be Self-Sufficient When the Unexpected Happens",
+      "type": "book",
+      "author_or_source": "Kathy Harrison",
+      "isbn": "978-1603420358",
+      "age_band": "12-18",
+      "covers_levels": [
+        "2.0",
+        "3.0"
+      ],
+      "duration_or_scope": "Home Health & Sick-Room Care section (~20 pages)",
+      "co_review_recommended": false,
+      "notes": "Practical non-alarmist home-care routines, hydration tracking, and isolation hygiene when clinics are hard to reach."
+    }
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "id": "medical-family-resilience.pets-vulnerable-care",
+  "domain_id": "medical-family-resilience",
+  "name": "Care Plans for Pets, Infants, Elders & Access Needs",
+  "summary": "Build concrete 14-day continuity plans for household members with higher vulnerability—infants, older adults, pets, or sensory and mobility needs.",
+  "order": 6,
+  "skill_type": "capability",
+  "unlock_rules": {
+    "all_of": [
+      {
+        "type": "skill_min",
+        "skill_id": "medical-family-resilience.medication-device-continuity",
+        "min_level": 2.0
+      }
+    ]
+  },
+  "scale": {
+    "2.0": {
+      "label": "Foundational Knowledge",
+      "criteria": [
+        "Identifies critical 14-day adaptations for infants and toddlers (ready-to-feed liquid formula when boiling water is scarce, extra water for powdered formula, safe sleep without loose blankets in cold, extra diapers/wipes, and comfort objects).",
+        "Identifies critical adaptations for older adults and people with mobility, vision, hearing, or sensory needs (spare batteries for hearing aids/mobility chairs, written communication cards, extra warm/cool layers due to impaired thermoregulation, noise-canceling earmuffs/fidgets, and accessible evacuation assistance).",
+        "Identifies critical 14-day pet readiness rules (separate pet water and food reserves, sturdy carrier/leash, current vaccination/microchip records for pet-friendly shelters, waste bags/litter, and never leaving pets behind during an evacuation)."
+      ]
+    },
+    "3.0": {
+      "label": "Independent Mastery (Target — Tailored Continuity Card)",
+      "criteria": [
+        "Selects one real higher-needs dependent in the household or extended family (pet, infant/toddler, older adult, or person with sensory/mobility needs—OR selects a realistic assigned profile if none currently apply) and creates a 1-page 14-Day Care Continuity Card.",
+        "Quantifies exact 14-day water, specialized food/formula, medication, sanitation, and heat/cold thermal adjustments tailored to that dependent.",
+        "Verifies one concrete evacuation detail (such as staging a pet carrier/vet-record copy, mapping a pet-friendly or ADA-accessible shelter option, or staging spare sensory/mobility essentials in the grab bag)."
+      ]
+    },
+    "4.0": {
+      "label": "Above & Beyond (Complete at least one)",
+      "criteria": [
+        "Coordinates a realistic backup caregiver agreement with a nearby friend or relative (confirming they know feeding/medication routines or pet-pickup access if you are stranded away from home).",
+        "Helps an older adult, new parent, or pet owner build their own tailored 1-page continuity card using Active Listening and zero patronizing language."
+      ]
+    }
+  },
+  "resources": [
+    {
+      "title": "Prepare Your Pets for Disasters",
+      "type": "guide",
+      "author_or_source": "Ready.gov (FEMA)",
+      "url": "https://www.ready.gov/pets",
+      "age_band": "all-ages",
+      "covers_levels": [
+        "2.0",
+        "3.0"
+      ],
+      "duration_or_scope": "8 min pet readiness guide",
+      "co_review_recommended": false,
+      "notes": "Complete checklist for pet water/food math, carriers, vet records, microchipping, and pet-friendly shelters."
+    },
+    {
+      "title": "Emergency Preparedness for Older Adults",
+      "type": "guide",
+      "author_or_source": "American Red Cross",
+      "url": "https://www.redcross.org/get-help/how-to-prepare-for-emergencies/older-adults.html",
+      "age_band": "all-ages",
+      "covers_levels": [
+        "2.0",
+        "3.0",
+        "4.0"
+      ],
+      "duration_or_scope": "10 min guide",
+      "co_review_recommended": false,
+      "notes": "Practical assessment guide for mobility, hearing/vision, medication, and support-network planning."
+    },
+    {
+      "title": "Older Adults & Access-Needs Readiness",
+      "type": "guide",
+      "author_or_source": "Ready.gov (FEMA)",
+      "url": "https://www.ready.gov/older-adults",
+      "age_band": "all-ages",
+      "covers_levels": [
+        "2.0",
+        "3.0"
+      ],
+      "duration_or_scope": "8 min federal guide",
+      "co_review_recommended": false,
+      "notes": "Covers personal support networks, accessible evacuation planning, and medical/thermal vulnerability."
+    }
+  ]
+}

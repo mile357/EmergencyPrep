@@ -1,0 +1,72 @@
+{
+  "id": "medical-family-resilience.household-morale-agreements",
+  "domain_id": "medical-family-resilience",
+  "name": "Household Morale & Method III Outage Roles",
+  "summary": "Prevent cabin-fever conflict and caregiver burnout during a 2-week disruption by co-creating horizontal Method III role agreements and no-blame reset signals.",
+  "order": 5,
+  "skill_type": "capability",
+  "unlock_rules": {
+    "all_of": [
+      {
+        "type": "skill_min",
+        "skill_id": "medical-family-resilience.adult-psychological-first-aid",
+        "min_level": 2.0
+      }
+    ]
+  },
+  "scale": {
+    "2.0": {
+      "label": "Foundational Knowledge",
+      "criteria": [
+        "Explains why close quarters, disrupted sleep, and invisible workload imbalances quickly spark household conflict during Days 3–14 of an outage—even in warm, caring families.",
+        "Explains Dr. Thomas Gordon's Method III (No-Lose) problem-solving steps (surface everyone's needs -> brainstorm workable options -> agree on a fair plan -> test and adjust) and non-blaming I-Messages (observed situation + tangible effect + feeling).",
+        "Explains why building deliberate rest rotations, private quiet space, and small morale rituals (warm tea, shared game night, stepping outside briefly) sustains household cohesion."
+      ]
+    },
+    "3.0": {
+      "label": "Independent Mastery (Target — Collaborative Dry Run & Charter)",
+      "criteria": [
+        "Co-facilitates a calm 15-minute Method III conversation with household members or roommates (OR drafts a solo-plus-neighbor/buddy check-in charter for solo dwellers) dividing core outage tasks equitably (water/meals, kid play, radio/info updates, sanitation, rest coverage).",
+        "Agrees on one clear, no-blame 'cabin-fever reset signal' (a neutral cue anyone can use to request 15 minutes of quiet decompression without hurt feelings or defensiveness).",
+        "Writes the agreed roles and morale rituals onto a crisp 1-page Household Outage Charter kept inside the emergency binder."
+      ]
+    },
+    "4.0": {
+      "label": "Above & Beyond (Complete at least one)",
+      "criteria": [
+        "Practices using an authentic non-blaming I-Message and Method III renegotiation during a real everyday household stress crunch (such as a busy travel week or sick day) and notes one refinement to the Outage Charter.",
+        "Helps a teen or partner practice Active Listening and Method III role-swapping so leadership stays genuinely shared rather than resting on one exhausted person."
+      ]
+    }
+  },
+  "resources": [
+    {
+      "title": "Coping With Disaster — Family Cohesion & Stress",
+      "type": "guide",
+      "author_or_source": "Ready.gov (FEMA)",
+      "url": "https://www.ready.gov/coping-disaster",
+      "age_band": "all-ages",
+      "covers_levels": [
+        "2.0",
+        "3.0"
+      ],
+      "duration_or_scope": "8 min guide",
+      "co_review_recommended": false,
+      "notes": "Highlights shared routines, supportive communication, and reducing interpersonal strain during prolonged disruptions."
+    },
+    {
+      "title": "The Unthinkable: Who Survives When Disaster Strikes—and Why",
+      "type": "book",
+      "author_or_source": "Amanda Ripley",
+      "isbn": "978-0307352903",
+      "age_band": "12-18",
+      "covers_levels": [
+        "2.0",
+        "4.0"
+      ],
+      "duration_or_scope": "Group Behavior & Calm Leadership chapters (~35 pages)",
+      "co_review_recommended": false,
+      "notes": "Shows how clear communication and cooperative group norms outperform command-and-control during extended emergencies."
+    }
+  ]
+}

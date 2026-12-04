@@ -1,0 +1,64 @@
+{
+  "id": "community-mutual-aid.information-rumor-hygiene",
+  "domain_id": "community-mutual-aid",
+  "name": "Offline Information Hygiene & Disaster Scam Defense",
+  "summary": "Separate verified official updates from panic rumors and spot common post-disaster scams targeting stressed households.",
+  "order": 2,
+  "skill_type": "capability",
+  "unlock_rules": null,
+  "scale": {
+    "2.0": {
+      "label": "Foundational Knowledge",
+      "criteria": [
+        "Explains why rumors spread rapidly during cell/internet blackouts (information vacuums, word-of-mouth distortion, and emotional urgency) and states the 3-step verification rule before acting or repeating: check primary source (NWS, county EOC, utility, 211), look for a timestamp, and pause before forwarding unverified alarms.",
+        "Identifies the four most common post-disaster scams: fake FEMA/government inspectors demanding application fees (FEMA NEVER charges to apply), utility disconnect threats demanding gift cards/wire transfers, unlicensed storm-chaser contractors demanding large upfront cash, and lookalike charity scams.",
+        "Explains how to report suspected fraud safely once connectivity returns (FTC ReportFraud.ftc.gov, state attorney general, or local police non-emergency line)."
+      ]
+    },
+    "3.0": {
+      "label": "Independent Mastery (Target — Dry Run & Offline Verification Card)",
+      "criteria": [
+        "Applies the 3-step verification checklist across three realistic disaster rumor/scam scenarios (an unverified boil-water/curfew rumor, a caller demanding an upfront fee to process FEMA aid, and a door-to-door contractor demanding full cash upfront) explaining the exact safe response to each.",
+        "Adds verified official local information channels (county Emergency Management website/handle, electric/water utility outage numbers, local public radio frequency, and 211) to the household's printed offline Info Card.",
+        "Establishes a household 'Verify Before Sharing' norm so alarming word-of-mouth claims are checked calmly away from young children."
+      ]
+    },
+    "4.0": {
+      "label": "Above & Beyond (Complete at least one)",
+      "criteria": [
+        "Creates a 1-page 'Spot Post-Disaster Scams' refrigerator summary for an older adult or family group chat covering zero-fee FEMA aid, contractor license checks, and utility-impostor red flags.",
+        "Coaches a household member or teenager through evaluating a real viral weather/outage rumor using lateral reading and primary-source verification."
+      ]
+    }
+  },
+  "resources": [
+    {
+      "title": "Be Informed — Official Alert & Information Sources",
+      "type": "guide",
+      "author_or_source": "Ready.gov (FEMA)",
+      "url": "https://www.ready.gov/be-informed",
+      "age_band": "all-ages",
+      "covers_levels": [
+        "2.0",
+        "3.0"
+      ],
+      "duration_or_scope": "8 min federal guide",
+      "co_review_recommended": false,
+      "notes": "Identifies official, authoritative local and federal update channels to rely on instead of unverified rumors."
+    },
+    {
+      "title": "DisasterAssistance.gov — Official Federal Relief Portal",
+      "type": "guide",
+      "author_or_source": "U.S. Government (FEMA)",
+      "url": "https://www.disasterassistance.gov/",
+      "age_band": "all-ages",
+      "covers_levels": [
+        "2.0",
+        "3.0"
+      ],
+      "duration_or_scope": "10 min official portal",
+      "co_review_recommended": false,
+      "notes": "Official no-fee federal disaster assistance portal—knowing the real site prevents falling for paid impostor scams."
+    }
+  ]
+}

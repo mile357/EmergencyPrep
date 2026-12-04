@@ -1,0 +1,28 @@
+{
+  "id": "community-mutual-aid",
+  "name": "Neighbors & Community Mutual Aid",
+  "short_name": "Community Aid",
+  "ring": 3,
+  "order": 7,
+  "icon": "community-mutual-aid",
+  "accent_hint": "#7C3AED",
+  "description": "Check in respectfully with neighbors, filter rumors and scams offline, and connect smoothly into official relief and local mutual-aid networks.",
+  "unlock_rules": {
+    "all_of": [
+      {
+        "type": "ring_breadth",
+        "ring": 1,
+        "min_level": 2.0,
+        "count_per_domain": 2,
+        "pack_id": "ep-ring-1",
+        "soft": true
+      },
+      {
+        "type": "skill_min",
+        "skill_id": "family-plan-comms.offline-comms-navigation",
+        "min_level": 2.0,
+        "soft": true
+      }
+    ]
+  }
+}

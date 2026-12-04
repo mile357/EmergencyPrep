@@ -1,0 +1,65 @@
+{
+  "id": "home-outage-baseline.utility-shutoff-mapping",
+  "domain_id": "home-outage-baseline",
+  "name": "Home Utility Shutoffs & Safety Walkthrough",
+  "summary": "Physically locate your home or apartment's water, electrical, and gas shutoffs and exact tools, and demonstrate step-by-step shutoff procedures without cutting live service.",
+  "order": 1,
+  "skill_type": "capability",
+  "unlock_rules": null,
+  "scale": {
+    "2.0": {
+      "label": "Foundational Knowledge",
+      "criteria": [
+        "Explains when to shut off water (active pipe leak or contamination risk), electricity (flooding near outlets, sparks, or downed-line surge hazard), and natural gas (ONLY if you smell rotten eggs, hear hissing, or see a spinning meter after damage).",
+        "States the critical natural-gas safety rule: if you smell gas indoors, leave immediately without flipping light switches or using flames, call 911/utility from outside, and never turn a shutoff gas main back on yourself (only the utility relights pilots safely).",
+        "Explains the difference between quarter-turn ball valves (handle perpendicular = off) and multi-turn gate valves, plus how apartment renters locate in-unit fixture stops and building maintenance shutoff contacts."
+      ]
+    },
+    "3.0": {
+      "label": "Independent Mastery (Target — Zero-Purchase Physical Walkthrough, Zero Safety Violations)",
+      "criteria": [
+        "Physically locates the main electrical breaker panel and main water shutoff valve (or for apartment renters, all in-unit sink/toilet angle stops, unit breaker box, and posted building management 24-hour shutoff number), plus the gas meter shutoff if gas service is present.",
+        "Locates and stages the exact tool required if already owned (such as a non-sparking gas shutoff wrench or adjustable wrench for water/gas valves, if applicable) in a clearly marked spot beside the shutoff or inside the kit—or logs any missing shutoff tool on a priority fix list with zero Day-1 purchase required.",
+        "Performs a hands-off, step-by-step physical walkthrough at each shutoff demonstrating the exact switch/turn direction and safety checks WITHOUT actually turning off live service, and posts a 1-page shutoff map inside a utility closet or emergency binder."
+      ]
+    },
+    "4.0": {
+      "label": "Above & Beyond (Complete at least one)",
+      "criteria": [
+        "Audits and cleanly labels unclear breaker circuits and major water shutoff branches (cold water main, water heater inlet, exterior hose bibb shutoffs) using durable tags or a printed panel legend.",
+        "Guides another adult or late teen in the household through the exact hands-off shutoff walkthrough and tool check using calm, descriptive coaching."
+      ]
+    }
+  },
+  "resources": [
+    {
+      "title": "Safety Skills — Utility Shutoffs & Home Controls",
+      "type": "guide",
+      "author_or_source": "Ready.gov (FEMA)",
+      "url": "https://www.ready.gov/safety-skills",
+      "age_band": "all-ages",
+      "covers_levels": [
+        "2.0",
+        "3.0"
+      ],
+      "duration_or_scope": "10 min safety skills guide",
+      "co_review_recommended": false,
+      "notes": "Federal guidance on locating utility shutoffs, gas-leak evacuation, and why only the utility should restore shutoff gas."
+    },
+    {
+      "title": "The Disaster-Ready Home: A Step-by-Step Emergency Preparedness Manual for Sheltering in Place",
+      "type": "book",
+      "author_or_source": "Creek Stewart",
+      "isbn": "978-1507217368",
+      "age_band": "12-18",
+      "covers_levels": [
+        "2.0",
+        "3.0",
+        "4.0"
+      ],
+      "duration_or_scope": "Utility Control & Home Readiness section (~20 pages)",
+      "co_review_recommended": false,
+      "notes": "Clear illustrated reference on water, electrical, and gas shutoff valves, tools, and labeling."
+    }
+  ]
+}

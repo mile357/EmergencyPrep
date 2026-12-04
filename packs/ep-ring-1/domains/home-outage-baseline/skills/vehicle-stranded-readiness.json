@@ -1,0 +1,72 @@
+{
+  "id": "home-outage-baseline.vehicle-stranded-readiness",
+  "domain_id": "home-outage-baseline",
+  "name": "Seasonal Vehicle & Transit Stranding Readiness",
+  "summary": "Prepare for getting stranded away from home in severe heat, winter cold, or gridlocked traffic—with full parity for drivers and car-free transit commuters.",
+  "order": 5,
+  "skill_type": "capability",
+  "unlock_rules": {
+    "all_of": [
+      {
+        "type": "skill_min",
+        "skill_id": "home-outage-baseline.blackout-co-fire-safety",
+        "min_level": 2.0
+      }
+    ]
+  },
+  "scale": {
+    "2.0": {
+      "label": "Foundational Knowledge",
+      "criteria": [
+        "Explains why keeping a vehicle tank at or above half-full (or EV battery buffered before severe weather) protects both evacuation range and emergency heat/cooling.",
+        "States the vehicle carbon-monoxide rule during snowstorms: clear the exhaust tailpipe completely before idling, run the engine only briefly (e.g., ~10 minutes per hour) for warmth with a downwind window cracked slightly, and stay with the vehicle for visibility.",
+        "Lists seasonal adjustments for stranded travel in both extreme cold (warm blankets, hats/gloves, traction aid, ice scraper) and extreme heat (extra drinking water, sunshade/hat, electrolytes, never leaving children or pets in a parked car)."
+      ]
+    },
+    "3.0": {
+      "label": "Independent Mastery (Target — Driver or Car-Free Track, Zero Safety Violations)",
+      "criteria": [
+        "Driver Track: Stages a compact seasonal stranding bin in the vehicle from household or low-cost items (drinking water, non-perishable snacks, flashlight, phone cable, blanket/layers or sunshade/electrolytes matching the current season, basic first-aid items) and performs a physical walkthrough of the exhaust tailpipe clearance check and safe-idling routine.",
+        "OR Car-Free / Transit Commuter Track: Stages a lightweight daily/commute stranded-away-from-home pouch (water bottle, calorie bar, compact rain/cold layer or sun hat, backup phone battery, small cash, printed emergency card) and maps two safe walking routes home from work or school.",
+        "Adds a seasonal swap reminder (spring heat swap / autumn winter swap) to the household calendar so stored water does not freeze-burst or bake in summer heat."
+      ]
+    },
+    "4.0": {
+      "label": "Above & Beyond (Complete at least one)",
+      "criteria": [
+        "Walks a realistic commuter-separation scenario (such as a regional transit shutdown or ice storm 5 miles from home) timing a safe route or rendezvous plan with a designated pickup contact.",
+        "Helps a new teen driver or household member outfit their vehicle bin or commuter pouch using a clear, non-nagging checklist."
+      ]
+    }
+  },
+  "resources": [
+    {
+      "title": "Car Safety & Emergency Vehicle Kit",
+      "type": "guide",
+      "author_or_source": "Ready.gov (FEMA)",
+      "url": "https://www.ready.gov/car",
+      "age_band": "all-ages",
+      "covers_levels": [
+        "2.0",
+        "3.0"
+      ],
+      "duration_or_scope": "8 min guide",
+      "co_review_recommended": false,
+      "notes": "Lists essential seasonal vehicle kit supplies, half-tank discipline, and safe stranded-car habits."
+    },
+    {
+      "title": "Highway & Travel Emergency Safety",
+      "type": "guide",
+      "author_or_source": "American Red Cross",
+      "url": "https://www.redcross.org/get-help/how-to-prepare-for-emergencies/types-of-emergencies/highway-safety.html",
+      "age_band": "all-ages",
+      "covers_levels": [
+        "2.0",
+        "3.0"
+      ],
+      "duration_or_scope": "10 min travel safety guide",
+      "co_review_recommended": false,
+      "notes": "Covers staying with your vehicle in storms, tailpipe carbon-monoxide safety, and seasonal travel readiness."
+    }
+  ]
+}

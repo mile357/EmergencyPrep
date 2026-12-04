@@ -1,0 +1,65 @@
+{
+  "id": "community-mutual-aid.neighbor-readiness-mapping",
+  "domain_id": "community-mutual-aid",
+  "name": "Map Your Neighborhood & Neighbor Check-Ins",
+  "summary": "Build light, respectful neighbor connections and OK/HELP window signage so your block or apartment floor can check on isolated residents calmly when networks are down.",
+  "order": 1,
+  "skill_type": "capability",
+  "unlock_rules": null,
+  "scale": {
+    "2.0": {
+      "label": "Foundational Knowledge",
+      "criteria": [
+        "Explains why immediate neighbors or apartment-floor peers are consistently the true 'first responders' during regional disruptions—especially when roads, cell towers, or EMS are delayed.",
+        "Explains the Map Your Neighborhood (MYN) high-contrast window-sign system ('OK' in a street-facing window means everyone inside is safe; 'HELP' signals an urgent need without wasting precious checking time on safe doors).",
+        "Explains respectful privacy and safety norms for neighbor check-ins: build light everyday acquaintance before a crisis, never pry into private finances or personal stockpiles, and always check on isolated or elderly neighbors in pairs if conditions are hazardous."
+      ]
+    },
+    "3.0": {
+      "label": "Independent Mastery (Target — Artifact & Respectful Action)",
+      "criteria": [
+        "Builds a lightweight, privacy-respecting Neighbor Contact Card covering 3–5 immediate neighbors or apartment-hallway peers (names and phone numbers gathered naturally through friendly everyday conversation, plus noting any isolated/elderly neighbors who might appreciate a quick knock during an outage).",
+        "Prints or hand-draws high-contrast, double-sided 'OK' / 'HELP' window signs (large bold letters readable from the street or hallway) and stores them with painter's tape inside the emergency binder.",
+        "Notes the nearest shared neighborhood landmark or apartment-lobby bulletin spot where neighbors can leave chalk/paper updates if cell service is out."
+      ]
+    },
+    "4.0": {
+      "label": "Above & Beyond (Complete at least one)",
+      "criteria": [
+        "Shares printable OK/HELP window signs or an opt-in block/floor contact card with 3+ neighbors over coffee or a friendly porch chat—strictly opt-in with zero pressure or alarmism.",
+        "Coaches a household member or teen on safe, respectful welfare check-ins for an elderly neighbor (knocking gently, checking room temperature and drinking water, and knowing when to escalate to 911 or family contacts)."
+      ]
+    }
+  },
+  "resources": [
+    {
+      "title": "Map Your Neighborhood (MYN) — Official Training Series",
+      "type": "video",
+      "author_or_source": "Washington State Emergency Management Division",
+      "url": "https://mil.wa.gov/map-your-neighborhood",
+      "age_band": "all-ages",
+      "covers_levels": [
+        "2.0",
+        "3.0",
+        "4.0"
+      ],
+      "duration_or_scope": "15 min video playlist",
+      "co_review_recommended": false,
+      "notes": "Official Washington EMD walkthrough of neighbor check-ins, OK/HELP signage, and calm block-level coordination."
+    },
+    {
+      "title": "A Paradise Built in Hell: The Extraordinary Communities That Arise in Disaster",
+      "type": "book",
+      "author_or_source": "Rebecca Solnit",
+      "isbn": "978-0143118077",
+      "age_band": "12-18",
+      "covers_levels": [
+        "2.0",
+        "4.0"
+      ],
+      "duration_or_scope": "Introduction & Ch. 1 (~40 pages)",
+      "co_review_recommended": false,
+      "notes": "Evidence-rich historical counter to panic myths, showing how ordinary neighbors reliably cooperate in crises."
+    }
+  ]
+}

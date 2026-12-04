@@ -1,0 +1,20 @@
+{
+  "id": "food-offgrid-cooking",
+  "name": "2-Week Food & Off-Grid Cooking",
+  "short_name": "Food & Cooking",
+  "ring": 2,
+  "order": 4,
+  "icon": "food-offgrid-cooking",
+  "accent_hint": "#65A30D",
+  "description": "Build a rotating deep pantry your family actually enjoys eating, prepare zero-grid meals safely for houses or apartments, and stretch water and fuel.",
+  "unlock_rules": {
+    "all_of": [
+      {
+        "type": "skill_min",
+        "skill_id": "home-outage-baseline.blackout-food-triage",
+        "min_level": 2.0,
+        "soft": true
+      }
+    ]
+  }
+}

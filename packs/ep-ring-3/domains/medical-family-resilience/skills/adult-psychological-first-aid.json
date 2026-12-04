@@ -1,0 +1,79 @@
+{
+  "id": "medical-family-resilience.adult-psychological-first-aid",
+  "domain_id": "medical-family-resilience",
+  "name": "Psychological First Aid & Caregiver Pacing",
+  "summary": "Keep yourself and other adults steady during prolonged uncertainty using evidence-based Psychological First Aid (Look–Listen–Link) and sustainable caregiver pacing.",
+  "order": 2,
+  "skill_type": "capability",
+  "unlock_rules": null,
+  "scale": {
+    "2.0": {
+      "label": "Foundational Knowledge",
+      "criteria": [
+        "Explains the core Psychological First Aid (PFA) actions (Look for immediate safety and distress, Listen calmly without pressuring someone to relive trauma or offering toxic positivity, and Link to practical next steps, loved ones, or professional support).",
+        "Identifies common normal stress reactions during a multi-day service outage (irritability, decision fatigue, sleep disruption, rumination, numbness) and practical grounding/de-escalation tools.",
+        "Explains the 'bridge, not therapist' boundary and identifies escalation signs requiring professional crisis support (988 Suicide & Crisis Lifeline, SAMHSA Disaster Distress Helpline, or 911)."
+      ]
+    },
+    "3.0": {
+      "label": "Independent Mastery (Target — Dry Run & Caregiver Card)",
+      "criteria": [
+        "Walks through two realistic multi-day outage stress scenarios (such as an exhausted spouse overwhelmed on Day 5 or a distressed neighbor without power) applying PFA Look–Listen–Link and Active Listening with zero lecturing, dismissing, or forced cheerfulness.",
+        "Drafts a 1-page Caregiver Pacing & Stress-Reset Card covering hydration/meal reminders, deliberate breaks from rumor/radio loops, alternating rest shifts (or solo quiet-reset rituals), and exact 988 / SAMHSA helpline numbers.",
+        "Practices one 2-minute physical grounding technique (such as slow box breathing or 5-4-3-2-1 sensory orienting) and identifies when to pause non-urgent decisions until rested."
+      ]
+    },
+    "4.0": {
+      "label": "Above & Beyond (Complete at least one)",
+      "criteria": [
+        "Facilitates a calm peacetime check-in with a partner, adult family member, or close buddy to share each person's early stress cues ('how you can tell I'm hitting decision fatigue and what actually helps me reset') using I-Messages.",
+        "Coaches a late teen or adult peer through the Look–Listen–Link framework and the 'bridge, not therapist' boundary using descriptive, non-judgmental feedback."
+      ]
+    }
+  },
+  "resources": [
+    {
+      "title": "About Psychological First Aid (PFA)",
+      "type": "guide",
+      "author_or_source": "National Child Traumatic Stress Network (NCTSN)",
+      "url": "https://www.nctsn.org/treatments-and-practices/psychological-first-aid-and-skills-for-psychological-recovery/about-pfa",
+      "age_band": "12-18",
+      "covers_levels": [
+        "2.0",
+        "3.0",
+        "4.0"
+      ],
+      "duration_or_scope": "15 min evidence-based PFA guide",
+      "co_review_recommended": false,
+      "notes": "Gold-standard modular Psychological First Aid framework developed with the National Center for PTSD."
+    },
+    {
+      "title": "Recovering Emotionally After a Disaster",
+      "type": "guide",
+      "author_or_source": "American Red Cross",
+      "url": "https://www.redcross.org/get-help/disaster-relief-and-recovery-services/recovering-emotionally.html",
+      "age_band": "all-ages",
+      "covers_levels": [
+        "2.0",
+        "3.0"
+      ],
+      "duration_or_scope": "10 min guide",
+      "co_review_recommended": false,
+      "notes": "Plain-language guide to normal disaster stress reactions, caregiver self-care, and recognizing when to reach out for help."
+    },
+    {
+      "title": "Disaster Distress Helpline & 988 Lifeline",
+      "type": "guide",
+      "author_or_source": "SAMHSA",
+      "url": "https://www.samhsa.gov/find-help/helplines/disaster-distress-helpline",
+      "age_band": "all-ages",
+      "covers_levels": [
+        "2.0",
+        "3.0"
+      ],
+      "duration_or_scope": "5 min crisis-support reference",
+      "co_review_recommended": false,
+      "notes": "24/7 multilingual crisis counseling resource specifically dedicated to disaster and outage emotional distress."
+    }
+  ]
+}

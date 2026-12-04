@@ -1,0 +1,78 @@
+{
+  "id": "community-mutual-aid.mutual-aid-interconnection",
+  "domain_id": "community-mutual-aid",
+  "name": "Plugging Into Community Mutual Aid Safely",
+  "summary": "Connect smoothly into existing neighborhood, civic, school, and faith mutual-aid networks if a disruption stretches past two weeks—without trying to build an organization from scratch.",
+  "order": 4,
+  "skill_type": "capability",
+  "unlock_rules": {
+    "all_of": [
+      {
+        "type": "skill_min",
+        "skill_id": "community-mutual-aid.neighbor-readiness-mapping",
+        "min_level": 2.0
+      },
+      {
+        "type": "skill_min",
+        "skill_id": "community-mutual-aid.official-relief-navigation",
+        "min_level": 2.0
+      }
+    ]
+  },
+  "scale": {
+    "2.0": {
+      "label": "Foundational Knowledge",
+      "criteria": [
+        "Distinguishes community mutual aid (reciprocal, neighbor-to-neighbor solidarity where households both give and receive help cleanly without stigma) from formal emergency agencies—and explains why plugging into existing civic, school, faith, or CERT-affiliated networks beats improvising alone.",
+        "Explains healthy personal boundaries when offering or accepting mutual aid (protecting your own household's core 14-day safety baseline first, communicating clear time/resource limits politely, and never over-promising under fatigue).",
+        "Identifies core safety hygiene when sharing goods or skills in an outage (sharing factory-sealed food/water, labeling allergens clearly, meeting in visible public spots with unfamiliar groups, and verifying local CERT/volunteer credentialing before entering damaged structures)."
+      ]
+    },
+    "3.0": {
+      "label": "Independent Mastery (Target — Local Network Map & Boundary Plan)",
+      "criteria": [
+        "Identifies 2–3 real, active local community anchors already operating in their area (such as a neighborhood association, local food pantry, PTA/school network, faith community, tool library, or municipal CERT chapter) and adds their offline locations and contacts to the household binder.",
+        "Writes a brief, balanced 'Give & Ask' Household Mutual-Aid Card noting two practical strengths/surpluses the household could share safely (such as phone charging, translation, spare unopened pantry goods, or checking on a neighbor) AND clear criteria for asking for help early before reserves hit zero.",
+        "Reviews allergen/sealed-item sharing hygiene and personal boundary guidelines with household co-leaders."
+      ]
+    },
+    "4.0": {
+      "label": "Above & Beyond (Complete at least one)",
+      "criteria": [
+        "Attends one peacetime community readiness workshop, local CERT orientation, or neighborhood pantry volunteer shift to establish real-world familiarity before a disruption ever occurs.",
+        "Coaches a late teen or adult peer on asking for and offering mutual aid cleanly with zero shame, clear personal boundaries, and safe food/water sharing norms."
+      ]
+    }
+  },
+  "resources": [
+    {
+      "title": "Get Involved — Community Preparedness & Local Networks",
+      "type": "guide",
+      "author_or_source": "Ready.gov (FEMA)",
+      "url": "https://www.ready.gov/get-involved",
+      "age_band": "all-ages",
+      "covers_levels": [
+        "2.0",
+        "3.0",
+        "4.0"
+      ],
+      "duration_or_scope": "10 min community guide",
+      "co_review_recommended": false,
+      "notes": "Overview of plugging into existing local preparedness groups, CERT chapters, and volunteer networks."
+    },
+    {
+      "title": "A Paradise Built in Hell: The Extraordinary Communities That Arise in Disaster",
+      "type": "book",
+      "author_or_source": "Rebecca Solnit",
+      "isbn": "978-0143118077",
+      "age_band": "12-18",
+      "covers_levels": [
+        "2.0",
+        "4.0"
+      ],
+      "duration_or_scope": "Community Mutual Aid case studies (~35 pages)",
+      "co_review_recommended": false,
+      "notes": "Illuminates how everyday civic solidarity works in extended disruptions and why mutual aid outperforms isolation."
+    }
+  ]
+}

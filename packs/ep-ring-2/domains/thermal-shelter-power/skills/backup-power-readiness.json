@@ -1,0 +1,65 @@
+{
+  "id": "thermal-shelter-power.backup-power-readiness",
+  "domain_id": "thermal-shelter-power",
+  "name": "Backup Power Budgeting, Batteries & Generators",
+  "summary": "Budget Watt-hours for essential devices cleanly—with an apartment-safe battery/solar track AND a homeowner outdoor generator safety walkthrough.",
+  "order": 3,
+  "skill_type": "capability",
+  "unlock_rules": null,
+  "scale": {
+    "2.0": {
+      "label": "Foundational Knowledge",
+      "criteria": [
+        "Calculates basic Watt-hour (Wh) power budgets (Watts x Hours = Wh; factoring ~15%–20% inverter loss for AC outlets vs. efficient DC/USB charging) and prioritizes Tier 1 loads (medical devices, phones/radio, LED lighting) over power-hungry resistive heaters or hair dryers.",
+        "Explains indoor-safe battery power banks and LiFePO4/lithium portable power stations (zero exhaust, safe indoors, rechargeable via wall/car/portable solar panels, stored at manufacturer-recommended charge).",
+        "States lethal portable-generator rules: operate strictly outdoors >=20 feet from windows/doors/vents pointing exhaust downwind, keep dry under an open-sided canopy (never in a garage), NEVER backfeed through a wall outlet ('suicide cord' electrocutes utility linemen), use heavy-gauge outdoor-rated cords or a licensed transfer switch, and cool engine before refueling."
+      ]
+    },
+    "3.0": {
+      "label": "Independent Mastery (Target — Battery/Apartment OR Generator Track, Zero Safety Violations)",
+      "criteria": [
+        "Creates a 1-page Prioritized Household Power Budget listing actual Watt/mAh demands for Tier 1 (medical, comms, LED lights), Tier 2 (battery fan, fridge/freezer cycles), and Tier 3 (morale) loads.",
+        "Battery / Apartment Track: Charges a phone power bank or portable battery station, runs a real Tier 1 load test (such as charging a phone + running a USB fan, LED lantern, or NOAA radio; plus checking sunny-window/balcony portable solar recharge if owned), and logs actual runtime vs. calculated budget.",
+        "OR Homeowner Generator Track: Performs a hands-off physical walkthrough of the generator's exact >=20-ft outdoor staging spot, wind-exhaust direction, heavy-gauge outdoor cord or transfer-switch hookup, outdoor fuel-can storage with stabilizer date, and battery CO alarm verification—WITHOUT hazardous backfeeding."
+      ]
+    },
+    "4.0": {
+      "label": "Above & Beyond (Complete at least one)",
+      "criteria": [
+        "Measures actual Watt draws of 3–4 key household devices (using a plug-in watt meter or nameplate labels) to calculate exact 72-hour and 14-day recharge plans (car 12V, solar panel, or timed generator cycles).",
+        "Guides another household member through the power-priority sheet and safe battery/generator startup-and-shutdown checklist using clear, jargon-free coaching."
+      ]
+    }
+  },
+  "resources": [
+    {
+      "title": "Power Outages — Generator & Backup Power Safety",
+      "type": "guide",
+      "author_or_source": "Ready.gov (FEMA)",
+      "url": "https://www.ready.gov/power-outages",
+      "age_band": "all-ages",
+      "covers_levels": [
+        "2.0",
+        "3.0"
+      ],
+      "duration_or_scope": "10 min action guide",
+      "co_review_recommended": false,
+      "notes": "Covers outdoor 20-foot generator clearance, avoiding wall-outlet backfeeding, and planning backup power for essentials."
+    },
+    {
+      "title": "The Disaster-Ready Home: A Step-by-Step Emergency Preparedness Manual for Sheltering in Place",
+      "type": "book",
+      "author_or_source": "Creek Stewart",
+      "isbn": "978-1507217368",
+      "age_band": "12-18",
+      "covers_levels": [
+        "2.0",
+        "3.0",
+        "4.0"
+      ],
+      "duration_or_scope": "Off-Grid Power & Generators chapter (~25 pages)",
+      "co_review_recommended": false,
+      "notes": "Clear Watt-hour math examples comparing USB power banks, solar battery stations, and safe outdoor generators."
+    }
+  ]
+}

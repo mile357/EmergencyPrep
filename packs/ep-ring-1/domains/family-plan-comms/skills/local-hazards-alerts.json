@@ -1,0 +1,65 @@
+{
+  "id": "family-plan-comms.local-hazards-alerts",
+  "domain_id": "family-plan-comms",
+  "name": "Local Hazard Profile & Official Alerts",
+  "summary": "Identify the top disruptions likely in your area—including seasonal heat and cold—and wire up redundant official alerts before cell or internet service drops.",
+  "order": 1,
+  "skill_type": "capability",
+  "unlock_rules": null,
+  "scale": {
+    "2.0": {
+      "label": "Foundational Knowledge",
+      "criteria": [
+        "Explains the 2x4 preparedness framework (2 minutes, 2 hours, 2 days, 2 weeks) and how essential-service interruptions affect water, power, food, and communications.",
+        "Distinguishes an official Weather Watch (conditions are favorable—prepare) from a Warning (hazard is imminent or occurring—take protective action now).",
+        "Identifies at least three redundant alert pathways that do not depend on home broadband (Wireless Emergency Alerts, NOAA Weather Radio, and local AM/FM broadcast stations)."
+      ]
+    },
+    "3.0": {
+      "label": "Independent Mastery (Target — Zero-Purchase Launchpad)",
+      "criteria": [
+        "Verifies that Wireless Emergency Alerts (WEA) and at least one local county/city alert feed are enabled on household phones with zero new purchases.",
+        "Profiles the household's top three local disruption risks (explicitly including both seasonal extreme heat and extreme cold contingencies) and notes housing-specific factors for their house or apartment.",
+        "Prints or hand-writes a 1-page offline Alert & Radio Station card listing the local NOAA Weather Radio frequency, two local AM/FM news stations, and county emergency management contact numbers, posted in an accessible household spot."
+      ]
+    },
+    "4.0": {
+      "label": "Above & Beyond (Complete at least one)",
+      "criteria": [
+        "Creates a tailored hazard-and-alert briefing for a second location your household frequents (such as a workplace, school district, or regular travel route) with clear watch-vs.-warning action triggers.",
+        "Guides another household member or neighbor through enabling phone WEA alerts and identifying their local NOAA/AM-FM stations using calm, collaborative coaching."
+      ]
+    }
+  },
+  "resources": [
+    {
+      "title": "Emergency Alerts — WEA, EAS & NOAA Weather Radio",
+      "type": "guide",
+      "author_or_source": "Ready.gov (FEMA)",
+      "url": "https://www.ready.gov/alerts",
+      "age_band": "all-ages",
+      "covers_levels": [
+        "2.0",
+        "3.0"
+      ],
+      "duration_or_scope": "10 min action guide",
+      "co_review_recommended": false,
+      "notes": "Explains Wireless Emergency Alerts, NOAA Weather Radio, and local alert sign-ups in plain language."
+    },
+    {
+      "title": "Be 2 Weeks Ready — Household Preparedness Program",
+      "type": "guide",
+      "author_or_source": "Oregon Department of Emergency Management (ODEM)",
+      "url": "https://www.oregon.gov/oem/hazardsprep/pages/2-weeks-ready.aspx",
+      "age_band": "all-ages",
+      "covers_levels": [
+        "2.0",
+        "3.0",
+        "4.0"
+      ],
+      "duration_or_scope": "15 min overview & toolkit",
+      "co_review_recommended": false,
+      "notes": "Introduces the calm, incremental 14-day household self-reliance model and step-by-step planning approach."
+    }
+  ]
+}

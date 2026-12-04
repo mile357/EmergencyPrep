@@ -1,0 +1,19 @@
+{
+  "id": "ep-ring-1",
+  "name": "Emergency Preparedness · 72-Hour Baseline (Ring 1)",
+  "version": "1.0.0",
+  "description": "Calm, practical 72-hour household readiness foundations: family communications, local alerts, utility shutoff walkthroughs, blackout safety, and zero-purchase Day-1 launchpad skills.",
+  "author": "EmergencyPrep",
+  "tree_id": "emergency-prep",
+  "tree_name": "Emergency Preparedness",
+  "tree_description": "Calm, practical 1–2 week household readiness for late teens and adults — covering water, food, sanitation, extreme heat and cold, backup power, family mental steadiness, and community mutual aid (renter and homeowner parity; designed for horizontal household co-leadership; pairs optionally with LifeCurriculum's First Aid & Outdoors trees).",
+  "ring_horizon_label": "Resilience Domains Ahead",
+  "ring_titles": {
+    "1": "RING 1 · 72-HOUR BASELINE",
+    "2": "RING 2 · 2-WEEK HOUSEHOLD SYSTEMS",
+    "3": "RING 3 · EXTENDED RESILIENCE & MUTUAL AID"
+  },
+  "source_repo": "https://github.com/mile357/EmergencyPrep",
+  "source_branch": "main",
+  "source_path": "packs/ep-ring-1"
+}

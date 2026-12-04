@@ -1,0 +1,64 @@
+{
+  "id": "medical-family-resilience.supporting-kids-in-disruption",
+  "domain_id": "medical-family-resilience",
+  "name": "Supporting Kids Through Prolonged Outages",
+  "summary": "Help children feel safe, informed, and grounded across a multi-day power or internet outage using honest age-appropriate language, daily rhythms, and screen-free play.",
+  "order": 3,
+  "skill_type": "capability",
+  "unlock_rules": null,
+  "scale": {
+    "2.0": {
+      "label": "Foundational Knowledge",
+      "criteria": [
+        "Explains how to talk to children of different ages during an outage: give brief, truthful facts matched to their questions, emphasize concrete safety plans and helpers, limit repetitive alarming news broadcasts, and never make false promises you cannot guarantee.",
+        "Explains why preserving predictable daily anchors (mealtimes, outdoor/indoor movement, quiet reading, familiar bedtime rituals) reduces child anxiety and behavioral regression during multi-day disruptions.",
+        "Identifies practical ways to give kids safe, age-appropriate agency (small helpful roles like flashlight checker or story picker) paired with zero-power comfort and play supplies."
+      ]
+    },
+    "3.0": {
+      "label": "Independent Mastery (Target — Scripts, Rhythm Card & Zero-Cost Kit)",
+      "criteria": [
+        "Writes two brief, reassuring outage explanation scripts (one for a young child ~4–8 and one for an older child/tween ~9–13) combining calm honesty, concrete safety actions, and open invitation for questions—with zero fear-mongering.",
+        "Designs a 1-page Daily Outage Rhythm Card anchoring morning, midday movement/play, quiet rest, helpful mini-roles, and familiar bedtime transitions without screens.",
+        "Stages a compact, zero-to-low-cost screen-free comfort and activity kit from items already at home (card/board games, sketchbook/pencils, favorite books, small lantern, comfort item, or audiobooks pre-downloaded offline)."
+      ]
+    },
+    "4.0": {
+      "label": "Above & Beyond (Complete at least one)",
+      "criteria": [
+        "Runs a fun, low-key 'cozy screen-free evening' at home using the staged activity kit and lantern lighting, gathering kids' or family feedback on what kept morale highest.",
+        "Shares the kid-reassurance framework and activity-kit template with another parent, babysitter, or teen sibling using collaborative, respectful coaching."
+      ]
+    }
+  },
+  "resources": [
+    {
+      "title": "Coping With Disaster — Helping Children & Families",
+      "type": "guide",
+      "author_or_source": "Ready.gov (FEMA)",
+      "url": "https://www.ready.gov/coping-disaster",
+      "age_band": "all-ages",
+      "covers_levels": [
+        "2.0",
+        "3.0"
+      ],
+      "duration_or_scope": "10 min family guide",
+      "co_review_recommended": false,
+      "notes": "Evidence-based advice on reassuring kids honestly, maintaining daily routines, and limiting stressful news loops."
+    },
+    {
+      "title": "Prepare Your Family — Kid-Friendly Planning",
+      "type": "guide",
+      "author_or_source": "Ready.gov (FEMA)",
+      "url": "https://www.ready.gov/kids/prepare-your-family",
+      "age_band": "all-ages",
+      "covers_levels": [
+        "2.0",
+        "3.0"
+      ],
+      "duration_or_scope": "10 min guide",
+      "co_review_recommended": false,
+      "notes": "Practical ways to involve children in calm readiness and comfort-kit packing without sparking anxiety."
+    }
+  ]
+}

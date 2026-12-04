@@ -1,0 +1,79 @@
+{
+  "id": "thermal-shelter-power.extreme-heat-passive-cooling",
+  "domain_id": "thermal-shelter-power",
+  "name": "Extreme Heat Passive Cooling & Triggers",
+  "summary": "Keep indoor temperatures survivable during a summer blackout using solar-gain blocking, night-flush airflow, evaporative cooling, and objective cooling-center triggers.",
+  "order": 2,
+  "skill_type": "capability",
+  "unlock_rules": null,
+  "scale": {
+    "2.0": {
+      "label": "Foundational Knowledge",
+      "criteria": [
+        "Explains passive cooling physics: blocking exterior/window solar heat gain before sunlight enters, sealing windows when outdoor air exceeds indoor temperature, and using night-flush cross-ventilation once outdoor air cools below indoor air.",
+        "Explains evaporative cooling mechanics (wet cloths on neck/wrists/axillae + airflow from a battery fan) AND the wet-bulb/high-humidity limit (when humidity is very high or indoor temp climbs above ~95°F, fans alone can worsen heat strain and moving to air conditioning becomes mandatory).",
+        "Contrasts early heat exhaustion (heavy sweating, weakness, dizziness, nausea) from life-threatening heatstroke (confusion, slurred speech, fainting, hot/flushed skin—call 911 and cool immediately) and explains elevated risks for kids, older adults, and people on heat-sensitive medications."
+      ]
+    },
+    "3.0": {
+      "label": "Independent Mastery (Target — Measurable Peacetime Dry Run & Artifact)",
+      "criteria": [
+        "Runs a peacetime passive-cooling dry run in their house or apartment: blocks direct solar gain on sun-facing windows (reflective shade, white sheets, or insulated blinds), maps cross-ventilation airflow paths, and tests wet-cloth + battery-fan evaporative cooling.",
+        "Uses a thermometer (and hygrometer/weather app humidity check if available) to log temperature difference between a shaded/cooled room and an unshaded room or baseline—confirming measurable passive-cooling efficacy even outside a heatwave.",
+        "Prints a 1-page Extreme Heat Action Card listing indoor temperature/heat-index evacuation triggers, hydration/electrolyte reminders, and the two nearest air-conditioned cooling centers (library, community center, or relative's home)."
+      ]
+    },
+    "4.0": {
+      "label": "Above & Beyond (Complete at least one)",
+      "criteria": [
+        "Maps the thermal profile of their entire home or apartment over a warm afternoon (measuring coolest lower-level or north-facing room vs. hottest sun-exposed room) to designate the optimal summer shelter room.",
+        "Walks another adult or teen through recognizing heat exhaustion vs. heatstroke red flags and demonstrates rapid evaporative wet-towel cooling techniques."
+      ]
+    }
+  },
+  "resources": [
+    {
+      "title": "Extreme Heat Safety & Cooling Strategies",
+      "type": "guide",
+      "author_or_source": "Ready.gov (FEMA)",
+      "url": "https://www.ready.gov/heat",
+      "age_band": "all-ages",
+      "covers_levels": [
+        "2.0",
+        "3.0"
+      ],
+      "duration_or_scope": "10 min action guide",
+      "co_review_recommended": false,
+      "notes": "Federal guide to blocking indoor heat gain, hydration, cooling centers, and heat-illness warning signs."
+    },
+    {
+      "title": "Heat Safety — Heat Index & Vulnerable Groups",
+      "type": "guide",
+      "author_or_source": "National Weather Service (NOAA)",
+      "url": "https://www.weather.gov/safety/heat",
+      "age_band": "all-ages",
+      "covers_levels": [
+        "2.0",
+        "3.0",
+        "4.0"
+      ],
+      "duration_or_scope": "10 min weather safety guide",
+      "co_review_recommended": false,
+      "notes": "Explains heat index, humidity limits on sweating/evaporative cooling, and protecting children and older adults."
+    },
+    {
+      "title": "Extreme Heat Safety Checklist",
+      "type": "guide",
+      "author_or_source": "American Red Cross",
+      "url": "https://www.redcross.org/get-help/how-to-prepare-for-emergencies/types-of-emergencies/extreme-heat-safety.html",
+      "age_band": "all-ages",
+      "covers_levels": [
+        "2.0",
+        "3.0"
+      ],
+      "duration_or_scope": "8 min checklist",
+      "co_review_recommended": false,
+      "notes": "Clear symptom comparison for heat exhaustion vs. heatstroke plus practical home cooling actions."
+    }
+  ]
+}

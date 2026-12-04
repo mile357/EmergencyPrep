@@ -1,0 +1,78 @@
+{
+  "id": "home-outage-baseline.readiness-audit-cadence",
+  "domain_id": "home-outage-baseline",
+  "name": "Baseline Readiness Audit & Maintenance Anchors",
+  "summary": "Take an honest, low-stress snapshot of your current household readiness and anchor twice-yearly maintenance to natural calendar cues so supplies stay fresh.",
+  "order": 6,
+  "skill_type": "capability",
+  "unlock_rules": {
+    "all_of": [
+      {
+        "type": "skill_min",
+        "skill_id": "home-outage-baseline.utility-shutoff-mapping",
+        "min_level": 2.0
+      },
+      {
+        "type": "skill_min",
+        "skill_id": "home-outage-baseline.blackout-food-triage",
+        "min_level": 2.0
+      }
+    ]
+  },
+  "scale": {
+    "2.0": {
+      "label": "Foundational Knowledge",
+      "criteria": [
+        "Explains how incremental preparedness (adding 1–2 small items or tasks per month) beats all-or-nothing panic buying on both budget and long-term follow-through.",
+        "Identifies which household readiness items degrade and require periodic checks (stored tap water every 6 months, backup power bank charge, alkaline batteries, prescription/OTC expiration dates, and growing children's seasonal clothing sizes).",
+        "Explains how natural calendar anchors (such as spring/fall clock changes or seasonal bill dates) reduce prospective-memory load compared to relying on willpower."
+      ]
+    },
+    "3.0": {
+      "label": "Independent Mastery (Target)",
+      "criteria": [
+        "Completes one honest 1-page baseline household audit scoring current 72-hour vs. 2-week readiness across six pillars: water, food, sanitation, thermal/power, medical/kids, and documents/comms.",
+        "Selects the top three affordable, highest-impact gaps to close next using the incremental 2x4 approach (setting a calm, realistic household budget).",
+        "Installs two recurring twice-yearly calendar reminders (e.g., March and November clock changes) linked to a 15-minute Refresh Checklist (top off power banks, test smoke/CO alarms, check water/food dates, swap heat/cold car gear)."
+      ]
+    },
+    "4.0": {
+      "label": "Above & Beyond (Complete at least one)",
+      "criteria": [
+        "Builds a clean 12-month 'Prepare in a Year' micro-action sheet tailored to their household budget (one small 15-minute action per month) and completes Month 1.",
+        "Facilitates a calm, collaborative 15-minute baseline audit with a partner, roommate, or adult family member using Method III prioritization so both voices shape the top three upgrades."
+      ]
+    }
+  },
+  "resources": [
+    {
+      "title": "Personal & Household Preparedness — Prepare in a Year",
+      "type": "guide",
+      "author_or_source": "Washington State Emergency Management Division",
+      "url": "https://mil.wa.gov/preparedness",
+      "age_band": "all-ages",
+      "covers_levels": [
+        "2.0",
+        "3.0",
+        "4.0"
+      ],
+      "duration_or_scope": "15 min incremental planning portal",
+      "co_review_recommended": false,
+      "notes": "Showcases the realistic month-by-month Prepare in a Year model for steadily building 2-week household readiness."
+    },
+    {
+      "title": "Survival Kit Supplies & Maintenance Checklist",
+      "type": "guide",
+      "author_or_source": "American Red Cross",
+      "url": "https://www.redcross.org/get-help/how-to-prepare-for-emergencies/survival-kit-supplies.html",
+      "age_band": "all-ages",
+      "covers_levels": [
+        "2.0",
+        "3.0"
+      ],
+      "duration_or_scope": "10 min checklist",
+      "co_review_recommended": false,
+      "notes": "Clear baseline checklist for auditing 3-day grab kits vs. 2-week stay-at-home supplies and scheduling updates."
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "id": "home-outage-baseline",
+  "name": "Home Outage & Hazard Baseline",
+  "short_name": "Outage Basics",
+  "ring": 1,
+  "order": 2,
+  "icon": "home-outage-baseline",
+  "accent_hint": "#D97706",
+  "description": "Master essential home utility shutoffs, carbon monoxide and blackout lighting safety, fridge triage, and calm baseline audits for houses or apartments.",
+  "unlock_rules": null
+}

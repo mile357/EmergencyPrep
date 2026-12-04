@@ -1,0 +1,20 @@
+{
+  "id": "thermal-shelter-power",
+  "name": "Thermal Shelter & Backup Power",
+  "short_name": "Shelter & Power",
+  "ring": 2,
+  "order": 5,
+  "icon": "thermal-shelter-power",
+  "accent_hint": "#EA580C",
+  "description": "Keep your home habitable through multi-day extreme cold, extreme heat, and wildfire smoke while budgeting battery and generator power safely.",
+  "unlock_rules": {
+    "all_of": [
+      {
+        "type": "skill_min",
+        "skill_id": "home-outage-baseline.blackout-co-fire-safety",
+        "min_level": 2.0,
+        "soft": true
+      }
+    ]
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "id": "home-outage-baseline.home-hazard-securing",
+  "domain_id": "home-outage-baseline",
+  "name": "Securing Home & Outage Hazards",
+  "summary": "Spot and reduce preventable indoor injury hazards—dark-room trips, tipping furniture, chemical storage, and fire-extinguisher readiness—for both houses and rentals.",
+  "order": 4,
+  "skill_type": "capability",
+  "unlock_rules": {
+    "all_of": [
+      {
+        "type": "skill_min",
+        "skill_id": "home-outage-baseline.blackout-co-fire-safety",
+        "min_level": 2.0
+      }
+    ]
+  },
+  "scale": {
+    "2.0": {
+      "label": "Foundational Knowledge",
+      "criteria": [
+        "Identifies common indoor outage injury hazards: dark-room falls/broken glass near beds, heavy unsecured objects over sleeping areas, blocked exit paths, and incompatible household chemicals stored together.",
+        "Explains the PASS fire-extinguisher sequence (Pull pin, Aim low at base of fire, Squeeze handle, Sweep side to side) and when to evacuate immediately instead of fighting a spreading fire.",
+        "Explains safe storage rules for emergency fuels, batteries, and household bleach (cool, dry, ventilated, upright, away from heat/ignition and out of reach of children; never store gasoline inside living spaces)."
+      ]
+    },
+    "3.0": {
+      "label": "Independent Mastery (Target — Walkthrough & Quick Fixes, Zero Safety Violations)",
+      "criteria": [
+        "Completes a 15-minute room-by-room hazard walkthrough of the home or apartment, logging exit clearances, fall/tip risks near beds, and chemical/battery storage conditions.",
+        "Stages sturdy closed-toe shoes and a working flashlight beside beds (preventing dark-room cuts/injuries) and implements at least two concrete renter-safe hazard fixes (such as relocating heavy overhead items, clearing an exit corridor, or separating cleaning chemicals).",
+        "Physically locates the home or apartment hallway fire extinguisher, checks its pressure gauge and ABC rating, and performs a hands-off PASS dry-run walkthrough without discharging it."
+      ]
+    },
+    "4.0": {
+      "label": "Above & Beyond (Complete at least one)",
+      "criteria": [
+        "Implements non-structural anchoring or latch mitigation suited to their housing (such as wall-stud straps for tall bookcases for homeowners, or museum putty/low-shelf heavy-item redistribution for renters) and documents the updated room audit.",
+        "Guides a household member or teenager through the bedside shoe/light setup and hands-off fire-extinguisher gauge and PASS walkthrough."
+      ]
+    }
+  },
+  "resources": [
+    {
+      "title": "Home Fires — Extinguishers & Exit Readiness",
+      "type": "guide",
+      "author_or_source": "Ready.gov (FEMA)",
+      "url": "https://www.ready.gov/home-fires",
+      "age_band": "all-ages",
+      "covers_levels": [
+        "2.0",
+        "3.0"
+      ],
+      "duration_or_scope": "8 min guide",
+      "co_review_recommended": false,
+      "notes": "Covers home fire prevention, clear exit paths, and safe extinguisher decision-making."
+    },
+    {
+      "title": "Build a Kit — Essential Home Safety Tools",
+      "type": "guide",
+      "author_or_source": "Ready.gov (FEMA)",
+      "url": "https://www.ready.gov/kit",
+      "age_band": "all-ages",
+      "covers_levels": [
+        "2.0",
+        "3.0"
+      ],
+      "duration_or_scope": "10 min checklist",
+      "co_review_recommended": false,
+      "notes": "Baseline checklist for safe home tools, sturdy footwear, lighting, and dust/debris protection."
+    }
+  ]
+}

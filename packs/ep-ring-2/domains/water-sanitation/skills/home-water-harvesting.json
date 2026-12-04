@@ -1,0 +1,73 @@
+{
+  "id": "water-sanitation.home-water-harvesting",
+  "domain_id": "water-sanitation",
+  "name": "Harvesting Hidden Home Water Safely",
+  "summary": "Identify safe versus hazardous indoor water reserves and walk through harvesting water-heater or pre-filled tub supplies without damaging plumbing.",
+  "order": 4,
+  "skill_type": "capability",
+  "unlock_rules": {
+    "all_of": [
+      {
+        "type": "skill_min",
+        "skill_id": "water-sanitation.water-storage-math",
+        "min_level": 2.0
+      }
+    ]
+  },
+  "scale": {
+    "2.0": {
+      "label": "Foundational Knowledge",
+      "criteria": [
+        "Distinguishes safe emergency indoor water sources (hot-water heater tank, untreated toilet *tank*—never the bowl, melted ice cubes, liquids from canned vegetables/fruit) from unsafe sources (radiators, hot-water heating boilers, waterbeds, swimming pools/spas, or chemically treated toilet tanks).",
+        "Explains the mandatory safety sequence BEFORE draining a home water heater: turn off electrical breaker or gas pilot/control first (preventing burnt elements or fire), shut the cold-water inlet valve (blocking contaminated municipal backflow), open a top hot-water faucet to break vacuum, and flush sediment briefly before collecting.",
+        "Explains apartment-friendly pre-event water harvesting (sanitizing a bathtub or staging a food-grade bathtub liner before an incoming storm or anticipated outage) and why open tubs must be covered or treated before drinking."
+      ]
+    },
+    "3.0": {
+      "label": "Independent Mastery (Target — Physical Walkthrough, Zero Safety Violations)",
+      "criteria": [
+        "Homeowner / Accessible Heater Track: Physically locates the water heater's power breaker or gas control, cold-water inlet shutoff, and bottom drain valve plus a clean food-grade hose/pitcher, and performs a hands-off step-by-step physical walkthrough of the safe draining order WITHOUT actually draining the tank.",
+        "OR Apartment / No-Heater-Access Track: Audits the unit's clean pre-event reserve plan (verifying bathtub plug seal or food-grade tub liner + clean scoop pitcher, confirming toilet tanks contain zero chemical drop-in tablets, and logging building maintenance water-shutoff protocol).",
+        "Posts a 1-page 'Hidden Home Water' card near the water kit listing safe vs. unsafe sources and the exact heater/tub sequence so nobody acts from memory under stress."
+      ]
+    },
+    "4.0": {
+      "label": "Above & Beyond (Complete at least one)",
+      "criteria": [
+        "Checks and notes the exact gallon capacity of the home's water heater (or apartment tub/container reserve) and adds that emergency buffer cleanly into the household's 14-day water plan with clear treatment notes.",
+        "Walks another adult in the household through the safe water-heater shutoff/drain sequence (or apartment tub-fill plan) emphasizing why power/gas must be turned off first."
+      ]
+    }
+  },
+  "resources": [
+    {
+      "title": "Water Preparedness — Safe Indoor Emergency Sources",
+      "type": "guide",
+      "author_or_source": "Ready.gov (FEMA)",
+      "url": "https://www.ready.gov/water",
+      "age_band": "all-ages",
+      "covers_levels": [
+        "2.0",
+        "3.0"
+      ],
+      "duration_or_scope": "10 min guide",
+      "co_review_recommended": false,
+      "notes": "Lists safe vs. unsafe indoor emergency water sources including water heaters, untreated toilet tanks, and canned liquids."
+    },
+    {
+      "title": "The Disaster-Ready Home: A Step-by-Step Emergency Preparedness Manual for Sheltering in Place",
+      "type": "book",
+      "author_or_source": "Creek Stewart",
+      "isbn": "978-1507217368",
+      "age_band": "12-18",
+      "covers_levels": [
+        "2.0",
+        "3.0",
+        "4.0"
+      ],
+      "duration_or_scope": "Emergency Water Harvesting section (~15 pages)",
+      "co_review_recommended": false,
+      "notes": "Step-by-step illustrated walkthrough of safely shutting off power/inlet before harvesting water-heater reserves and tub-liner staging."
+    }
+  ]
+}

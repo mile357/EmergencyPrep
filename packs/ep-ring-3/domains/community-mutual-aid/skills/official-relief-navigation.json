@@ -1,0 +1,79 @@
+{
+  "id": "community-mutual-aid.official-relief-navigation",
+  "domain_id": "community-mutual-aid",
+  "name": "Navigating 211, EOC, Shelters & Relief Hubs",
+  "summary": "Know exactly how to find municipal warming/cooling centers, Red Cross shelters, water/food Points of Distribution (PODs), and FEMA recovery assistance if a disruption passes Day 10.",
+  "order": 3,
+  "skill_type": "capability",
+  "unlock_rules": null,
+  "scale": {
+    "2.0": {
+      "label": "Foundational Knowledge",
+      "criteria": [
+        "Explains the distinct roles of 211 (24/7 local health/shelter/food referral line), county Emergency Operations Centers (official local incident orders, boil-water lifts, and Points of Distribution for water/ice/tarps), and the American Red Cross (congregate shelters and immediate relief).",
+        "Explains what to expect and bring when using a municipal warming/cooling center or Red Cross shelter (medications, IDs, comfort items, chargers, pediatric/dietary essentials—and checking ahead for pet-friendly accommodations).",
+        "Explains core post-outage recovery and assistance hygiene: photograph all damage before cleanup, save dated receipts for emergency lodging/repairs, unplug/stagger major appliances when power returns to avoid surge damage, and await official all-clear before lifting boil-water rules."
+      ]
+    },
+    "3.0": {
+      "label": "Independent Mastery (Target — Printed Local Relief Directory)",
+      "criteria": [
+        "Researches and prints a 1-page Local Relief Directory tailored to their real city and county: 211 phone/text access, county Office of Emergency Management contact, two nearest public cooling/warming centers (e.g., library, recreation center), local food bank/community hub, and Red Cross shelter lookup.",
+        "Marks the exact locations of those local relief hubs onto the household's paper road/transit map so they can be reached with zero cell data.",
+        "Adds a 5-item Post-Outage Recovery Checklist (photos before cleanup, receipt envelope, breaker/appliance surge check, official boil-water lift check, and DisasterAssistance.gov reference) into the EFFAK binder."
+      ]
+    },
+    "4.0": {
+      "label": "Above & Beyond (Complete at least one)",
+      "criteria": [
+        "Calls or checks their local county Emergency Management page to learn how local Points of Distribution (PODs) and medical-needs shelters are announced in their specific jurisdiction and appends those details to the printed directory.",
+        "Shares a clean copy of the Local Relief Directory with an older neighbor, new resident, or extended family member in the same county."
+      ]
+    }
+  },
+  "resources": [
+    {
+      "title": "211 — Essential Local Community Services & Disaster Referrals",
+      "type": "guide",
+      "author_or_source": "United Way 211",
+      "url": "https://211.org/",
+      "age_band": "all-ages",
+      "covers_levels": [
+        "2.0",
+        "3.0"
+      ],
+      "duration_or_scope": "8 min directory & guide",
+      "co_review_recommended": false,
+      "notes": "Free, confidential 24/7 directory linking US households to local cooling/warming centers, food banks, and emergency aid."
+    },
+    {
+      "title": "Find an Open Red Cross Shelter",
+      "type": "guide",
+      "author_or_source": "American Red Cross",
+      "url": "https://www.redcross.org/get-help/disaster-relief-and-recovery-services/find-an-open-shelter.html",
+      "age_band": "all-ages",
+      "covers_levels": [
+        "2.0",
+        "3.0"
+      ],
+      "duration_or_scope": "8 min shelter lookup & expectations",
+      "co_review_recommended": false,
+      "notes": "Explains how Red Cross shelters operate, what to bring, and how to locate open shelters during regional events."
+    },
+    {
+      "title": "DisasterAssistance.gov — Individual Assistance & Documentation",
+      "type": "guide",
+      "author_or_source": "U.S. Government (FEMA)",
+      "url": "https://www.disasterassistance.gov/",
+      "age_band": "all-ages",
+      "covers_levels": [
+        "2.0",
+        "3.0",
+        "4.0"
+      ],
+      "duration_or_scope": "10 min recovery guide",
+      "co_review_recommended": false,
+      "notes": "Official federal portal explaining disaster declarations, damage documentation, and applying for individual assistance."
+    }
+  ]
+}

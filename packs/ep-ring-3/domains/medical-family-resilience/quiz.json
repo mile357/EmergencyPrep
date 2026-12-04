@@ -1,0 +1,579 @@
+{
+  "schema_version": 2,
+  "domain_id": "medical-family-resilience",
+  "title": "Medical Continuity & Family Calm — Fast-Forward Check",
+  "description": "Check your Level 2.0 medication continuity, Psychological First Aid, and delayed-EMS home-care fundamentals.",
+  "max_level": 2.0,
+  "skill_checks": [
+    {
+      "skill_id": "medical-family-resilience.medication-device-continuity",
+      "questions": [
+        {
+          "id": "mfr-mdc-q1",
+          "criterion_index": 0,
+          "critical_safety": false,
+          "prompt": "What is a practical, legal way to keep a 14-day buffer of daily maintenance prescriptions ready?",
+          "options": [
+            {
+              "id": "a",
+              "label": "Request 90-day refills where covered and refill a few days early on the normal cycle",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "label": "Skip every other daily dose during normal months to stockpile spare pills",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "label": "Dump all household pills together into one unmarked plastic travel bottle",
+              "correct": false
+            },
+            {
+              "id": "u",
+              "label": "I'm not sure yet",
+              "correct": false,
+              "is_unsure": true
+            }
+          ],
+          "explanation": "Never skip prescribed doses—use 90-day refills, early-window refills, or insurer emergency overrides while keeping medications in original labeled bottles."
+        },
+        {
+          "id": "mfr-mdc-q2",
+          "criterion_index": 1,
+          "critical_safety": true,
+          "prompt": "Power goes out and you need to keep unopened refrigerated insulin cool. What cold-chain error can ruin insulin just as badly as high heat?",
+          "options": [
+            {
+              "id": "a",
+              "label": "Keeping vials inside a clean insulated pouch shaded at room temperature briefly",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "label": "Letting vials freeze solid directly against ice packs or dry ice",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "label": "Leaving the pharmacy prescription label attached to the carton",
+              "correct": false
+            },
+            {
+              "id": "u",
+              "label": "I'm not sure yet",
+              "correct": false,
+              "is_unsure": true
+            }
+          ],
+          "explanation": "Frozen insulin loses potency permanently—separate vials from ice packs with a cloth barrier and follow FDA/manufacturer temperature guidance."
+        },
+        {
+          "id": "mfr-mdc-q3",
+          "criterion_index": 2,
+          "critical_safety": true,
+          "prompt": "Why must a household relying on a CPAP, nebulizer, or home oxygen maintain an independent battery or shelter plan EVEN AFTER enrolling in the electric utility's Medical Baseline program?",
+          "options": [
+            {
+              "id": "a",
+              "label": "Utilities automatically ship a free gas generator within thirty minutes of every storm",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "label": "Medical Baseline registries only cover residential internet routers, not electricity",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "label": "Utility medical registries prioritize communication/restoration but cannot guarantee zero outages",
+              "correct": true
+            },
+            {
+              "id": "u",
+              "label": "I'm not sure yet",
+              "correct": false,
+              "is_unsure": true
+            }
+          ],
+          "explanation": "Utility priority lists help with alerts and restoration order, but fallen lines still cut power—making an independent backup plan essential."
+        }
+      ]
+    },
+    {
+      "skill_id": "medical-family-resilience.adult-psychological-first-aid",
+      "questions": [
+        {
+          "id": "mfr-pfa-q1",
+          "criterion_index": 0,
+          "critical_safety": false,
+          "prompt": "In Psychological First Aid (Look–Listen–Link), what is the healthiest way to practice the 'Listen' step with a stressed family member?",
+          "options": [
+            {
+              "id": "a",
+              "label": "Listen calmly to their immediate concerns without lecturing or forcing bright-side positivity",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "label": "Press them to recount every frightening detail repeatedly until they feel calm",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "label": "Tell them other people have it much worse so they should stop worrying",
+              "correct": false
+            },
+            {
+              "id": "u",
+              "label": "I'm not sure yet",
+              "correct": false,
+              "is_unsure": true
+            }
+          ],
+          "explanation": "PFA emphasizes calm presence, validating feelings, and focusing on practical next steps without toxic positivity or intrusive probing."
+        },
+        {
+          "id": "mfr-pfa-q2",
+          "criterion_index": 1,
+          "critical_safety": false,
+          "prompt": "By Day 4 of a blackout, you notice irritability, foggy thinking, and snapped answers between tired adults. What is usually driving this?",
+          "options": [
+            {
+              "id": "a",
+              "label": "Proof that your family cannot handle emergencies and should stop communicating",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "label": "Normal sleep disruption and decision fatigue calling for hydration, rest shifts, and grounding",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "label": "A sign to double down on monitoring nonstop news broadcasts overnight",
+              "correct": false
+            },
+            {
+              "id": "u",
+              "label": "I'm not sure yet",
+              "correct": false,
+              "is_unsure": true
+            }
+          ],
+          "explanation": "Recognizing decision fatigue as a normal physiological stress response lets caregivers take brief resets before small tensions escalate."
+        },
+        {
+          "id": "mfr-pfa-q3",
+          "criterion_index": 2,
+          "critical_safety": false,
+          "prompt": "What does the 'bridge, not therapist' rule mean in Psychological First Aid?",
+          "options": [
+            {
+              "id": "a",
+              "label": "Avoid offering any emotional comfort or listening unless you hold a clinical license",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "label": "Attempt to diagnose and treat acute panic or suicidal crisis solely inside the household",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "label": "Offer steady practical support and connect severe distress promptly to 988, SAMHSA, or 911",
+              "correct": true
+            },
+            {
+              "id": "u",
+              "label": "I'm not sure yet",
+              "correct": false,
+              "is_unsure": true
+            }
+          ],
+          "explanation": "PFA equips ordinary people to stabilize and comfort calmly while connecting acute mental-health crises to trained professionals."
+        }
+      ]
+    },
+    {
+      "skill_id": "medical-family-resilience.supporting-kids-in-disruption",
+      "questions": [
+        {
+          "id": "mfr-skd-q1",
+          "criterion_index": 0,
+          "critical_safety": false,
+          "prompt": "An 8-year-old asks anxiously on Day 2 of a power outage, 'When will the lights come back on?' What is the best adult response?",
+          "options": [
+            {
+              "id": "a",
+              "label": "Give a calm, honest update ('Crews are working on it—we have food, lights, and a solid plan')",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "label": "Promise firmly that power will definitely return in exactly one hour",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "label": "Play nonstop breaking disaster news in the background so they see everything",
+              "correct": false
+            },
+            {
+              "id": "u",
+              "label": "I'm not sure yet",
+              "correct": false,
+              "is_unsure": true
+            }
+          ],
+          "explanation": "Honest, calm reassurance focused on helpers and concrete household plans builds trust without breaking promises or flooding kids with alarming media."
+        },
+        {
+          "id": "mfr-skd-q2",
+          "criterion_index": 1,
+          "critical_safety": false,
+          "prompt": "Why does keeping familiar daily anchors (mealtimes, movement, quiet reading, bedtime story) help children during a week-long outage?",
+          "options": [
+            {
+              "id": "a",
+              "label": "Strict schedules prevent children from asking any questions about the weather",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "label": "Predictable rhythms signal safety to kids' nervous systems even when surroundings feel unusual",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "label": "Skipping bedtime routines helps children adapt faster to sleeping in dark rooms",
+              "correct": false
+            },
+            {
+              "id": "u",
+              "label": "I'm not sure yet",
+              "correct": false,
+              "is_unsure": true
+            }
+          ],
+          "explanation": "Steady everyday anchors give children emotional predictability and noticeably reduce anxiety and behavioral strain."
+        },
+        {
+          "id": "mfr-skd-q3",
+          "criterion_index": 2,
+          "critical_safety": false,
+          "prompt": "Which small role gives a child healthy, non-stressful agency during a blackout?",
+          "options": [
+            {
+              "id": "a",
+              "label": "Putting them in charge of monitoring outdoor generator fuel lines alone",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "label": "Making them responsible for keeping younger siblings silent all afternoon",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "label": "Picking the evening card game or helping check that room flashlights work",
+              "correct": true
+            },
+            {
+              "id": "u",
+              "label": "I'm not sure yet",
+              "correct": false,
+              "is_unsure": true
+            }
+          ],
+          "explanation": "Light, safe, age-appropriate helper roles give children pride and control while adults retain all safety responsibilities."
+        }
+      ]
+    },
+    {
+      "skill_id": "medical-family-resilience.delayed-ems-home-care",
+      "questions": [
+        {
+          "id": "mfr-deh-q1",
+          "criterion_index": 0,
+          "critical_safety": false,
+          "prompt": "Why is Oral Rehydration Solution (ORS) far more effective than plain water or sweet soda for vomiting or diarrhea during an outage?",
+          "options": [
+            {
+              "id": "a",
+              "label": "Balanced glucose and sodium help the gut absorb water rapidly and prevent severe dehydration",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "label": "High-sugar soda sterilizes stomach bacteria faster than boiled drinking water",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "label": "Plain water cannot be absorbed by the human body during hot summer weather",
+              "correct": false
+            },
+            {
+              "id": "u",
+              "label": "I'm not sure yet",
+              "correct": false,
+              "is_unsure": true
+            }
+          ],
+          "explanation": "ORS uses an exact sodium-glucose transport ratio that restores hydration quickly, whereas high-sugar sodas can worsen diarrhea."
+        },
+        {
+          "id": "mfr-deh-q2",
+          "criterion_index": 1,
+          "critical_safety": true,
+          "prompt": "When mixing emergency Oral Rehydration Solution without a pre-measured packet, why must you measure 6 level teaspoons sugar + 1/2 level teaspoon salt per 1 liter of safe water carefully?",
+          "options": [
+            {
+              "id": "a",
+              "label": "Extra salt prevents the water from dissolving sugar at room temperature",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "label": "Guessing and adding too much salt can cause dangerous electrolyte imbalance, especially in kids",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "label": "Measuring accurately only matters if the solution is served steaming hot",
+              "correct": false
+            },
+            {
+              "id": "u",
+              "label": "I'm not sure yet",
+              "correct": false,
+              "is_unsure": true
+            }
+          ],
+          "explanation": "Over-concentrated salt mixtures can dangerously worsen dehydration—always prefer commercial ORS packets or exact level measuring spoons."
+        },
+        {
+          "id": "mfr-deh-q3",
+          "criterion_index": 2,
+          "critical_safety": true,
+          "prompt": "Which symptom during a service disruption is an unmistakable red flag requiring immediate 911 / emergency medical care rather than home monitoring?",
+          "options": [
+            {
+              "id": "a",
+              "label": "A mild 100.2°F fever in a playful, drinking 10-year-old with normal alertness",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "label": "A minor scraped knee cleaned with soap and safe water that stopped bleeding promptly",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "label": "Labored breathing, confusion, no urination for 8+ hours, or fever >=100.4°F in an infant under 3 months",
+              "correct": true
+            },
+            {
+              "id": "u",
+              "label": "I'm not sure yet",
+              "correct": false,
+              "is_unsure": true
+            }
+          ],
+          "explanation": "Breathing distress, altered mental status, severe dehydration, and any fever in a newborn under 3 months demand urgent medical evaluation."
+        }
+      ]
+    },
+    {
+      "skill_id": "medical-family-resilience.household-morale-agreements",
+      "questions": [
+        {
+          "id": "mfr-hma-q1",
+          "criterion_index": 0,
+          "critical_safety": false,
+          "prompt": "Why do warm, close-knit households still experience sharp tension around Days 3–7 of an outage?",
+          "options": [
+            {
+              "id": "a",
+              "label": "Close quarters, disrupted sleep, and uneven invisible workload drain everyone's patience",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "label": "Outage conflict only happens in households that forgot to buy board games",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "label": "Human mood never changes during blackouts as long as pantry food is stocked",
+              "correct": false
+            },
+            {
+              "id": "u",
+              "label": "I'm not sure yet",
+              "correct": false,
+              "is_unsure": true
+            }
+          ],
+          "explanation": "Planning openly for cabin fever and workload equity removes shame and helps households reset calmly."
+        },
+        {
+          "id": "mfr-hma-q2",
+          "criterion_index": 1,
+          "critical_safety": false,
+          "prompt": "Which statement is a true Gordon non-blaming I-Message during an exhausting outage day?",
+          "options": [
+            {
+              "id": "a",
+              "label": "I feel like you are being selfish and lazy while I do everything around here",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "label": "When I handle all the water hauling and meal cleanup alone, I get worn out and irritable—can we swap shifts?",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "label": "You never help unless somebody reminds you three times",
+              "correct": false
+            },
+            {
+              "id": "u",
+              "label": "I'm not sure yet",
+              "correct": false,
+              "is_unsure": true
+            }
+          ],
+          "explanation": "A real I-Message states the concrete situation, tangible effect, and honest feeling—inviting problem-solving instead of defensiveness."
+        },
+        {
+          "id": "mfr-hma-q3",
+          "criterion_index": 2,
+          "critical_safety": false,
+          "prompt": "How does agreeing on a neutral 'cabin-fever reset signal' ahead of time protect family relationships?",
+          "options": [
+            {
+              "id": "a",
+              "label": "It lets one household leader assign silent time-outs to other adults",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "label": "It eliminates the need to share chores or check in with children",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "label": "Anyone can step away for 15 minutes of quiet decompression without triggering hurt feelings",
+              "correct": true
+            },
+            {
+              "id": "u",
+              "label": "I'm not sure yet",
+              "correct": false,
+              "is_unsure": true
+            }
+          ],
+          "explanation": "A pre-agreed neutral reset signal turns decompression into normal team maintenance rather than personal rejection."
+        }
+      ]
+    },
+    {
+      "skill_id": "medical-family-resilience.pets-vulnerable-care",
+      "questions": [
+        {
+          "id": "mfr-pvc-q1",
+          "criterion_index": 0,
+          "critical_safety": false,
+          "prompt": "Why is stocking ready-to-feed liquid infant formula valuable during a power and water outage even if a baby normally uses powdered formula?",
+          "options": [
+            {
+              "id": "a",
+              "label": "It requires zero clean mixing water or bottle boiling when safe water and fuel are tight",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "label": "Powdered formula cannot legally be mixed with boiled water during storms",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "label": "Ready-to-feed cartons stay sterile for five days at room temperature after opening",
+              "correct": false
+            },
+            {
+              "id": "u",
+              "label": "I'm not sure yet",
+              "correct": false,
+              "is_unsure": true
+            }
+          ],
+          "explanation": "Unopened ready-to-feed liquid formula removes water-contamination and boiling hurdles during outages (while opened containers still require strict timing rules)."
+        },
+        {
+          "id": "mfr-pvc-q2",
+          "criterion_index": 1,
+          "critical_safety": false,
+          "prompt": "Why do older adults often face higher danger during both extreme heatwaves and winter blackouts?",
+          "options": [
+            {
+              "id": "a",
+              "label": "Older adults require half as much drinking water per day as younger adults",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "label": "Age and common medications can blunt thirst, sweating, and temperature regulation",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "label": "Standard smoke and CO alarms do not function in senior apartments",
+              "correct": false
+            },
+            {
+              "id": "u",
+              "label": "I'm not sure yet",
+              "correct": false,
+              "is_unsure": true
+            }
+          ],
+          "explanation": "Blunted thirst signals, chronic conditions, and medications elevate heat and cold risks for older adults, requiring earlier proactive triggers."
+        },
+        {
+          "id": "mfr-pvc-q3",
+          "criterion_index": 2,
+          "critical_safety": false,
+          "prompt": "What is the core Ready.gov rule for household pets if an evacuation order is issued?",
+          "options": [
+            {
+              "id": "a",
+              "label": "Leave pets indoors with a week of loose kibble on the floor so you travel lighter",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "label": "Release pets outdoors into the neighborhood so they can find higher ground alone",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "label": "If it is not safe for you to stay, it is not safe for pets—bring them with carrier, leash, and vet records",
+              "correct": true
+            },
+            {
+              "id": "u",
+              "label": "I'm not sure yet",
+              "correct": false,
+              "is_unsure": true
+            }
+          ],
+          "explanation": "Never leave pets behind during evacuations; keeping a carrier, leash, 14-day food/water math, and vaccination records ready streamlines pet-friendly sheltering."
+        }
+      ]
+    }
+  ]
+}

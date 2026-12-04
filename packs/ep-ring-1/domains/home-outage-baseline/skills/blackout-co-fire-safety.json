@@ -1,0 +1,64 @@
+{
+  "id": "home-outage-baseline.blackout-co-fire-safety",
+  "domain_id": "home-outage-baseline",
+  "name": "Blackout Lighting, Fire & CO Safety",
+  "summary": "Prevent the two deadliest blackout hazards—carbon monoxide poisoning and house fires—with flameless LED lighting, alarm checks, and strict 20-foot outdoor combustion rules.",
+  "order": 2,
+  "skill_type": "capability",
+  "unlock_rules": null,
+  "scale": {
+    "2.0": {
+      "label": "Foundational Knowledge",
+      "criteria": [
+        "Explains why carbon monoxide (CO) is invisible, odorless, and lethal, and lists early CO poisoning symptoms (headache, dizziness, nausea, confusion) that require immediately moving to fresh air and calling 911.",
+        "States the strict 20-foot outdoor rule: portable generators, charcoal or gas grills, and outdoor camp stoves must NEVER run indoors, in garages (even with doors open), on enclosed porches, or within 20 feet of windows, doors, or vents.",
+        "Explains why battery LED flashlights, headlamps, and lanterns are vastly safer than open-flame candles during blackouts when fire-department response may be delayed."
+      ]
+    },
+    "3.0": {
+      "label": "Independent Mastery (Target — Zero-Purchase Launchpad, Zero Safety Violations)",
+      "criteria": [
+        "Tests every smoke alarm and carbon monoxide detector in the home or apartment, verifies battery backup (noting any expired or missing units on a priority fix list), and confirms CO alarms are placed near sleeping areas.",
+        "Audits blackout lighting using items already in the home, stages working flameless LED lights/flashlights in key rooms (bedroom, hallway, bathroom, kitchen), and removes open-flame candles from the blackout kit.",
+        "Walks out the property's safe outdoor clearance boundary (identifying where 20 feet from windows/vents falls, OR confirming zero-combustion rules for apartment balconies/hallways) and adds a 3-item surge-protection unplugging reminder (for major electronics during blackouts) onto the household outage card."
+      ]
+    },
+    "4.0": {
+      "label": "Above & Beyond (Complete at least one)",
+      "criteria": [
+        "Standardizes household flashlights/headlamps onto rechargeable or unified battery sizes (such as AA/AAA/USB-C) and creates a 1-page blackout lighting and circuit-unplugging checklist.",
+        "Coaches a household member or neighbor through testing their smoke/CO alarms and auditing safe blackout lighting using constructive, non-alarmist feedback."
+      ]
+    }
+  },
+  "resources": [
+    {
+      "title": "Power Outages — Generator, CO & Lighting Safety",
+      "type": "guide",
+      "author_or_source": "Ready.gov (FEMA)",
+      "url": "https://www.ready.gov/power-outages",
+      "age_band": "all-ages",
+      "covers_levels": [
+        "2.0",
+        "3.0"
+      ],
+      "duration_or_scope": "10 min action guide",
+      "co_review_recommended": false,
+      "notes": "Authoritative federal guidance on 20-foot CO clearance, battery-backed CO alarms, flameless lighting, and unplugging electronics."
+    },
+    {
+      "title": "Home Fires — Smoke Alarms & Prevention",
+      "type": "guide",
+      "author_or_source": "Ready.gov (FEMA)",
+      "url": "https://www.ready.gov/home-fires",
+      "age_band": "all-ages",
+      "covers_levels": [
+        "2.0",
+        "3.0"
+      ],
+      "duration_or_scope": "8 min safety guide",
+      "co_review_recommended": false,
+      "notes": "Covers smoke alarm placement, monthly testing, and eliminating common home ignition hazards."
+    }
+  ]
+}

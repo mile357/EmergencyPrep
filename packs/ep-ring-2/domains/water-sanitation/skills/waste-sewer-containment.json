@@ -1,0 +1,72 @@
+{
+  "id": "water-sanitation.waste-sewer-containment",
+  "domain_id": "water-sanitation",
+  "name": "Sewer Outage, Graywater & Trash Containment",
+  "summary": "Protect your home from sewer backups, contain 14 days of household trash without attracting pests, and handle graywater safely when municipal collection pauses.",
+  "order": 6,
+  "skill_type": "capability",
+  "unlock_rules": {
+    "all_of": [
+      {
+        "type": "skill_min",
+        "skill_id": "water-sanitation.twin-bucket-sanitation",
+        "min_level": 2.0
+      }
+    ]
+  },
+  "scale": {
+    "2.0": {
+      "label": "Foundational Knowledge",
+      "criteria": [
+        "Explains why flushing toilets with bucketed water is unsafe when municipal sewer lines or lift stations are damaged or unconfirmed (risking raw sewage backups into lower floors and neighbors' units).",
+        "Distinguishes graywater (lightly soapy handwashing or dish rinse water without fecal or meat contamination) from blackwater (human waste, diaper water, or raw-meat runoff) and explains why graywater must never enter storm drains or sit stagnant.",
+        "Identifies practical waste-reduction and containment steps when curbside trash pickup pauses for 1–2 weeks (rinsing/flattening cans, separating wet food scraps from dry packaging, double-bagging high-odor waste, and sealing against rodents and flies)."
+      ]
+    },
+    "3.0": {
+      "label": "Independent Mastery (Target — Artifact & Walkthrough)",
+      "criteria": [
+        "Produces a 1-page Household Sewer & Waste Contingency card covering: when to place a 'DO NOT FLUSH' sign on toilets, how to protect low drains against sewer gas/backflow (keeping P-traps wetted or using simple rubber drain stoppers—walkthrough), and where sealed waste is held.",
+        "Designs a housing-appropriate graywater and 14-day trash plan: Homeowner Track maps safe shaded yard soil dispersion away from vegetable beds/waterways and latched outdoor bins; Apartment Track maps sealed lidded buckets/heavy bags, balcony/closet odor control, and building-management waste guidance.",
+        "Walks through kitchen scrap separation and container flattening on one normal day's household waste to prove volume reduction."
+      ]
+    },
+    "4.0": {
+      "label": "Above & Beyond (Complete at least one)",
+      "criteria": [
+        "Audits lower-level drains/fixtures for sewer-backup vulnerability and researches whether the building has a backwater valve (or how to monitor municipal sewer-status advisories via local utility channels).",
+        "Coaches a household member or neighbor on distinguishing graywater from blackwater and setting up clean waste sorting before odor or pests become a health problem."
+      ]
+    }
+  },
+  "resources": [
+    {
+      "title": "Be 2 Weeks Ready — Waste & Sanitation Guidance",
+      "type": "guide",
+      "author_or_source": "Oregon Department of Emergency Management (ODEM)",
+      "url": "https://www.oregon.gov/oem/hazardsprep/pages/2-weeks-ready.aspx",
+      "age_band": "all-ages",
+      "covers_levels": [
+        "2.0",
+        "3.0"
+      ],
+      "duration_or_scope": "10 min sanitation overview",
+      "co_review_recommended": false,
+      "notes": "Explains sewer-outage no-flush rules, safe containment, and awaiting official municipal disposal instructions."
+    },
+    {
+      "title": "Just in Case: How to Be Self-Sufficient When the Unexpected Happens",
+      "type": "book",
+      "author_or_source": "Kathy Harrison",
+      "isbn": "978-1603420358",
+      "age_band": "12-18",
+      "covers_levels": [
+        "2.0",
+        "3.0"
+      ],
+      "duration_or_scope": "Waste, Graywater & Pest Control section (~15 pages)",
+      "co_review_recommended": false,
+      "notes": "Practical everyday techniques for reducing trash volume, sealing odors, and managing graywater cleanly."
+    }
+  ]
+}

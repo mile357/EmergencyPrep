@@ -1,0 +1,73 @@
+{
+  "id": "food-offgrid-cooking.fifo-pantry-rotation",
+  "domain_id": "food-offgrid-cooking",
+  "name": "FIFO Deep-Pantry Rotation Rhythm",
+  "summary": "Keep a 2-week pantry automatically fresh and waste-free through a simple 14-day First-In-First-Out (FIFO) cooking and grocery-anchor habit experiment.",
+  "order": 4,
+  "skill_type": "habit",
+  "unlock_rules": {
+    "all_of": [
+      {
+        "type": "skill_min",
+        "skill_id": "food-offgrid-cooking.pantry-calorie-planning",
+        "min_level": 2.0
+      }
+    ]
+  },
+  "scale": {
+    "2.0": {
+      "label": "Foundational Knowledge",
+      "criteria": [
+        "Explains the First-In-First-Out (FIFO) shelf rule (placing newly purchased items behind older items and marking bold 'use-by' dates on tops/fronts so older stock gets eaten first).",
+        "Distinguishes 'Best By / Use By' quality dates (shelf-stable canned/dry goods remain safe well past quality dates if cans are intact) from safety-critical spoilage signs (bulging, rusted, leaking, or deeply dented-at-seam cans—discard immediately).",
+        "Explains how Tiny Habits grocery anchors (e.g., 'After I unload groceries, I put new cans in the back and check one front-row item for this week's menu') maintain a rotating pantry effortlessly with graceful recovery after a busy week."
+      ]
+    },
+    "3.0": {
+      "label": "Independent Mastery (Target — Bounded 14-Day Habit Experiment)",
+      "criteria": [
+        "Organizes at least one dedicated pantry shelf using FIFO ordering with bold marker dates on front-row items and inspects all cans/packages for rust, dents-at-seams, or swelling.",
+        "Runs a self-chosen 14-day FIFO pantry rotation experiment anchored to regular grocery shopping: prepares at least two regular household meals using oldest front-row pantry items AND replaces/adds 2–4 shelf-stable staples to the back of the shelf.",
+        "Logs the 14-day run cleanly (recovering gracefully after any skipped grocery week by adjusting one friction point rather than abandoning the system)."
+      ]
+    },
+    "4.0": {
+      "label": "Above & Beyond (Complete at least one)",
+      "criteria": [
+        "Extends FIFO organization across the full household pantry and freezer with a simple front-of-door 'Eat Next' whiteboard or notepad list that cuts household food waste measurably.",
+        "Co-designs a shared FIFO unloading and 'pantry-night dinner' rhythm with another household member using Method III agreement so rotation is effortless and shared."
+      ]
+    }
+  },
+  "resources": [
+    {
+      "title": "Emergency Food Storage & Survival Handbook",
+      "type": "book",
+      "author_or_source": "Peggy Layton",
+      "isbn": "978-0761563679",
+      "age_band": "12-18",
+      "covers_levels": [
+        "2.0",
+        "3.0",
+        "4.0"
+      ],
+      "duration_or_scope": "Rotation & Shelf-Life chapter (~25 pages)",
+      "co_review_recommended": false,
+      "notes": "Practical FIFO rotation techniques, can-safety inspection cues, and everyday pantry cooking strategies."
+    },
+    {
+      "title": "Be 2 Weeks Ready — Food Plan & Rotation",
+      "type": "guide",
+      "author_or_source": "Oregon Department of Emergency Management (ODEM)",
+      "url": "https://www.oregon.gov/oem/hazardsprep/pages/2-weeks-ready.aspx",
+      "age_band": "all-ages",
+      "covers_levels": [
+        "2.0",
+        "3.0"
+      ],
+      "duration_or_scope": "10 min Unit 3 food guide",
+      "co_review_recommended": false,
+      "notes": "Shows how to build and rotate a 14-day family food reserve gradually through normal grocery routines."
+    }
+  ]
+}

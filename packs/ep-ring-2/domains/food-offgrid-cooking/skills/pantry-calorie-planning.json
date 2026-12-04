@@ -1,0 +1,65 @@
+{
+  "id": "food-offgrid-cooking.pantry-calorie-planning",
+  "domain_id": "food-offgrid-cooking",
+  "name": "14-Day 'Store What You Eat' Pantry Plan",
+  "summary": "Design a balanced, kid-approved 14-day deep pantry using everyday foods your household already enjoys—avoiding expensive novelty buckets that go uneaten.",
+  "order": 1,
+  "skill_type": "capability",
+  "unlock_rules": null,
+  "scale": {
+    "2.0": {
+      "label": "Foundational Knowledge",
+      "criteria": [
+        "Explains why 'store what you eat, eat what you store' prevents appetite fatigue, stomach upset, and wasted money compared to unfamiliar specialty rations.",
+        "Identifies the nutritional balance needed across a 14-day disruption: adequate daily calories, shelf-stable proteins and healthy fats, fiber/canned produce (avoiding low-fiber GI discomfort), low-sodium choices that do not spike thirst, and morale-boosting kid comfort foods.",
+        "Identifies mandatory household dietary checks: food allergies, infant formula/baby food, elder chewing/sodium limits, and matching food choices to available water and cooking fuel."
+      ]
+    },
+    "3.0": {
+      "label": "Independent Mastery (Target — Artifact)",
+      "criteria": [
+        "Builds a realistic 14-day household meal plan (breakfasts, lunches, dinners, snacks) using everyday shelf-stable foods the household actually eats, covering dietary/allergy needs and kid-friendly comfort favorites.",
+        "Audits current kitchen pantry shelves against the 14-day plan to calculate exact remaining gaps (verifying a working manual can opener is staged in the kitchen).",
+        "Creates an incremental grocery add-on list (e.g., 2–3 extra shelf-stable items per regular grocery trip) that fits the household's real food budget."
+      ]
+    },
+    "4.0": {
+      "label": "Above & Beyond (Complete at least one)",
+      "criteria": [
+        "Audits the 14-day menu for total water required to prepare every meal (adjusting water-heavy dry foods downward or pairing them with extra water storage) and prints a 1-page Pantry Menu Card.",
+        "Facilitates a fun, collaborative family menu brainstorm (letting kids help pick favorite shelf-stable snacks and meals) using Method III agreement."
+      ]
+    }
+  },
+  "resources": [
+    {
+      "title": "Food Preparedness — Building a Shelf-Stable Supply",
+      "type": "guide",
+      "author_or_source": "Ready.gov (FEMA)",
+      "url": "https://www.ready.gov/food",
+      "age_band": "all-ages",
+      "covers_levels": [
+        "2.0",
+        "3.0"
+      ],
+      "duration_or_scope": "10 min federal guide",
+      "co_review_recommended": false,
+      "notes": "Lists low-thirst, high-nutrition shelf-stable foods, dietary considerations, and manual can-opener essentials."
+    },
+    {
+      "title": "Emergency Food Storage & Survival Handbook",
+      "type": "book",
+      "author_or_source": "Peggy Layton",
+      "isbn": "978-0761563679",
+      "age_band": "12-18",
+      "covers_levels": [
+        "2.0",
+        "3.0",
+        "4.0"
+      ],
+      "duration_or_scope": "Ch. 1–3: Family Menu Math & Deep Pantry Planning (~35 pages)",
+      "co_review_recommended": false,
+      "notes": "Practical guide to building an everyday rotating household pantry matched to family tastes and dietary needs."
+    }
+  ]
+}

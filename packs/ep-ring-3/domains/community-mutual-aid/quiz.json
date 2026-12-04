@@ -1,0 +1,484 @@
+{
+  "schema_version": 2,
+  "domain_id": "community-mutual-aid",
+  "title": "Neighbors & Community Mutual Aid — Fast-Forward Check",
+  "description": "Check your Level 2.0 neighbor check-in, scam defense, official relief, and resilience dry-run fundamentals.",
+  "max_level": 2.0,
+  "skill_checks": [
+    {
+      "skill_id": "community-mutual-aid.neighbor-readiness-mapping",
+      "questions": [
+        {
+          "id": "cma-nrm-q1",
+          "criterion_index": 0,
+          "critical_safety": false,
+          "prompt": "In a major regional disruption, why are immediate neighbors or apartment-floor peers typically the first source of real help?",
+          "options": [
+            {
+              "id": "a",
+              "label": "Blocked roads and overwhelmed 911 lines delay agencies while neighbors are steps away",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "label": "Municipal emergency services never respond to residential neighborhoods",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "label": "Local ordinances require neighbors to manage city water mains independently",
+              "correct": false
+            },
+            {
+              "id": "u",
+              "label": "I'm not sure yet",
+              "correct": false,
+              "is_unsure": true
+            }
+          ],
+          "explanation": "Research across disasters shows neighbors consistently provide the fastest welfare checks and practical help before outside agencies arrive."
+        },
+        {
+          "id": "cma-nrm-q2",
+          "criterion_index": 1,
+          "critical_safety": false,
+          "prompt": "In the Map Your Neighborhood system, what does placing a bold 'OK' sign in a street-facing window accomplish?",
+          "options": [
+            {
+              "id": "a",
+              "label": "It signals utility crews to skip restoring electric power to your block",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "label": "It lets neighbors and responders see you are safe so they can prioritize 'HELP' homes faster",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "label": "It tells delivery drivers to leave bulk emergency water on your porch",
+              "correct": false
+            },
+            {
+              "id": "u",
+              "label": "I'm not sure yet",
+              "correct": false,
+              "is_unsure": true
+            }
+          ],
+          "explanation": "Clear OK/HELP signage lets checking teams focus immediately on households that genuinely need assistance."
+        },
+        {
+          "id": "cma-nrm-q3",
+          "criterion_index": 2,
+          "critical_safety": false,
+          "prompt": "What keeps peacetime neighbor readiness mapping welcoming and respectful?",
+          "options": [
+            {
+              "id": "a",
+              "label": "Asking every neighbor to submit a detailed inventory of their pantry and cash",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "label": "Posting every resident's medical diagnoses publicly on an apartment lobby wall",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "label": "Gathering basic opt-in contact info naturally without prying into private supplies or finances",
+              "correct": true
+            },
+            {
+              "id": "u",
+              "label": "I'm not sure yet",
+              "correct": false,
+              "is_unsure": true
+            }
+          ],
+          "explanation": "Respecting privacy and keeping exchanges light and voluntary builds genuine neighborhood trust."
+        }
+      ]
+    },
+    {
+      "skill_id": "community-mutual-aid.information-rumor-hygiene",
+      "questions": [
+        {
+          "id": "cma-irh-q1",
+          "criterion_index": 0,
+          "critical_safety": false,
+          "prompt": "During an internet blackout, a neighbor repeats an alarming rumor that tap water is permanently toxic. What is the best first step?",
+          "options": [
+            {
+              "id": "a",
+              "label": "Verify against primary official channels (county EOC, water utility, NOAA/local radio) and check timestamps",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "label": "Repeat the warning immediately down the entire street before checking details",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "label": "Ignore all municipal water advisories for the rest of the outage",
+              "correct": false
+            },
+            {
+              "id": "u",
+              "label": "I'm not sure yet",
+              "correct": false,
+              "is_unsure": true
+            }
+          ],
+          "explanation": "Checking primary official sources and timestamps stops false rumors from sparking unnecessary panic while catching real advisories."
+        },
+        {
+          "id": "cma-irh-q2",
+          "criterion_index": 1,
+          "critical_safety": true,
+          "prompt": "After a severe storm, someone claiming to be a FEMA representative calls and asks for a $150 processing fee to unlock disaster aid. What should you recognize immediately?",
+          "options": [
+            {
+              "id": "a",
+              "label": "It is a normal expedited fee required during federal weather declarations",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "label": "It is a scam—FEMA never charges application or inspection fees for disaster assistance",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "label": "It is safe to pay as long as you use a prepaid gift card instead of cash",
+              "correct": false
+            },
+            {
+              "id": "u",
+              "label": "I'm not sure yet",
+              "correct": false,
+              "is_unsure": true
+            }
+          ],
+          "explanation": "Federal and state disaster assistance applications are always free; anyone demanding money, gift cards, or wire transfers is an impostor."
+        },
+        {
+          "id": "cma-irh-q3",
+          "criterion_index": 2,
+          "critical_safety": false,
+          "prompt": "Which door-to-door repair offer right after a storm is a classic post-disaster contractor scam red flag?",
+          "options": [
+            {
+              "id": "a",
+              "label": "Providing a written estimate, verifiable state license number, and waiting for insurance review",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "label": "Suggesting you take photos of damage before any temporary tarping begins",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "label": "Demanding full payment in cash upfront with pressure to sign immediately and no written license",
+              "correct": true
+            },
+            {
+              "id": "u",
+              "label": "I'm not sure yet",
+              "correct": false,
+              "is_unsure": true
+            }
+          ],
+          "explanation": "Legitimate contractors provide written estimates and verifiable credentials; high-pressure upfront cash demands are a major fraud warning."
+        }
+      ]
+    },
+    {
+      "skill_id": "community-mutual-aid.official-relief-navigation",
+      "questions": [
+        {
+          "id": "cma-orn-q1",
+          "criterion_index": 0,
+          "critical_safety": false,
+          "prompt": "If a disruption stretches past a week and you need to find local cooling/warming centers, food banks, or utility aid, what nationwide 3-digit referral service connects you to local programs?",
+          "options": [
+            {
+              "id": "a",
+              "label": "211 (United Way local community resource line)",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "label": "411 (commercial business directory assistance)",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "label": "811 (underground utility dig-marking hotline)",
+              "correct": false
+            },
+            {
+              "id": "u",
+              "label": "I'm not sure yet",
+              "correct": false,
+              "is_unsure": true
+            }
+          ],
+          "explanation": "211 operates 24/7 across most of the US to direct households to open shelters, warming/cooling hubs, food distribution, and recovery aid."
+        },
+        {
+          "id": "cma-orn-q2",
+          "criterion_index": 1,
+          "critical_safety": false,
+          "prompt": "When going to a public cooling center or Red Cross congregate shelter during an extended outage, what should you bring with you?",
+          "options": [
+            {
+              "id": "a",
+              "label": "Gasoline cans, portable charcoal grills, and large kitchen appliances",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "label": "Prescription medications, IDs, chargers, comfort/kid essentials, and special dietary items",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "label": "Nothing at all because shelters stock every household's exact prescription drugs",
+              "correct": false
+            },
+            {
+              "id": "u",
+              "label": "I'm not sure yet",
+              "correct": false,
+              "is_unsure": true
+            }
+          ],
+          "explanation": "Shelters provide safe space and basic meals, but households should always bring personal medications, IDs, chargers, and kid/comfort items."
+        },
+        {
+          "id": "cma-orn-q3",
+          "criterion_index": 2,
+          "critical_safety": false,
+          "prompt": "Grid electricity finally flickers back on after a 6-day blackout. What protects appliances and prevents waterborne illness during recovery?",
+          "options": [
+            {
+              "id": "a",
+              "label": "Flip every high-draw heater and appliance on simultaneously and drink tap water immediately",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "label": "Throw away damaged items right away without taking photos or keeping repair receipts",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "label": "Reconnect appliances gradually to avoid surges, photograph damage before cleanup, and await official boil-water lift",
+              "correct": true
+            },
+            {
+              "id": "u",
+              "label": "I'm not sure yet",
+              "correct": false,
+              "is_unsure": true
+            }
+          ],
+          "explanation": "Staggering loads avoids restoration surges, documenting damage protects insurance/FEMA claims, and boil-water rules stay active until officials clear the lines."
+        }
+      ]
+    },
+    {
+      "skill_id": "community-mutual-aid.mutual-aid-interconnection",
+      "questions": [
+        {
+          "id": "cma-mai-q1",
+          "criterion_index": 0,
+          "critical_safety": false,
+          "prompt": "How does plugging into existing community mutual aid differ from trying to handle an extended 3-week outage completely alone?",
+          "options": [
+            {
+              "id": "a",
+              "label": "Existing civic, faith, and neighborhood networks let households share strengths and ask for help cleanly without starting from scratch",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "label": "Mutual aid requires every household to legally incorporate a nonprofit relief agency first",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "label": "Mutual aid replaces all personal 14-day household water and medication planning",
+              "correct": false
+            },
+            {
+              "id": "u",
+              "label": "I'm not sure yet",
+              "correct": false,
+              "is_unsure": true
+            }
+          ],
+          "explanation": "Personal 14-day readiness stabilizes your household first, while plugging into existing local networks sustains everyone if disruptions run longer."
+        },
+        {
+          "id": "cma-mai-q2",
+          "criterion_index": 1,
+          "critical_safety": false,
+          "prompt": "What is a healthy boundary principle when offering help to neighbors during a prolonged outage?",
+          "options": [
+            {
+              "id": "a",
+              "label": "Give away your family's last drinking water or medications so nobody feels turned down",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "label": "Protect your household's core safety reserves first and state clearly what surplus or time you can share",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "label": "Say yes to every request until caregiver exhaustion forces you to vanish completely",
+              "correct": false
+            },
+            {
+              "id": "u",
+              "label": "I'm not sure yet",
+              "correct": false,
+              "is_unsure": true
+            }
+          ],
+          "explanation": "Honest, sustainable boundaries keep your household safe and allow steady, reliable support over days rather than quick burnout."
+        },
+        {
+          "id": "cma-mai-q3",
+          "criterion_index": 2,
+          "critical_safety": false,
+          "prompt": "Which practice keeps community food and water sharing safe during an outage?",
+          "options": [
+            {
+              "id": "a",
+              "label": "Distribute unlabeled homemade casseroles that sat unrefrigerated for six hours",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "label": "Enter structurally damaged buildings alone without training or protective gear",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "label": "Share factory-sealed water/food, label common allergens clearly, and meet in visible public spots with unfamiliar groups",
+              "correct": true
+            },
+            {
+              "id": "u",
+              "label": "I'm not sure yet",
+              "correct": false,
+              "is_unsure": true
+            }
+          ],
+          "explanation": "Sealed items, clear allergen labels, and safe meeting spots protect everyone's health during community exchanges."
+        }
+      ]
+    },
+    {
+      "skill_id": "community-mutual-aid.two-week-simulation-capstone",
+      "questions": [
+        {
+          "id": "cma-tws-q1",
+          "criterion_index": 0,
+          "critical_safety": false,
+          "prompt": "Why is running a calm 12–24 hour peacetime resilience dry run (or dual-climate tabletop) so valuable?",
+          "options": [
+            {
+              "id": "a",
+              "label": "It reveals practical friction like missing tools or awkward routines while stakes are zero",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "label": "It proves your household will never need to update or rotate supplies again",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "label": "It tests how long household members can endure discomfort without taking a break",
+              "correct": false
+            },
+            {
+              "id": "u",
+              "label": "I'm not sure yet",
+              "correct": false,
+              "is_unsure": true
+            }
+          ],
+          "explanation": "Low-stakes dry runs turn hidden assumptions into easy 10-minute fixes long before an actual disruption occurs."
+        },
+        {
+          "id": "cma-tws-q2",
+          "criterion_index": 1,
+          "critical_safety": true,
+          "prompt": "During an opt-in 12–24 hour home mini-outage dry run, how should you handle your actual refrigerator and any powered medical devices?",
+          "options": [
+            {
+              "id": "a",
+              "label": "Shut off the home main breaker completely overnight so real food spoils authentically",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "label": "Leave real fridge and medical power safely ON while simulating blackout habits without spoiling food or risking health",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "label": "Disconnect medical devices like CPAPs to see how long someone can sleep without them",
+              "correct": false
+            },
+            {
+              "id": "u",
+              "label": "I'm not sure yet",
+              "correct": false,
+              "is_unsure": true
+            }
+          ],
+          "explanation": "Peacetime simulations never endanger health or waste real food—keep essential appliances powered while practicing your off-grid lighting, meal, and water routines."
+        },
+        {
+          "id": "cma-tws-q3",
+          "criterion_index": 2,
+          "critical_safety": false,
+          "prompt": "What three questions anchor a constructive After-Action Debrief after a household resilience dry run?",
+          "options": [
+            {
+              "id": "a",
+              "label": "Who made the most mistakes, who complained first, and what punishment prevents errors?",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "label": "How much expensive gear can we buy immediately to avoid ever running another dry run?",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "label": "What worked smoothly, what felt clunky or missing, and what 1–2 small fixes will we make next?",
+              "correct": true
+            },
+            {
+              "id": "u",
+              "label": "I'm not sure yet",
+              "correct": false,
+              "is_unsure": true
+            }
+          ],
+          "explanation": "A blame-free after-action review celebrates what worked and turns real friction into 1–2 small, affordable improvements."
+        }
+      ]
+    }
+  ]
+}

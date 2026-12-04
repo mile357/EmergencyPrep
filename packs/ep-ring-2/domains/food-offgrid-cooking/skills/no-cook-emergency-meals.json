@@ -1,0 +1,64 @@
+{
+  "id": "food-offgrid-cooking.no-cook-emergency-meals",
+  "domain_id": "food-offgrid-cooking",
+  "name": "Zero-Fuel & No-Cook Balanced Meals",
+  "summary": "Feed everyone a genuinely tasty, nutritious meal with zero electricity, zero flames, and minimal water—essential for apartments and the first 72 hours of any outage.",
+  "order": 2,
+  "skill_type": "capability",
+  "unlock_rules": null,
+  "scale": {
+    "2.0": {
+      "label": "Foundational Knowledge",
+      "criteria": [
+        "Identifies safe, ready-to-eat shelf-stable meal building blocks requiring zero heat or refrigeration (canned beans/chicken/tuna, nut or seed butters, tortillas/crackers, oats for cold-soaking, shelf-stable milk boxes, canned fruit/veggies, and single-serve condiments).",
+        "Explains portioning hygiene when refrigeration is unavailable: open only what the household will finish in one sitting (preferring standard-size cans/pouches over bulk #10 cans that spoil within hours once opened).",
+        "Explains how cold-soaking (overnight oats, couscous, or instant mashed potatoes with room-temp water) expands no-cook meal variety without using fuel."
+      ]
+    },
+    "3.0": {
+      "label": "Independent Mastery (Target — Live Peacetime Dry Run)",
+      "criteria": [
+        "Prepares and serves one complete, balanced zero-power/zero-heat meal for the household (protein + carbohydrate + fruit/vegetable) using only a manual can opener, basic utensils, and room-temperature water.",
+        "Manages opened containers cleanly with zero perishable leftovers needing refrigeration and minimal dish cleanup.",
+        "Gathers quick, honest feedback from household members (especially kids, if present) and records at least three proven zero-fuel meal combos on a 1-page No-Cook Menu Card."
+      ]
+    },
+    "4.0": {
+      "label": "Above & Beyond (Complete at least one)",
+      "criteria": [
+        "Runs a full 24-hour zero-heat meal menu (breakfast, lunch, dinner, snacks) verifying calorie adequacy, hydration balance, and household morale—including one cold-soaked grain/oat recipe.",
+        "Coaches a teenager or household peer through assembling a creative, balanced no-cook meal from pantry staples using descriptive, encouraging feedback."
+      ]
+    }
+  },
+  "resources": [
+    {
+      "title": "Food Preparedness — No-Cook & Ready-to-Eat Supplies",
+      "type": "guide",
+      "author_or_source": "Ready.gov (FEMA)",
+      "url": "https://www.ready.gov/food",
+      "age_band": "all-ages",
+      "covers_levels": [
+        "2.0",
+        "3.0"
+      ],
+      "duration_or_scope": "8 min guide",
+      "co_review_recommended": false,
+      "notes": "Highlights zero-cook staples, single-meal portion sizing, and why avoiding overly salty foods conserves water."
+    },
+    {
+      "title": "Just in Case: How to Be Self-Sufficient When the Unexpected Happens",
+      "type": "book",
+      "author_or_source": "Kathy Harrison",
+      "isbn": "978-1603420358",
+      "age_band": "12-18",
+      "covers_levels": [
+        "2.0",
+        "3.0"
+      ],
+      "duration_or_scope": "No-Power Meal Ideas section (~15 pages)",
+      "co_review_recommended": false,
+      "notes": "Family-tested no-cook meal combinations that children and adults actually enjoy during blackouts."
+    }
+  ]
+}

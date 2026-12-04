@@ -1,0 +1,73 @@
+{
+  "id": "water-sanitation.twin-bucket-sanitation",
+  "domain_id": "water-sanitation",
+  "name": "Off-Grid Twin-Bucket Emergency Sanitation",
+  "summary": "Build a clean, odor-controlled, liquid-and-solid-separated twin-bucket toilet setup that keeps your household hygienic when municipal water and sewers fail.",
+  "order": 5,
+  "skill_type": "capability",
+  "unlock_rules": {
+    "all_of": [
+      {
+        "type": "skill_min",
+        "skill_id": "water-sanitation.minimal-water-hygiene",
+        "min_level": 2.0
+      }
+    ]
+  },
+  "scale": {
+    "2.0": {
+      "label": "Foundational Knowledge",
+      "criteria": [
+        "Explains why separating liquid waste (urine) from solid waste (feces) in two labeled buckets dramatically cuts odor, weight, splash hazards, and pathogen spread compared to a single mixed bucket.",
+        "Explains how dry carbon cover material (sawdust, peat moss, unscented cat litter, or shredded dry paper) controls odors and moisture in the solid-waste bucket, paired with double heavy-duty contractor liners and tight-fitting lids.",
+        "Explains safe storage and disposal boundaries: never pour untreated waste into storm drains or near drinking-water wells; follow county/municipal post-event disposal instructions (or safe diluted yard disposal for urine only where permitted—and sealed double-bagged containment for apartment dwellers)."
+      ]
+    },
+    "3.0": {
+      "label": "Independent Mastery (Target — Dry-Staged Kit & Walkthrough)",
+      "criteria": [
+        "Dry-stages a complete twin-bucket emergency toilet setup (two clearly labeled 5-gallon buckets—'LIQUID' and 'SOLID'—snap-on seat or padded rim, double heavy-duty liners, carbon cover scoop, tight lids, toilet paper, and hand-hygiene station right beside it).",
+        "Demonstrates calmly how to line, cover, tie off, and double-bag a solid-waste liner cleanly with zero splash or tear hazards using dry demonstration material.",
+        "Identifies a private, ventilated staging spot inside the home or apartment (and a secure, shaded, animal-proof temporary holding spot for sealed bags) with a printed 1-page Twin-Bucket How-To card taped inside the lid."
+      ]
+    },
+    "4.0": {
+      "label": "Above & Beyond (Complete at least one)",
+      "criteria": [
+        "Calculates 14-day liner, toilet-paper, and carbon-cover quantities for the household's exact size (including diaper or elder-care waste if relevant) and nests all dry supplies compactly inside the two stacked buckets so they take up minimal closet space.",
+        "Walks another adult or late teen in the household through setting up and breaking down the dry-staged twin-bucket kit with matter-of-fact, zero-awkwardness coaching."
+      ]
+    }
+  },
+  "resources": [
+    {
+      "title": "Be 2 Weeks Ready — Waste & Hygiene Plan (Twin-Bucket Method)",
+      "type": "guide",
+      "author_or_source": "Oregon Department of Emergency Management (ODEM)",
+      "url": "https://www.oregon.gov/oem/hazardsprep/pages/2-weeks-ready.aspx",
+      "age_band": "all-ages",
+      "covers_levels": [
+        "2.0",
+        "3.0",
+        "4.0"
+      ],
+      "duration_or_scope": "15 min Unit 5 sanitation guide",
+      "co_review_recommended": false,
+      "notes": "Public-agency standard introducing the twin-bucket liquid/solid separation method for 2-week sewer outages."
+    },
+    {
+      "title": "The Disaster-Ready Home: A Step-by-Step Emergency Preparedness Manual for Sheltering in Place",
+      "type": "book",
+      "author_or_source": "Creek Stewart",
+      "isbn": "978-1507217368",
+      "age_band": "12-18",
+      "covers_levels": [
+        "2.0",
+        "3.0"
+      ],
+      "duration_or_scope": "Emergency Sanitation chapter (~20 pages)",
+      "co_review_recommended": false,
+      "notes": "Clear diagrams and supply checklists for dry-staging twin-bucket sanitation in houses and apartments."
+    }
+  ]
+}

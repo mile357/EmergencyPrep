@@ -1,0 +1,64 @@
+{
+  "id": "home-outage-baseline.blackout-food-triage",
+  "domain_id": "home-outage-baseline",
+  "name": "Blackout Fridge & Freezer Food Triage",
+  "summary": "Save perishable food safely during the first 48 hours of a blackout and avoid foodborne illness when medical clinics may be stretched thin.",
+  "order": 3,
+  "skill_type": "capability",
+  "unlock_rules": null,
+  "scale": {
+    "2.0": {
+      "label": "Foundational Knowledge",
+      "criteria": [
+        "States the USDA blackout holding windows: an unopened refrigerator holds safe cold (~40°F or below) for about 4 hours, a full closed freezer holds for about 48 hours, and a half-full closed freezer holds for about 24 hours.",
+        "States the 40°F / 2-hour discard rule: perishable meat, poultry, seafood, eggs, dairy, and cut produce held above 40°F for 2 hours or more must be discarded—never rely on smell, appearance, or taste-testing.",
+        "Explains the smart blackout eat-first sequence (use fridge perishables first, then thawing freezer items while still containing ice crystals or <=40°F, saving shelf-stable pantry items for last)."
+      ]
+    },
+    "3.0": {
+      "label": "Independent Mastery (Target — Zero-Purchase Launchpad, Zero Safety Violations)",
+      "criteria": [
+        "Prints or hand-writes a 1-page USDA Blackout Food Triage Chart (4-hr fridge, 24/48-hr freezer, 40°F/2-hr discard, keep-vs.-discard table) and posts it inside a kitchen cabinet or pantry door.",
+        "Checks whether the fridge and freezer have appliance thermometers (staging a thermometer if owned, or noting exact outage-start-time logging on the chart with zero new purchases required).",
+        "Runs a 10-minute mock outage triage on the household's real current fridge and freezer contents—grouping items into Day 1 eat-first, safe-to-keep condiments/produce, and must-discard-after-4-hours categories with zero food-safety errors."
+      ]
+    },
+    "4.0": {
+      "label": "Above & Beyond (Complete at least one)",
+      "criteria": [
+        "Optimizes freezer thermal mass (grouping frozen meats together on the bottom shelf to prevent drip contamination and filling empty freezer space with frozen water jugs that double as drinking water and ice packs) and measures freezer temperature stability.",
+        "Walks another household member through the live fridge triage chart and explains why 'when in doubt, throw it out' protects the household during an outage."
+      ]
+    }
+  },
+  "resources": [
+    {
+      "title": "Power Outage Safety — Food & Refrigeration",
+      "type": "guide",
+      "author_or_source": "American Red Cross",
+      "url": "https://www.redcross.org/get-help/how-to-prepare-for-emergencies/types-of-emergencies/power-outage.html",
+      "age_band": "all-ages",
+      "covers_levels": [
+        "2.0",
+        "3.0"
+      ],
+      "duration_or_scope": "10 min blackout guide",
+      "co_review_recommended": false,
+      "notes": "Clear breakdown of the 4-hour fridge and 48-hour freezer rules, thermometer checks, and safe discard criteria."
+    },
+    {
+      "title": "Food Preparedness & Blackout Safety",
+      "type": "guide",
+      "author_or_source": "Ready.gov (FEMA)",
+      "url": "https://www.ready.gov/food",
+      "age_band": "all-ages",
+      "covers_levels": [
+        "2.0",
+        "3.0"
+      ],
+      "duration_or_scope": "8 min guide",
+      "co_review_recommended": false,
+      "notes": "Federal reference covering blackout food preservation, safe eat-first order, and pantry readiness."
+    }
+  ]
+}
